@@ -1,17 +1,17 @@
 # evona-dashboard-backups
 
-Backup date: **2026-11-29** (generated 2026-11-29T02:35:47Z)
+Backup date: 2026-11-30
 
 | Collection | Records |
-|---|---:|
+|---|---|
 | register | 34 |
 | livepositions | 32 |
 | contacts_index | 1838 |
 | candidates | 62 |
 | signals | 394 |
 | book | 10 |
-| approvals | 460 |
-| calendar | 51 |
+| approvals | 469 |
+| calendar | 53 |
 | feeds | 2 |
 | outbox | 0 |
 | aftercare | 0 |
@@ -27,8 +27,8 @@ Backup date: **2026-11-29** (generated 2026-11-29T02:35:47Z)
 | timesheets | 1 |
 | lgws_timesheets | 2 |
 | granola_digest | 21 |
-| newentrants | 12 |
+| newentrants | 14 |
 | lessons | 0 |
-| skill_runs | 0 |
-| health | 18 |
-| **Total** | **3364** |
+| skill_runs | 1 |
+| health | 20 |
+| **Total** | **3380** |
