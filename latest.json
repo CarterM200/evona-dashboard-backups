@@ -1,7 +1,7 @@
 {
   "schema": "evona-launchpad-backup/v1",
-  "backup_date": "2026-11-30",
-  "generated_at": "2026-11-30T02:35:48Z",
+  "backup_date": "2026-12-01",
+  "generated_at": "2026-12-01T02:35:37Z",
   "source": "EVONA Launchpad dashboard DB",
   "collections": {
     "register": [
@@ -2094,7 +2094,7 @@
         ],
         "pitchStatus": "needs_call",
         "pitchUpdatedAt": "2026-11-25T07:10:25Z",
-        "stage": "Sourcing",
+        "stage": "1st Interview",
         "title": "Contract Benefits Admin ",
         "updatedAt": "2026-11-26T16:51:33.305Z",
         "value": 15236,
@@ -5459,7 +5459,7 @@
         "grade": "C",
         "id": "ac-cla047-stephen-kimball",
         "kind": "network",
-        "lastTouch": "2026-11-26",
+        "lastTouch": "2026-11-30",
         "linkedin": "https://www.linkedin.com/in/stkimball",
         "location": "Bolton, Massachusetts",
         "mpcHold": {
@@ -6887,7 +6887,7 @@
         "grade": "C",
         "id": "ac-cla072-christy-fenner",
         "kind": "network",
-        "lastTouch": "2026-11-26",
+        "lastTouch": "2026-11-30",
         "linkedin": "https://www.linkedin.com/in/christy-fenner-4770bb5",
         "location": "Baltimore, Maryland, United States",
         "mpcHold": {
@@ -24345,7 +24345,7 @@
         ],
         "id": "g1795210470702234",
         "kind": "network",
-        "lastTouch": "2026-11-25",
+        "lastTouch": "2026-11-30",
         "linkedin": "",
         "mpc": {
           "active": true,
@@ -25686,7 +25686,7 @@
         "hireTags": [],
         "id": "g1795372606699481",
         "kind": "network",
-        "lastTouch": "2026-11-25",
+        "lastTouch": "2026-11-30",
         "linkedin": "https://www.linkedin.com/in/kevincunanan",
         "location": "Katy, Texas, US",
         "mpc": {
@@ -25716,7 +25716,7 @@
         "hireTags": [],
         "id": "g1795372608385841",
         "kind": "network",
-        "lastTouch": "2026-11-25",
+        "lastTouch": "2026-11-30",
         "linkedin": "https://www.linkedin.com/in/kevincunanan",
         "location": "Katy, Texas, US",
         "mergedInto": "g1795372606699481",
@@ -25748,7 +25748,7 @@
         "hireTags": [],
         "id": "g1795372609066443",
         "kind": "network",
-        "lastTouch": "2026-11-25",
+        "lastTouch": "2026-11-30",
         "linkedin": "https://www.linkedin.com/in/kevincunanan",
         "location": "Katy, Texas, US",
         "mergedInto": "g1795372606699481",
@@ -25955,7 +25955,7 @@
         "hireTags": [],
         "id": "g1795372619918869",
         "kind": "network",
-        "lastTouch": "2026-11-25",
+        "lastTouch": "2026-11-30",
         "linkedin": "https://www.linkedin.com/in/michael-t-pace",
         "location": "Santa Fe, New Mexico, US",
         "mpc": {
@@ -25985,7 +25985,7 @@
         "hireTags": [],
         "id": "g1795372622719544",
         "kind": "network",
-        "lastTouch": "2026-11-25",
+        "lastTouch": "2026-11-30",
         "linkedin": "https://www.linkedin.com/in/michael-t-pace",
         "location": "Santa Fe, New Mexico, US",
         "mergedInto": "g1795372619918869",
@@ -26017,7 +26017,7 @@
         "hireTags": [],
         "id": "g1795372623365781",
         "kind": "network",
-        "lastTouch": "2026-11-25",
+        "lastTouch": "2026-11-30",
         "linkedin": "https://www.linkedin.com/in/michael-t-pace",
         "location": "Santa Fe, New Mexico, US",
         "mergedInto": "g1795372619918869",
@@ -26049,7 +26049,7 @@
         "hireTags": [],
         "id": "g1795372634094475",
         "kind": "network",
-        "lastTouch": "2026-11-25",
+        "lastTouch": "2026-11-30",
         "linkedin": "https://www.linkedin.com/in/jim-anderson-30a8ba8",
         "location": "San Diego, California, US",
         "mpc": {
@@ -26102,7 +26102,7 @@
         "hireTags": [],
         "id": "g1795372637621929",
         "kind": "network",
-        "lastTouch": "2026-11-25",
+        "lastTouch": "2026-11-30",
         "linkedin": "https://www.linkedin.com/in/jim-anderson-30a8ba8",
         "location": "San Diego, California, US",
         "mergedInto": "g1795372634094475",
@@ -26159,7 +26159,7 @@
         "hireTags": [],
         "id": "g1795372639007207",
         "kind": "network",
-        "lastTouch": "2026-11-25",
+        "lastTouch": "2026-11-30",
         "linkedin": "https://www.linkedin.com/in/jim-anderson-30a8ba8",
         "location": "San Diego, California, US",
         "mergedInto": "g1795372634094475",
@@ -26216,7 +26216,7 @@
         "hireTags": [],
         "id": "g1795372639509590",
         "kind": "network",
-        "lastTouch": "2026-11-25",
+        "lastTouch": "2026-11-30",
         "linkedin": "https://www.linkedin.com/in/edwarddeniznr",
         "location": "Irvine, California, US",
         "mpc": {
@@ -26246,7 +26246,7 @@
         "hireTags": [],
         "id": "g1795372641888474",
         "kind": "network",
-        "lastTouch": "2026-11-25",
+        "lastTouch": "2026-11-30",
         "linkedin": "https://www.linkedin.com/in/edwarddeniznr",
         "location": "Irvine, California, US",
         "mergedInto": "g1795372639509590",
@@ -26278,7 +26278,7 @@
         "hireTags": [],
         "id": "g1795372643595356",
         "kind": "network",
-        "lastTouch": "2026-11-25",
+        "lastTouch": "2026-11-30",
         "linkedin": "https://www.linkedin.com/in/sebastian-kaluza",
         "location": "US",
         "mpc": {
@@ -26308,7 +26308,7 @@
         "hireTags": [],
         "id": "g1795372643815626",
         "kind": "network",
-        "lastTouch": "2026-11-25",
+        "lastTouch": "2026-11-30",
         "linkedin": "https://www.linkedin.com/in/edwarddeniznr",
         "location": "Irvine, California, US",
         "mergedInto": "g1795372639509590",
@@ -26363,7 +26363,7 @@
         "hireTags": [],
         "id": "g1795372646105767",
         "kind": "network",
-        "lastTouch": "2026-11-25",
+        "lastTouch": "2026-11-30",
         "linkedin": "https://www.linkedin.com/in/sebastian-kaluza",
         "location": "US",
         "mergedInto": "g1795372643595356",
@@ -26420,7 +26420,7 @@
         "hireTags": [],
         "id": "g1795372648458203",
         "kind": "network",
-        "lastTouch": "2026-11-25",
+        "lastTouch": "2026-11-30",
         "linkedin": "https://www.linkedin.com/in/sebastian-kaluza",
         "location": "US",
         "mergedInto": "g1795372643595356",
@@ -26477,7 +26477,7 @@
         "hireTags": [],
         "id": "g1795372812670811",
         "kind": "network",
-        "lastTouch": "2026-11-25",
+        "lastTouch": "2026-11-30",
         "linkedin": "https://www.linkedin.com/in/duncan-frederick",
         "location": "Los Angeles, California, US",
         "mpc": {
@@ -26507,7 +26507,7 @@
         "hireTags": [],
         "id": "g1795372823013322",
         "kind": "network",
-        "lastTouch": "2026-11-25",
+        "lastTouch": "2026-11-30",
         "linkedin": "https://www.linkedin.com/in/duncan-frederick",
         "location": "Los Angeles, California, US",
         "mergedInto": "g1795372812670811",
@@ -26539,7 +26539,7 @@
         "hireTags": [],
         "id": "g1795372832132629",
         "kind": "network",
-        "lastTouch": "2026-11-25",
+        "lastTouch": "2026-11-30",
         "linkedin": "https://www.linkedin.com/in/steve-midzor-1449b319",
         "location": "Denver, Colorado, US",
         "mpc": {
@@ -26592,7 +26592,7 @@
         "hireTags": [],
         "id": "g1795372841584128",
         "kind": "network",
-        "lastTouch": "2026-11-25",
+        "lastTouch": "2026-11-30",
         "linkedin": "https://www.linkedin.com/in/dr-marc-l-breen-057049a3",
         "location": "Albuquerque, New Mexico, US",
         "mpc": {
@@ -26622,7 +26622,7 @@
         "hireTags": [],
         "id": "g1795372853979581",
         "kind": "network",
-        "lastTouch": "2026-11-25",
+        "lastTouch": "2026-11-30",
         "linkedin": "https://www.linkedin.com/in/carl-bowers-15b38910",
         "location": "Kent, Washington, US",
         "mpc": {
@@ -26675,7 +26675,7 @@
         "hireTags": [],
         "id": "g1795372866580666",
         "kind": "network",
-        "lastTouch": "2026-11-25",
+        "lastTouch": "2026-11-30",
         "linkedin": "https://www.linkedin.com/in/jano-avanessian-25852b46",
         "location": "San Francisco, California, US",
         "mpc": {
@@ -26705,7 +26705,7 @@
         "hireTags": [],
         "id": "g1795372873157296",
         "kind": "network",
-        "lastTouch": "2026-11-25",
+        "lastTouch": "2026-11-30",
         "linkedin": "https://www.linkedin.com/in/cbinsixiengmay",
         "location": "Suffield, Connecticut, US",
         "mpc": {
@@ -26735,7 +26735,7 @@
         "hireTags": [],
         "id": "g1795372885805181",
         "kind": "network",
-        "lastTouch": "2026-11-25",
+        "lastTouch": "2026-11-30",
         "linkedin": "https://www.linkedin.com/in/jasonlubrano",
         "location": "Longmont, Colorado, US",
         "mpc": {
@@ -26765,7 +26765,7 @@
         "hireTags": [],
         "id": "g1795372892403475",
         "kind": "network",
-        "lastTouch": "2026-11-25",
+        "lastTouch": "2026-11-30",
         "linkedin": "https://www.linkedin.com/in/alexandria-glover",
         "location": "San Diego, California, US",
         "mpc": {
@@ -26794,7 +26794,7 @@
         "grade": "C",
         "id": "g1795433297942",
         "kind": "network",
-        "lastTouch": "2026-11-25",
+        "lastTouch": "2026-11-30",
         "linkedin": "https://www.linkedin.com/in/kara-king-b835b431",
         "mpcHold": {
           "active": true,
@@ -28805,7 +28805,7 @@
         "grade": "B",
         "id": "nw209",
         "kind": "network",
-        "lastTouch": "2026-11-25",
+        "lastTouch": "2026-11-30",
         "mpc": {
           "active": true,
           "campaignId": "mpc1795371548110267",
@@ -35058,7 +35058,7 @@
         "grade": "C",
         "id": "nwtd081",
         "kind": "network",
-        "lastTouch": "2026-11-26",
+        "lastTouch": "2026-11-30",
         "linkedin": "https://www.linkedin.com/in/molliemina",
         "location": "Suwanee, GA",
         "mpcHold": {
@@ -36301,9 +36301,12 @@
           "Open Enrollment"
         ],
         "src": "granola",
-        "status": "Screened",
+        "stageAt": "2026-11-30T20:15:41Z",
+        "stageCompany": "Redwire Space",
+        "stageSrc": "Interview request — Redwire, 30 Nov",
+        "status": "Interviewing",
         "type": "",
-        "updatedAt": "2026-11-25T21:10:00Z"
+        "updatedAt": "2026-11-30T21:40:00Z"
       },
       {
         "avail": "Holds a Lockheed Martin offer, waiting to start; only exploring if a better/remote option arises",
@@ -42296,7 +42299,7 @@
       {
         "id": "granolaDigest",
         "lastCount": 0,
-        "lastRun": "2026-11-29T22:03:00Z"
+        "lastRun": "2026-11-30T22:03:00Z"
       },
       {
         "id": "granolaTag",
@@ -42502,17 +42505,18 @@
           "42669a1a-4031-42a2-b961-37695282eb81",
           "6f442300-b89f-44df-8b8d-72446149d4d3",
           "c3ffdd47-c1e7-4fde-bfea-7deea84ccd46",
-          "e4776c2a-546d-468f-a00b-fbf2ab61aca5"
+          "e4776c2a-546d-468f-a00b-fbf2ab61aca5",
+          "5bab898f-5819-41c7-80be-b03edb89bdef"
         ],
         "lastCreated": 0,
-        "lastRun": "2026-11-27",
+        "lastRun": "2026-11-30",
         "lastTagged": 0,
-        "updatedAt": "2026-11-27T13:27:13.762Z"
+        "updatedAt": "2026-11-30T15:41:52.482Z"
       },
       {
         "companies": {
           "AST SpaceMobile": {
-            "d30": 10,
+            "d30": -1,
             "eng": 105,
             "funded": false,
             "hist": [
@@ -42543,23 +42547,27 @@
               {
                 "d": "2026-11-27",
                 "n": 276
+              },
+              {
+                "d": "2026-11-30",
+                "n": 273
               }
             ],
             "inBook": true,
-            "newWk": 7,
-            "open": 276,
+            "newWk": 4,
+            "open": 273,
             "surge": false,
             "titles": [
-              "Payload Operations Engineer",
-              "Quality Inspector II, 2nd Shift, Site 2",
-              "Senior Data Scientist – Payload & SAT-RAN",
-              "Front Desk Security, 2nd Shift, Site 2",
-              "Mechanisms Technician 2nd shift"
+              "Senior Analyst Engineer - Thermal",
+              "Director, Delivery Excellence",
+              "GNOC Engineer",
+              "Program Manager",
+              "Senior Director, Device Validation"
             ],
-            "wk": -1
+            "wk": -4
           },
           "Astranis": {
-            "d30": -23,
+            "d30": -22,
             "eng": 93,
             "funded": false,
             "hist": [
@@ -42590,23 +42598,27 @@
               {
                 "d": "2026-11-27",
                 "n": 163
+              },
+              {
+                "d": "2026-11-30",
+                "n": 163
               }
             ],
             "inBook": true,
-            "newWk": 4,
+            "newWk": 2,
             "open": 163,
             "surge": false,
             "titles": [
               "National Security Programs Development Manager",
-              "Hardware/Production Test Software Engineer",
+              "Hardware/Production Test Software Engineer ",
               "CAD Engineer Associate (Winter 2027)",
-              "PCB Librarian",
+              "PCB Librarian ",
               "Electrical Reliability Intern (Summer 2027)"
             ],
-            "wk": -10
+            "wk": -5
           },
           "BlackSky": {
-            "d30": 3,
+            "d30": 2,
             "eng": 21,
             "funded": false,
             "hist": [
@@ -42637,6 +42649,10 @@
               {
                 "d": "2026-11-27",
                 "n": 39
+              },
+              {
+                "d": "2026-11-30",
+                "n": 39
               }
             ],
             "inBook": true,
@@ -42644,16 +42660,16 @@
             "open": 39,
             "surge": false,
             "titles": [
+              "Principal Systems Engineer - Space Vehicle ",
               "Vice President, APAC Sales",
+              "Mechanical Design Manager",
               "Vice President, Legal",
-              "Financial Reporting Manager",
-              "Senior Assembly, Integration & Test (AI&T) Engineer",
-              "Senior Technical Recruiter"
+              "Assembly, Integration & Test (AI&T) Technician"
             ],
             "wk": -1
           },
           "Epirus": {
-            "d30": 5,
+            "d30": 4,
             "eng": 23,
             "funded": false,
             "hist": [
@@ -42684,20 +42700,24 @@
               {
                 "d": "2026-11-27",
                 "n": 44
+              },
+              {
+                "d": "2026-11-30",
+                "n": 44
               }
             ],
             "inBook": false,
-            "newWk": 6,
+            "newWk": 5,
             "open": 44,
             "surge": false,
             "titles": [
-              "Director of Systems Engineering",
-              "Field Service Representative III (FSR III) - Future Opportunities",
-              "Field Support Logistician IV",
-              "FPGA Engineer",
-              "Future Opportunities - Electrical Engineering"
+              "Future Opportunities - Electrical Engineering ",
+              "Future Opportunities - Manufacturing ",
+              "Future Opportunities - Mechanical Engineering ",
+              "Future Opportunities- Software Engineering",
+              "Future Opportunities - Systems Engineer  "
             ],
-            "wk": 4
+            "wk": 2
           },
           "HawkEye 360": {
             "d30": 11,
@@ -42731,6 +42751,10 @@
               {
                 "d": "2026-11-27",
                 "n": 32
+              },
+              {
+                "d": "2026-11-30",
+                "n": 32
               }
             ],
             "inBook": true,
@@ -42741,13 +42765,13 @@
               "Accounting Manager",
               "Manager, External Financial Reporting",
               "Mechanical Engineer",
-              "RF Electrical Engineer",
+              " RF Electrical Engineer ",
               "Senior Accountant, External Financial Reporting"
             ],
             "wk": 1
           },
           "ICEYE": {
-            "d30": -4,
+            "d30": -8,
             "eng": 92,
             "funded": false,
             "hist": [
@@ -42778,24 +42802,28 @@
               {
                 "d": "2026-11-27",
                 "n": 197
+              },
+              {
+                "d": "2026-11-30",
+                "n": 194
               }
             ],
             "inBook": true,
-            "newWk": 21,
-            "open": 197,
+            "newWk": 22,
+            "open": 194,
             "surge": false,
             "titles": [
-              "Customs Specialist",
               "Senior/Staff GRC Engineer (Security)",
               "Electronics Engineer, Radar Payload Team",
               "Senior Electronics Engineer, Radar Payload Team",
-              "Senior RF Engineer, Radar Payload Team"
+              "Senior RF Engineer, Radar Payload Team",
+              "Staff Electronics Engineer - Avionics"
             ],
-            "wk": 6
+            "wk": 5
           },
           "Loft Orbital": {
-            "d30": 18,
-            "eng": 50,
+            "d30": 8,
+            "eng": 49,
             "funded": false,
             "hist": [
               {
@@ -42825,18 +42853,22 @@
               {
                 "d": "2026-11-27",
                 "n": 85
+              },
+              {
+                "d": "2026-11-30",
+                "n": 84
               }
             ],
             "inBook": true,
             "newWk": 3,
-            "open": 85,
-            "surge": true,
+            "open": 84,
+            "surge": false,
             "titles": [
-              "Recruiter",
               "Customer Delivery Engineer",
               "Director of Business Development",
               "Director of Embedded Software & FPGA Engineering",
-              "Environmental Test Technician"
+              "Environmental Test Technician",
+              "Full Stack Engineer - AI Marketplace"
             ],
             "wk": -2
           },
@@ -42872,6 +42904,10 @@
               {
                 "d": "2026-11-27",
                 "n": 12
+              },
+              {
+                "d": "2026-11-30",
+                "n": 12
               }
             ],
             "inBook": true,
@@ -42883,13 +42919,13 @@
               "Electrical Engineer - Avionics",
               "Senior Electrical Engineer - Power Systems",
               "Sales Engineer",
-              "Software Engineering Manager"
+              "Software Engineering Manager "
             ],
             "wk": 0
           },
           "Planet Labs": {
-            "d30": -28,
-            "eng": 43,
+            "d30": -27,
+            "eng": 40,
             "funded": false,
             "hist": [
               {
@@ -42919,24 +42955,28 @@
               {
                 "d": "2026-11-27",
                 "n": 103
+              },
+              {
+                "d": "2026-11-30",
+                "n": 98
               }
             ],
             "inBook": true,
-            "newWk": 7,
-            "open": 103,
+            "newWk": 5,
+            "open": 98,
             "surge": false,
             "titles": [
-              "Sr. Satcom Modem Engineer",
               "Customer Success Manager",
-              "Electrical Engineer",
-              "Customer Success Manager (D&I - South Korea)",
-              "Deployment Strategist, Professional Services Global D&I"
+              "Customer Success Manager  (D&I - South Korea)",
+              "Deployment Strategist, Professional Services Global D&I",
+              "Director of Sales, Europe",
+              "Electrical Engineer"
             ],
-            "wk": -8
+            "wk": -10
           },
           "Relativity Space": {
-            "d30": 2,
-            "eng": 221,
+            "d30": -5,
+            "eng": 222,
             "funded": false,
             "hist": [
               {
@@ -42966,11 +43006,15 @@
               {
                 "d": "2026-11-27",
                 "n": 404
+              },
+              {
+                "d": "2026-11-30",
+                "n": 405
               }
             ],
             "inBook": true,
-            "newWk": 25,
-            "open": 404,
+            "newWk": 24,
+            "open": 405,
             "surge": false,
             "titles": [
               "AI Software Engineer II",
@@ -42979,11 +43023,11 @@
               "CNC Machinist II, Second Shift",
               "Deburr Technician II, Second Shift"
             ],
-            "wk": 1
+            "wk": 8
           },
           "Rocket Lab": {
-            "d30": -2,
-            "eng": 303,
+            "d30": -1,
+            "eng": 306,
             "funded": false,
             "hist": [
               {
@@ -43013,23 +43057,27 @@
               {
                 "d": "2026-11-27",
                 "n": 553
+              },
+              {
+                "d": "2026-11-30",
+                "n": 556
               }
             ],
             "inBook": true,
-            "newWk": 38,
-            "open": 553,
+            "newWk": 29,
+            "open": 556,
             "surge": false,
             "titles": [
-              "Senior FPGA Engineer II",
-              "Senior Proposal Manager II",
               "Additive Manufacturing Intern Summer 2027",
               "Aerodynamics Analyst - Neutron",
-              "Aerospace Production Technician III"
+              "Aerospace Production Technician III",
+              "AFP Operator - All Levels",
+              " Aircraft Structural Technician - all levels"
             ],
-            "wk": 2
+            "wk": 0
           },
           "Saronic Technologies": {
-            "d30": 66,
+            "d30": 59,
             "eng": 96,
             "funded": false,
             "hist": [
@@ -43060,12 +43108,16 @@
               {
                 "d": "2026-11-27",
                 "n": 312
+              },
+              {
+                "d": "2026-11-30",
+                "n": 312
               }
             ],
             "inBook": false,
-            "newWk": 27,
+            "newWk": 19,
             "open": 312,
-            "surge": true,
+            "surge": false,
             "titles": [
               "Mission Operations Master, MUSV",
               "Mission Operations Chief Engineer",
@@ -43073,7 +43125,7 @@
               "Business Systems Analyst - Enterprise Applications",
               "Electrical Engineer - Platforms (Associate to Principal)"
             ],
-            "wk": 24
+            "wk": 17
           },
           "Slingshot Aerospace": {
             "d30": -11,
@@ -43087,6 +43139,10 @@
               {
                 "d": "2026-11-27",
                 "n": 0
+              },
+              {
+                "d": "2026-11-30",
+                "n": 0
               }
             ],
             "inBook": true,
@@ -43097,8 +43153,8 @@
             "wk": -1
           },
           "SpaceX": {
-            "d30": 55,
-            "eng": 1442,
+            "d30": -2874,
+            "eng": 0,
             "funded": false,
             "hist": [
               {
@@ -43128,23 +43184,21 @@
               {
                 "d": "2026-11-27",
                 "n": 2889
+              },
+              {
+                "d": "2026-11-30",
+                "n": 0
               }
             ],
             "inBook": true,
-            "newWk": 215,
-            "open": 2889,
+            "newWk": 0,
+            "open": 0,
             "surge": false,
-            "titles": [
-              "Antenna Engineer, Satellites (Starlink)",
-              "Architectural Project Manager",
-              "Accountant",
-              "Accountant, SI Operations",
-              "Additive Manufacturing Engineer (Raptor)"
-            ],
-            "wk": 112
+            "titles": [],
+            "wk": -2845
           },
           "Spire Global": {
-            "d30": -14,
+            "d30": -16,
             "eng": 6,
             "funded": false,
             "hist": [
@@ -43175,6 +43229,10 @@
               {
                 "d": "2026-11-27",
                 "n": 23
+              },
+              {
+                "d": "2026-11-30",
+                "n": 23
               }
             ],
             "inBook": true,
@@ -43188,10 +43246,10 @@
               "Future Opportunities - Program Manager",
               "Future Opportunities - Sales Engineer"
             ],
-            "wk": -5
+            "wk": -2
           },
           "Turion Space": {
-            "d30": 10,
+            "d30": 3,
             "eng": 9,
             "funded": false,
             "hist": [
@@ -43222,23 +43280,27 @@
               {
                 "d": "2026-11-27",
                 "n": 18
+              },
+              {
+                "d": "2026-11-30",
+                "n": 18
               }
             ],
             "inBook": true,
             "newWk": 0,
             "open": 18,
-            "surge": true,
+            "surge": false,
             "titles": [
               "GNC Engineer",
               "Program Director",
-              "Senior Manager Facilities",
               "Chief Engineer, Space Domain Awareness",
-              "Staff Mission Operations Engineer"
+              "Staff Mission Operations Engineer",
+              "Senior Mission Operations Engineer"
             ],
             "wk": 0
           },
           "Ursa Major Technologies": {
-            "d30": 2,
+            "d30": 15,
             "eng": 70,
             "funded": false,
             "hist": [
@@ -43269,6 +43331,10 @@
               {
                 "d": "2026-11-27",
                 "n": 135
+              },
+              {
+                "d": "2026-11-30",
+                "n": 135
               }
             ],
             "inBook": true,
@@ -43277,15 +43343,15 @@
             "surge": false,
             "titles": [
               "Avionics Design Manager",
-              "Buyer II",
               "Configuration Engineer II - MBSE",
               "Demand Planner II",
-              "Design Engineer II, Solid Rocket Motors"
+              "Design Engineer II, Solid Rocket Motors ",
+              "Development Engineer II, SRM"
             ],
-            "wk": 1
+            "wk": 0
           },
           "Varda Space Industries": {
-            "d30": 16,
+            "d30": 17,
             "eng": 69,
             "funded": false,
             "hist": [
@@ -43316,6 +43382,10 @@
               {
                 "d": "2026-11-27",
                 "n": 135
+              },
+              {
+                "d": "2026-11-30",
+                "n": 135
               }
             ],
             "inBook": true,
@@ -43325,15 +43395,15 @@
             "titles": [
               "Biologics Formulation Research Internship - Spring 2027",
               "Director, Payload Systems Integration & Test",
-              "Guidance, Navigation & Controls (GNC) Internship - Spring 2027",
-              "Launch and Recovery Engineering Manager",
-              "Manager, Crystallization Science"
+              "Domestic Capture Director",
+              "Environmental Health & Safety (EHS) Internship - Spring 2027",
+              "Flight Software Internship - Spring 2027"
             ],
-            "wk": -6
+            "wk": -5
           },
           "Vast Space": {
-            "d30": 22,
-            "eng": 114,
+            "d30": 11,
+            "eng": 113,
             "funded": false,
             "hist": [
               {
@@ -43363,25 +43433,29 @@
               {
                 "d": "2026-11-27",
                 "n": 205
+              },
+              {
+                "d": "2026-11-30",
+                "n": 203
               }
             ],
             "inBook": true,
-            "newWk": 10,
-            "open": 205,
+            "newWk": 8,
+            "open": 203,
             "surge": false,
             "titles": [
-              "Test Specialist",
-              "Production Technician",
-              "Compensation Analyst I",
-              "Additive Manufacturing Technician",
-              "Assembly Integration & Test Engineer, Satellites"
+              "Recruiting Coordinator (Fixed-Term)",
+              "Vehicle Responsible Engineer",
+              "Environmental Test  Technician",
+              "Lunar Engineer",
+              "Satellite Engineer"
             ],
-            "wk": 2
+            "wk": -1
           }
         },
         "id": "hiringTrend",
         "source": "Space Intel /api/hiring",
-        "updatedAt": "2026-11-27T08:18:08Z"
+        "updatedAt": "2026-11-30T08:15:34Z"
       },
       {
         "date": "2026-11-27",
@@ -43393,7 +43467,8 @@
       },
       {
         "id": "mpcEngine",
-        "finishedAt": "2026-11-28T11:38:07.366Z",
+        "by": "scheduled",
+        "finishedAt": "2026-11-30T17:56:00.000Z",
         "until": 0
       },
       {
@@ -43432,17 +43507,17 @@
         "id": "plan",
         "outreachPerDay": 30,
         "teamActuals": {
-          "2026-11": 25368
+          "2026-11": 26523
         },
         "teamActualsSrc": {
           "2026-11": "timesheets"
         },
         "teamGpTarget2027": 1310000,
-        "updatedAt": "2026-11-26T17:01:43.220Z"
+        "updatedAt": "2026-11-30T15:41:10.395Z"
       },
       {
         "id": "stageSync",
-        "lastRun": "2026-11-29T21:37:00Z",
+        "lastRun": "2026-11-30T21:40:00Z",
         "seen": [
           "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AxWYe9rHrSU26d8QeUUlpFQAAYfM5kAAA",
           "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AxWYe9rHrSU26d8QeUUlpFQAAXWMtnwAA",
@@ -43991,7 +44066,48 @@
           "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEMAADFZh72setJTbp3xB5RSWkVAABnt5fqAAA=",
           "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAIQWtAADFZh72setJTbp3xB5RSWkVAABntw5HAAA=",
           "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAIQWtAADFZh72setJTbp3xB5RSWkVAABntw5GAAA=",
-          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAIQWtAADFZh72setJTbp3xB5RSWkVAABntw5FAAA="
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAIQWtAADFZh72setJTbp3xB5RSWkVAABntw5FAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABpUK-_AAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABpUK-9AAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABpUK-8AAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABpUK-7AAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABpUK-6AAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABpUK-5AAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABpUK-4AAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABpUK-3AAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABpUK-2AAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABpUK-1AAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABpUK-0AAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABpUK-zAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABpUK-yAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABpUK-xAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABpUK-wAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABpUK-vAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABpUK-uAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABpUK-tAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABpUK-sAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABpUK-rAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABpUK-qAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABpUK-pAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABpUK-oAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABpUK-nAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABpUK-mAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABpUK-lAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABpUK-kAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABpUK-jAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEMAADFZh72setJTbp3xB5RSWkVAABpUIyLAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEMAADFZh72setJTbp3xB5RSWkVAABpUIyKAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEMAADFZh72setJTbp3xB5RSWkVAABpUIyIAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEMAADFZh72setJTbp3xB5RSWkVAABpUIyHAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEMAADFZh72setJTbp3xB5RSWkVAABpUIyGAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEMAADFZh72setJTbp3xB5RSWkVAABpUIyFAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEMAADFZh72setJTbp3xB5RSWkVAABpUIyDAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEMAADFZh72setJTbp3xB5RSWkVAABpUIx7AAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEMAADFZh72setJTbp3xB5RSWkVAABpUIx4AAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEMAADFZh72setJTbp3xB5RSWkVAABpUIx3AAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEMAADFZh72setJTbp3xB5RSWkVAABpUIx2AAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEMAADFZh72setJTbp3xB5RSWkVAABpUIx1AAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEMAADFZh72setJTbp3xB5RSWkVAABpUIx0AAA="
         ]
       },
       {
@@ -44142,6 +44258,22 @@
         "touchpoint": "6wk to End"
       },
       {
+        "body": "Hi Garrett, hope things are good at Voyager Technologies.\n\nIt's been a month since you started, so I wanted to check in. How are you finding it, and is there anything you need from my side?\n\nAlso, a quick favour: I'm building out the contract desk at EVONA, and a word from the people I've actually placed counts for far more than anything I can say myself. If you've been happy with how it's gone since November, would you write me a short recommendation? A couple of lines is plenty. No pressure if it's not your thing.\n\nThanks either way,\nMatt",
+        "company": "Voyager Technologies",
+        "createdAt": "2026-11-30T07:46:55.000Z",
+        "id": "ac-ct1792516304402106-C2",
+        "kind": "aftercare",
+        "note": "Drafted in your Outlook — review and send.",
+        "recommendationAsk": true,
+        "source": "aftercare",
+        "status": "pending",
+        "subject": "Checking in, and a quick favour",
+        "title": "1st Month · Garrett Olikean · recommendation ask",
+        "to": "garrett.oliekan@gmail.com",
+        "toName": "Garrett Olikean",
+        "touchpoint": "1st Month"
+      },
+      {
         "body": "Hi Mark,\n\nGarrett has been with you about a week now, so I wanted to check in.\n\nHow is he settling in? Is the role shaping up the way you expected, and is there anything on your side you would like us to tweak at this stage?\n\nHappy to sort anything out early if it helps. Just let me know.\n\nBest,\nMatt @ Evona",
         "company": "Voyager Technologies",
         "createdAt": "2026-11-09T07:45:00.000Z",
@@ -44156,6 +44288,22 @@
         "to": "mark.sprenger@voyagertechnologies.com",
         "toName": "Mark Sprenger",
         "touchpoint": "1st Week"
+      },
+      {
+        "body": "Hi Mark, hope things are good at Voyager Technologies.\n\nGarrett has been with you a month now, so I wanted to check in. How's it going, and is there anything you'd like me to pick up with Garrett?\n\nAlso, a quick favour: I'm building out the contract desk at EVONA, and a word from the hiring managers I've actually worked with counts for far more than anything I can say myself. If you've been happy with how it's gone since November, would you write me a short recommendation? A couple of lines is plenty. No pressure if it's not your thing.\n\nThanks either way,\nMatt",
+        "company": "Voyager Technologies",
+        "createdAt": "2026-11-30T07:46:55.000Z",
+        "id": "ac-ct1792516304402106-K2",
+        "kind": "aftercare",
+        "note": "Drafted in your Outlook — review and send.",
+        "recommendationAsk": true,
+        "source": "aftercare",
+        "status": "pending",
+        "subject": "Checking in on Garrett, and a quick favour",
+        "title": "1st Month · Garrett Olikean · recommendation ask",
+        "to": "mark.sprenger@voyagertechnologies.com",
+        "toName": "Mark Sprenger",
+        "touchpoint": "1st Month"
       },
       {
         "body": "Hi Roni,\n\nGood luck with your first day at Voyager Technologies today. I hope it goes well and you get a warm welcome.\n\nI am on hand for anything you need over the first few weeks, so do reach out if something comes up or you just want to talk something through.\n\nOne quick thing: please remember to log your hours in Lead & Gain as you go. It keeps the timesheet side running smoothly.\n\nAll the best for the first day.\n\nMatt",
@@ -44224,6 +44372,22 @@
         "to": "cmoore@spinlaunch.com",
         "toName": "Chris Moore",
         "touchpoint": "1st Week"
+      },
+      {
+        "body": "Hi Jaren,\n\nJust a quick note to wish you luck on your first day at Antenna Research Associates as their Inkjet Consultant.\n\nI'm on hand for anything while you're there, so if anything comes up, big or small, give me a shout.\n\nOne admin point: please log your hours in Lead & Gain as you go, so everything gets paid on time.\n\nHope it goes well today.\n\nMatt",
+        "company": "Antenna Research Associates",
+        "createdAt": "2026-11-30T07:46:55.000Z",
+        "id": "ac-ct1794912760801415-C1",
+        "kind": "aftercare",
+        "note": "Drafted in your Outlook — review and send.",
+        "recommendationAsk": false,
+        "source": "aftercare",
+        "status": "pending",
+        "subject": "Good luck with day one at Antenna Research Associates",
+        "title": "1st Day · Jaren Marler",
+        "to": "jaren.marler@aps-engineering.com",
+        "toName": "Jaren Marler",
+        "touchpoint": "1st Day"
       },
       {
         "body": "Hi Sean,\n\nHope things are going well at Orbital Operations.\n\nYour contract is due to finish on 8 January, so we're about six weeks out. I wanted to get ahead of it. Would you be keen to extend if they want to keep you on, or are you starting to think about what's next?\n\nEither way, let me know and I'll pick it up with Hunter or start lining up options for you.\n\nThanks,\nMatt",
@@ -45797,17 +45961,18 @@
           "Hiring now: Satellite Payload Operations Engineer",
           "Target"
         ],
-        "replyCheckedAt": "2026-11-28T11:36:32.675Z",
+        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
         "resolvedAt": "2026-11-22T18:36:47.115Z",
         "sentAt": "2026-11-22T18:36:47.115Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cCFAAA=",
         "seq": {
           "active": true,
           "done": {
-            "fu1": "2026-11-25"
+            "fu1": "2026-11-25",
+            "fu2": "2026-11-30"
           },
           "errNotified": "fu1",
-          "lastFuAt": "2026-11-25T14:00:00.000Z",
+          "lastFuAt": "2026-11-30T13:53:03.618Z",
           "stopped": ""
         },
         "status": "sent",
@@ -45982,17 +46147,18 @@
           "Sector: Satellite Manufacturing, Defence & National Security, Space Domain Awareness, Ground & Software",
           "2 placements in Embedded / Firmware / FPGA/RF / Payload / Comms"
         ],
-        "replyCheckedAt": "2026-11-28T11:36:37.355Z",
+        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
         "resolvedAt": "2026-11-22T18:37:01.933Z",
         "sentAt": "2026-11-22T18:37:01.933Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cCOAAA=",
         "seq": {
           "active": true,
           "done": {
-            "fu1": "2026-11-25"
+            "fu1": "2026-11-25",
+            "fu2": "2026-11-30"
           },
           "errNotified": "fu1",
-          "lastFuAt": "2026-11-25T14:20:00.000Z",
+          "lastFuAt": "2026-11-30T13:53:03.618Z",
           "stopped": ""
         },
         "status": "sent",
@@ -46042,17 +46208,18 @@
           "Sector: Earth Observation",
           "Network hires for: RF Engineering"
         ],
-        "replyCheckedAt": "2026-11-28T11:36:39.770Z",
+        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
         "resolvedAt": "2026-11-22T18:37:07.048Z",
         "sentAt": "2026-11-22T18:37:07.048Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cCRAAA=",
         "seq": {
           "active": true,
           "done": {
-            "fu1": "2026-11-25"
+            "fu1": "2026-11-25",
+            "fu2": "2026-11-30"
           },
           "errNotified": "fu1",
-          "lastFuAt": "2026-11-25T14:20:00.000Z",
+          "lastFuAt": "2026-11-30T13:53:03.618Z",
           "stopped": ""
         },
         "status": "sent",
@@ -46095,17 +46262,18 @@
           "Sector: Satellite Manufacturing, Defence & National Security",
           "4 placements in Embedded / Firmware / FPGA/RF / Payload / Comms"
         ],
-        "replyCheckedAt": "2026-11-28T11:36:43.923Z",
+        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
         "resolvedAt": "2026-11-22T18:37:11.615Z",
         "sentAt": "2026-11-22T18:37:11.615Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cCUAAA=",
         "seq": {
           "active": true,
           "done": {
-            "fu1": "2026-11-25"
+            "fu1": "2026-11-25",
+            "fu2": "2026-11-30"
           },
           "errNotified": "fu1",
-          "lastFuAt": "2026-11-25T14:20:00.000Z",
+          "lastFuAt": "2026-11-30T13:53:03.618Z",
           "stopped": ""
         },
         "status": "sent",
@@ -46161,17 +46329,18 @@
           "Sector: Satellite Manufacturing, Defence & National Security",
           "4 placements in Embedded / Firmware / FPGA/RF / Payload / Comms"
         ],
-        "replyCheckedAt": "2026-11-28T11:36:48.997Z",
+        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
         "resolvedAt": "2026-11-22T18:37:17.432Z",
         "sentAt": "2026-11-22T18:37:17.432Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cCXAAA=",
         "seq": {
           "active": true,
           "done": {
-            "fu1": "2026-11-25"
+            "fu1": "2026-11-25",
+            "fu2": "2026-11-30"
           },
           "errNotified": "fu1",
-          "lastFuAt": "2026-11-25T14:20:00.000Z",
+          "lastFuAt": "2026-11-30T13:53:03.618Z",
           "stopped": ""
         },
         "status": "sent",
@@ -46220,17 +46389,18 @@
           "EVONA placed 2 here",
           "Sector: Satellite Manufacturing, Components & Subsystems"
         ],
-        "replyCheckedAt": "2026-11-28T11:36:52.126Z",
+        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
         "resolvedAt": "2026-11-22T18:37:22.100Z",
         "sentAt": "2026-11-22T18:37:22.100Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cCbAAA=",
         "seq": {
           "active": true,
           "done": {
-            "fu1": "2026-11-25"
+            "fu1": "2026-11-25",
+            "fu2": "2026-11-30"
           },
           "errNotified": "fu1",
-          "lastFuAt": "2026-11-25T14:00:00.000Z",
+          "lastFuAt": "2026-11-30T13:53:03.618Z",
           "stopped": ""
         },
         "status": "sent",
@@ -46286,17 +46456,18 @@
           "Sector: Satellite Manufacturing, Earth Observation",
           "1 placements in Embedded / Firmware / FPGA/RF / Payload / Comms"
         ],
-        "replyCheckedAt": "2026-11-28T11:36:56.624Z",
+        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
         "resolvedAt": "2026-11-22T18:37:27.013Z",
         "sentAt": "2026-11-22T18:37:27.013Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cCdAAA=",
         "seq": {
           "active": true,
           "done": {
-            "fu1": "2026-11-25"
+            "fu1": "2026-11-25",
+            "fu2": "2026-11-30"
           },
           "errNotified": "fu1",
-          "lastFuAt": "2026-11-25T14:00:00.000Z",
+          "lastFuAt": "2026-11-30T13:53:03.618Z",
           "stopped": ""
         },
         "status": "sent",
@@ -46489,8 +46660,8 @@
         "createdAt": "2026-11-22T18:33:45.336Z",
         "followups": {
           "fu1": "Hi Dr. L.,\nJust bumping this up. One more detail that may matter for your hardware team: he has electronic warfare DSP experience from a defense start-up, so he is used to size, weight and real-time constraints. Happy to send his resume, or have a quick 15-minute call.\nThanks,\nMatt",
-          "fu2": "Hi Dr. L.,\nOn timing, he is available from 1 December 2026, and other teams are speaking with him. He also keeps his own RFSoC lab (ZCU208, ZCU111, AFE7950EVM, USRP), so he can prototype quickly. I can send his resume, or you can book time here: https://calendly.com/m-carter-evona/30min\nThanks,\nMatt",
-          "fu3": "Hi Dr. L.,\nI'll assume this isn't of interest right now, so I'll stop following up on this profile. If Sceye has contract FPGA or DSP needs in the future, I'd be glad to help.\nThanks,\nMatt"
+          "fu2": "Hi Marc,\nOn timing, he is available from 1 December 2026, and other teams are speaking with him. He also keeps his own RFSoC lab (ZCU208, ZCU111, AFE7950EVM, USRP), so he can prototype quickly. I can send his resume, or you can book time here: https://calendly.com/m-carter-evona/30min\nThanks,\nMatt",
+          "fu3": "Hi Marc,\nI'll assume this isn't of interest right now, so I'll stop following up on this profile. If Sceye has contract FPGA or DSP needs in the future, I'd be glad to help.\nThanks,\nMatt"
         },
         "grade": "B",
         "id": "ap1795372428846906",
@@ -46511,17 +46682,18 @@
           "EVONA placed 9 here",
           "Sector: Satellite Communications, Earth Observation"
         ],
-        "replyCheckedAt": "2026-11-28T11:36:58.467Z",
+        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
         "resolvedAt": "2026-11-22T18:40:40.261Z",
         "sentAt": "2026-11-22T18:40:40.261Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cChAAA=",
         "seq": {
           "active": true,
           "done": {
-            "fu1": "2026-11-25"
+            "fu1": "2026-11-25",
+            "fu2": "2026-11-30"
           },
           "errNotified": "fu1",
-          "lastFuAt": "2026-11-25T14:00:00.000Z",
+          "lastFuAt": "2026-11-30T13:53:03.618Z",
           "stopped": ""
         },
         "status": "sent",
@@ -46576,17 +46748,18 @@
           "EVONA placed 88 here",
           "Sector: Satellite Communications, Satellite Manufacturing"
         ],
-        "replyCheckedAt": "2026-11-28T11:37:02.979Z",
+        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
         "resolvedAt": "2026-11-22T18:40:44.060Z",
         "sentAt": "2026-11-22T18:40:44.060Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cCiAAA=",
         "seq": {
           "active": true,
           "done": {
-            "fu1": "2026-11-25"
+            "fu1": "2026-11-25",
+            "fu2": "2026-11-30"
           },
           "errNotified": "fu1",
-          "lastFuAt": "2026-11-25T14:00:00.000Z",
+          "lastFuAt": "2026-11-30T13:54:59.092Z",
           "stopped": ""
         },
         "status": "sent",
@@ -46635,17 +46808,18 @@
           "EVONA placed 3 here",
           "Sector: Defence & National Security, Components & Subsystems"
         ],
-        "replyCheckedAt": "2026-11-28T11:37:05.123Z",
+        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
         "resolvedAt": "2026-11-22T18:40:56.912Z",
         "sentAt": "2026-11-22T18:40:56.912Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cCjAAA=",
         "seq": {
           "active": true,
           "done": {
-            "fu1": "2026-11-25"
+            "fu1": "2026-11-25",
+            "fu2": "2026-11-30"
           },
           "errNotified": "fu1",
-          "lastFuAt": "2026-11-25T14:00:00.000Z",
+          "lastFuAt": "2026-11-30T13:54:59.092Z",
           "stopped": ""
         },
         "status": "sent",
@@ -46694,17 +46868,18 @@
           "EVONA placed 11 here",
           "Sector: Defence & National Security, Components & Subsystems"
         ],
-        "replyCheckedAt": "2026-11-28T11:37:07.391Z",
+        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
         "resolvedAt": "2026-11-22T18:41:09.034Z",
         "sentAt": "2026-11-22T18:41:09.034Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cCkAAA=",
         "seq": {
           "active": true,
           "done": {
-            "fu1": "2026-11-25"
+            "fu1": "2026-11-25",
+            "fu2": "2026-11-30"
           },
           "errNotified": "fu1",
-          "lastFuAt": "2026-11-25T14:00:00.000Z",
+          "lastFuAt": "2026-11-30T13:54:59.092Z",
           "stopped": ""
         },
         "status": "sent",
@@ -46753,17 +46928,18 @@
           "EVONA placed 1 here",
           "Sector: Space Domain Awareness, Ground & Software, Engineering Services"
         ],
-        "replyCheckedAt": "2026-11-28T11:37:09.490Z",
+        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
         "resolvedAt": "2026-11-22T18:41:15.678Z",
         "sentAt": "2026-11-22T18:41:15.678Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cClAAA=",
         "seq": {
           "active": true,
           "done": {
-            "fu1": "2026-11-25"
+            "fu1": "2026-11-25",
+            "fu2": "2026-11-30"
           },
           "errNotified": "fu1",
-          "lastFuAt": "2026-11-25T14:20:00.000Z",
+          "lastFuAt": "2026-11-30T13:54:59.092Z",
           "stopped": ""
         },
         "status": "sent",
@@ -46812,17 +46988,18 @@
           "EVONA placed 1 here",
           "Sector: Satellite Communications, Components & Subsystems"
         ],
-        "replyCheckedAt": "2026-11-28T11:37:11.953Z",
+        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
         "resolvedAt": "2026-11-22T18:41:28.249Z",
         "sentAt": "2026-11-22T18:41:28.249Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cCmAAA=",
         "seq": {
           "active": true,
           "done": {
-            "fu1": "2026-11-25"
+            "fu1": "2026-11-25",
+            "fu2": "2026-11-30"
           },
           "errNotified": "fu1",
-          "lastFuAt": "2026-11-25T14:00:00.000Z",
+          "lastFuAt": "2026-11-30T13:54:59.092Z",
           "stopped": ""
         },
         "status": "sent",
@@ -46872,17 +47049,18 @@
           "Sector: Satellite Manufacturing, Defence & National Security",
           "Known contact in a hiring seat"
         ],
-        "replyCheckedAt": "2026-11-28T11:37:14.330Z",
+        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
         "resolvedAt": "2026-11-22T18:40:13.474Z",
         "sentAt": "2026-11-22T18:40:13.474Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cCfAAA=",
         "seq": {
           "active": true,
           "done": {
-            "fu1": "2026-11-25"
+            "fu1": "2026-11-25",
+            "fu2": "2026-11-30"
           },
           "errNotified": "fu1",
-          "lastFuAt": "2026-11-25T14:20:00.000Z",
+          "lastFuAt": "2026-11-30T13:54:59.092Z",
           "stopped": ""
         },
         "status": "sent",
@@ -46937,17 +47115,18 @@
           "Target",
           "Sector: Space Domain Awareness, Ground & Software, Engineering Services"
         ],
-        "replyCheckedAt": "2026-11-28T11:37:17.723Z",
+        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
         "resolvedAt": "2026-11-22T18:40:22.407Z",
         "sentAt": "2026-11-22T18:40:22.407Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cCgAAA=",
         "seq": {
           "active": true,
           "done": {
-            "fu1": "2026-11-25"
+            "fu1": "2026-11-25",
+            "fu2": "2026-11-30"
           },
           "errNotified": "fu1",
-          "lastFuAt": "2026-11-25T14:20:00.000Z",
+          "lastFuAt": "2026-11-30T13:54:59.092Z",
           "stopped": ""
         },
         "status": "sent",
@@ -47631,7 +47810,7 @@
           "Target",
           "Sector: Solid Rocket Motors & Energetics, Propulsion, Defence & National Security"
         ],
-        "replyCheckedAt": "2026-11-28T11:37:19.004Z",
+        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
         "resolvedAt": "2026-11-23T19:15:11.766Z",
         "sentAt": "2026-11-23T19:15:11.766Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cC9AAA=",
@@ -47684,7 +47863,7 @@
           "Target",
           "Sector: Solid Rocket Motors & Energetics, Launch Vehicles"
         ],
-        "replyCheckedAt": "2026-11-28T11:37:21.065Z",
+        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
         "resolvedAt": "2026-11-23T19:15:16.087Z",
         "sentAt": "2026-11-23T19:15:16.087Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cC_AAA=",
@@ -47750,7 +47929,7 @@
           "Target",
           "Sector: Solid Rocket Motors & Energetics, Defence & National Security"
         ],
-        "replyCheckedAt": "2026-11-28T11:37:25.383Z",
+        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
         "resolvedAt": "2026-11-23T19:15:20.076Z",
         "sentAt": "2026-11-23T19:15:20.076Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cC-AAA=",
@@ -47828,7 +48007,7 @@
           "New target",
           "FullEnrich: \"solid rocket motor\""
         ],
-        "replyCheckedAt": "2026-11-28T11:37:27.670Z",
+        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
         "resolvedAt": "2026-11-23T19:15:24.898Z",
         "sentAt": "2026-11-23T19:15:24.898Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cDAAAA=",
@@ -47912,7 +48091,7 @@
           "New target",
           "Claude: sector fit"
         ],
-        "replyCheckedAt": "2026-11-28T11:37:30.535Z",
+        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
         "resolvedAt": "2026-11-23T19:15:29.270Z",
         "sentAt": "2026-11-23T19:15:29.270Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cDBAAA=",
@@ -47990,7 +48169,7 @@
           "New target",
           "Claude: sector fit"
         ],
-        "replyCheckedAt": "2026-11-28T11:37:31.807Z",
+        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
         "resolvedAt": "2026-11-23T19:15:33.933Z",
         "sentAt": "2026-11-23T19:15:33.933Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cDCAAA=",
@@ -48074,7 +48253,7 @@
           "New target",
           "Direction: Market the contractor to hiring managers at propulsion companies."
         ],
-        "replyCheckedAt": "2026-11-28T11:37:35.741Z",
+        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
         "resolvedAt": "2026-11-23T19:15:38.101Z",
         "sentAt": "2026-11-23T19:15:38.101Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cDDAAA=",
@@ -48342,7 +48521,7 @@
           "Sector: Solid Rocket Motors & Energetics, Defence & National Security",
           "1 placements in Program & Project Management/Propulsion/Mechanical Engineering"
         ],
-        "replyCheckedAt": "2026-11-28T11:37:39.541Z",
+        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
         "resolvedAt": "2026-11-23T19:15:42.975Z",
         "sentAt": "2026-11-23T19:15:42.975Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cDEAAA=",
@@ -48395,7 +48574,7 @@
           "EVONA placed 1 here",
           "Sector: Solid Rocket Motors & Energetics, Defence & National Security"
         ],
-        "replyCheckedAt": "2026-11-28T11:37:40.824Z",
+        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
         "resolvedAt": "2026-11-23T19:15:47.869Z",
         "sentAt": "2026-11-23T19:15:47.869Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cDFAAA=",
@@ -48454,7 +48633,7 @@
           "Target",
           "Sector: Defence & National Security, Hypersonics & Aviation"
         ],
-        "replyCheckedAt": "2026-11-28T11:37:44.837Z",
+        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
         "resolvedAt": "2026-11-23T19:15:52.169Z",
         "sentAt": "2026-11-23T19:15:52.169Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cDGAAA=",
@@ -48514,7 +48693,7 @@
           "Target",
           "Sector: Launch Vehicles, Propulsion"
         ],
-        "replyCheckedAt": "2026-11-28T11:37:46.160Z",
+        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
         "resolvedAt": "2026-11-23T19:15:57.226Z",
         "sentAt": "2026-11-23T19:15:57.226Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cDHAAA=",
@@ -48683,7 +48862,7 @@
           "Target",
           "Sector: Solid Rocket Motors & Energetics"
         ],
-        "replyCheckedAt": "2026-11-28T11:37:50.801Z",
+        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
         "resolvedAt": "2026-11-23T19:16:06.555Z",
         "sentAt": "2026-11-23T19:16:06.555Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cDJAAA=",
@@ -48736,7 +48915,7 @@
           "Target",
           "Sector: Solid Rocket Motors & Energetics"
         ],
-        "replyCheckedAt": "2026-11-28T11:37:54.127Z",
+        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
         "resolvedAt": "2026-11-23T19:16:10.834Z",
         "sentAt": "2026-11-23T19:16:10.834Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cDKAAA=",
@@ -50241,17 +50420,18 @@
         "outlookDraftId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AxWYe9rHrSU26d8QeUUlpFQAAY-Z4dwAA",
         "outlookDraftUrl": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AxWYe9rHrSU26d8QeUUlpFQAAY%2FZ4dwAA&exvsurl=1&viewmodel=ReadMessageItem",
         "play": "credentials-led",
-        "replyCheckedAt": "2026-11-28T11:37:55.958Z",
+        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
         "resolvedAt": "2026-11-23T11:28:17.471Z",
         "sentAt": "2026-11-23T11:28:17.689Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cCqAAA=",
         "seq": {
           "active": true,
           "done": {
-            "fu1": "2026-11-25"
+            "fu1": "2026-11-25",
+            "fu2": "2026-11-30"
           },
           "errNotified": "fu1",
-          "lastFuAt": "2026-11-25T14:20:00.000Z",
+          "lastFuAt": "2026-11-30T13:54:59.092Z",
           "stopped": ""
         },
         "source": "signal_bd",
@@ -50296,14 +50476,17 @@
         "outlookDraftId": "",
         "outlookDraftUrl": "",
         "play": "credentials",
-        "replyCheckedAt": "2026-11-28T11:37:58.138Z",
+        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
         "resolvedAt": "2026-11-24T14:24:30.841Z",
         "sentAt": "2026-11-24T14:24:31.074Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABlTML4AAA=",
         "seq": {
           "active": true,
-          "done": {},
-          "errNotified": "fu1"
+          "done": {
+            "fu1": "2026-11-26"
+          },
+          "errNotified": "fu1",
+          "lastFuAt": "2026-11-30T15:41:31.000Z"
         },
         "source": "signal_bd",
         "status": "approved",
@@ -50413,7 +50596,7 @@
         "outlookDraftId": "",
         "outlookDraftUrl": "",
         "play": "expansion",
-        "replyCheckedAt": "2026-11-28T11:37:59.987Z",
+        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
         "resolvedAt": "2026-11-24T14:27:35.985Z",
         "sentAt": "2026-11-24T14:27:36.194Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABlTML5AAA=",
@@ -50498,7 +50681,7 @@
         "outlookDraftId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AxWYe9rHrSU26d8QeUUlpFQAAZgrR5QAA",
         "outlookDraftUrl": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AxWYe9rHrSU26d8QeUUlpFQAAZgrR5QAA&exvsurl=1&viewmodel=ReadMessageItem",
         "play": "exec",
-        "replyCheckedAt": "2026-11-28T11:38:01.243Z",
+        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
         "resolvedAt": "2026-11-25T11:55:04.319Z",
         "sentAt": "2026-11-25T11:55:04.539Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABmCwlnAAA=",
@@ -50665,6 +50848,11 @@
         "deckName": "Evona_AISolutions_Launchpad.pdf",
         "deckReady": true,
         "deckUrl": "",
+        "followups": {
+          "fu1": "Hi Christy,\n\nBumping this up in case it got buried. One more point that may help: alongside 41 GNC and Flight Dynamics placements, the contract desk has built mission operations and flight software teams at York Space Systems, Quindar and ICEYE. Happy to share more on how we'd approach the Navigation Engineer SME role.\n\nThanks,\nMatt",
+          "fu2": "Hi Christy,\n\nA different angle: on NASA mission work, contract support is often most useful when a milestone lands and you need a Navigation or Flight Dynamics SME for a defined stretch rather than a permanent hire. We employ them through our EOR on W-2, 1099 or C2C, and you can convert to perm if it makes sense.\n\nIf it's worth a conversation, grab 30 minutes here: https://calendly.com/m-carter-evona/30min\n\nThanks,\nMatt",
+          "fu3": "Hi Christy,\n\nI'll assume the timing isn't right, so I'll stop following up for now. If contract Navigation or Flight Dynamics support becomes useful on a future program, my door is open.\n\nThanks,\nMatt"
+        },
         "grade": "A",
         "id": "bd-20261126-a-i-solutions",
         "kind": "bd_outreach",
@@ -50676,12 +50864,17 @@
         "outlookDraftId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AxWYe9rHrSU26d8QeUUlpFQAAZgwztwAA",
         "outlookDraftUrl": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AxWYe9rHrSU26d8QeUUlpFQAAZgwztwAA&exvsurl=1&viewmodel=ReadMessageItem",
         "play": "credentials",
-        "replyCheckedAt": "2026-11-28T11:38:02.486Z",
+        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
         "resolvedAt": "2026-11-26T12:21:01.081Z",
         "sentAt": "2026-11-26T12:21:01.317Z",
+        "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABmCwmYAAA=",
         "seq": {
           "active": true,
-          "done": {}
+          "done": {
+            "fu1": "2026-11-30"
+          },
+          "lastFuAt": "2026-11-30T13:55:56.108Z",
+          "stopped": ""
         },
         "source": "signal_bd",
         "status": "approved",
@@ -50705,6 +50898,11 @@
         "deckName": "Evona_Busek_Launchpad.pdf",
         "deckReady": true,
         "deckUrl": "",
+        "followups": {
+          "fu1": "Hi Stephen,\n\nJust bumping this up. One more point that may help: the contract desk has built teams at Special Aerospace Services, AST SpaceMobile and Ensign-Bickford, so we know the hands-on technician profiles a build and test program needs. Happy to talk through the Contract Manufacturing Technician and BPMA Testing Technician roles.\n\nThanks,\nMatt",
+          "fu2": "Hi Stephen,\n\nA different angle: at a propulsion company like Busek, contract support tends to be most useful when deliveries stack up and you need extra Manufacturing and Test Technicians for a production surge or test campaign, without adding permanent headcount before the volume settles. Contract-to-perm, as you've already planned for the BPMA role, keeps the option to convert open.\n\nIf it's worth a conversation, grab 30 minutes here: https://calendly.com/m-carter-evona/30min\n\nThanks,\nMatt",
+          "fu3": "Hi Stephen,\n\nI'll assume the timing isn't right, so I'll stop following up for now. If contract technician support becomes useful ahead of future deliveries, my door is open.\n\nThanks,\nMatt"
+        },
         "grade": "A",
         "id": "bd-20261126-busek",
         "kind": "bd_outreach",
@@ -50716,12 +50914,17 @@
         "outlookDraftId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AxWYe9rHrSU26d8QeUUlpFQAAZgwzswAA",
         "outlookDraftUrl": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AxWYe9rHrSU26d8QeUUlpFQAAZgwzswAA&exvsurl=1&viewmodel=ReadMessageItem",
         "play": "credentials",
-        "replyCheckedAt": "2026-11-28T11:38:04.699Z",
+        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
         "resolvedAt": "2026-11-26T12:21:36.940Z",
         "sentAt": "2026-11-26T12:21:37.273Z",
+        "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABmCwmdAAA=",
         "seq": {
           "active": true,
-          "done": {}
+          "done": {
+            "fu1": "2026-11-30"
+          },
+          "lastFuAt": "2026-11-30T13:55:56.108Z",
+          "stopped": ""
         },
         "source": "signal_bd",
         "status": "approved",
@@ -50745,6 +50948,11 @@
         "deckName": "Evona_SpaceWorks_Launchpad.pdf",
         "deckReady": true,
         "deckUrl": "",
+        "followups": {
+          "fu1": "Hi Mollie,\n\nJust bumping this up. One more point that may help: the contract desk has built teams at Special Aerospace Services, Voyager and Lunar Outpost, so we know the engineering profiles a hardware program needs heading into demonstration. Happy to talk through the temporary Aerospace Engineer role.\n\nThanks,\nMatt",
+          "fu2": "Hi Mollie,\n\nA different angle: with ground demonstration next on the robotic assembly prototype, contract support is most useful for the test and demonstration campaign itself, where you need Systems or Mechanical Engineers for a defined stretch rather than permanent headcount. We employ them through our EOR on W-2, 1099 or C2C, and you can convert to perm if it makes sense.\n\nIf it's worth a conversation, grab 30 minutes here: https://calendly.com/m-carter-evona/30min\n\nThanks,\nMatt",
+          "fu3": "Hi Mollie,\n\nI'll assume the timing isn't right, so I'll stop following up for now. If contract engineering support becomes useful as the prototype moves through demonstration, my door is open.\n\nThanks,\nMatt"
+        },
         "grade": "A",
         "id": "bd-20261126-spaceworks-enterprises",
         "kind": "bd_outreach",
@@ -50756,12 +50964,17 @@
         "outlookDraftId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AxWYe9rHrSU26d8QeUUlpFQAAZgwztQAA",
         "outlookDraftUrl": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AxWYe9rHrSU26d8QeUUlpFQAAZgwztQAA&exvsurl=1&viewmodel=ReadMessageItem",
         "play": "credentials",
-        "replyCheckedAt": "2026-11-28T11:38:07.154Z",
+        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
         "resolvedAt": "2026-11-26T12:22:53.345Z",
         "sentAt": "2026-11-26T12:22:53.601Z",
+        "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABmCwmoAAA=",
         "seq": {
           "active": true,
-          "done": {}
+          "done": {
+            "fu1": "2026-11-30"
+          },
+          "lastFuAt": "2026-11-30T13:55:56.108Z",
+          "stopped": ""
         },
         "source": "signal_bd",
         "status": "approved",
@@ -50888,6 +51101,90 @@
         "toName": "Evelina Laktionova",
         "trigger": "Hiring surge: fixed-term Technical Recruiter II, Senior Technical Sourcer and Technical Recruiter roles posted, Long Beach CA (24-27 Nov 2026); existing client with 5 EVONA placements",
         "url": "https://job-boards.greenhouse.io/vast/jobs/4710620006"
+      },
+      {
+        "body": "Hi Anton,\n\nI saw KSAT's Denver team has a contract Space Systems Engineer open for the duration of a program hardware build and integration, alongside a run of ground systems, antenna and lunar network roles. A build phase needs people for a defined window, which is exactly where contract earns its keep.\n\nI run the contract desk at EVONA for US space and defense. We've placed 84 systems engineers across the industry, including eight at York Space Systems, plus 30 placements at Quindar on the ground software and mission ops side.\n\nContract tends to cover three things for a team like yours: systems and I&T engineers to carry a hardware build through integration and verification, RF and antenna engineers for new ground station sites, and ground software and satellite operations engineers to bring those sites online.\n\nWe employ contractors on W-2 through our EOR, or engage on 1099 or C2C, so you cut time-to-fill without adding recruiter headcount, and can convert to perm if it makes sense.\n\nI've attached a short credentials deck mapping our placement history to your open roles, so you can see the fit rather than take my word for it.\n\nIf it's worth a conversation, grab 30 minutes here: https://calendly.com/m-carter-evona/30min\n\nThanks,\nMatt",
+        "ccList": [],
+        "company": "KSAT Inc.",
+        "contactId": "ac-cla250-anton-hannak",
+        "createdAt": "2026-11-30T14:45:00.000Z",
+        "deckChunks": 7,
+        "deckData": "",
+        "deckKey": "bd-20261130-ksat-inc",
+        "deckName": "Evona_KSAT_Launchpad.pdf",
+        "deckReady": true,
+        "deckUrl": "",
+        "grade": "B",
+        "id": "bd-20261130-ksat-inc",
+        "kind": "bd_outreach",
+        "linkedin": "https://www.linkedin.com/in/anton-hannak-1ab411140",
+        "name": "Anton Hannak",
+        "needsDeck": true,
+        "note": "Credentials deck built (7 chunks stored) and Outlook draft ready — attach Evona_KSAT_Launchpad.pdf before sending. No bench match for the Space Systems Engineer role (our Denver test engineers are adjacent, not systems). No Talent person found at KSAT US; Anton (Growth & Business Ops, existing contact) used — Dan Adams (Head of KSAT USA, linkedin.com/in/dadams19) is the alternative if you'd rather go to the top. KSAT is a new logo (0 placements).",
+        "outlookDraftId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AxWYe9rHrSU26d8QeUUlpFQAAaVDCAAAA",
+        "outlookDraftUrl": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AxWYe9rHrSU26d8QeUUlpFQAAaVDCAAAA&exvsurl=1&viewmodel=ReadMessageItem",
+        "play": "credentials",
+        "source": "signal_bd",
+        "status": "pending",
+        "subject": "Contract Systems Engineers for KSAT | Ground Systems and Program Hardware Build",
+        "title": "Director of Growth and Business Operations",
+        "to": "anton.hannak@ksat.no",
+        "toName": "Anton",
+        "trigger": "Hiring: Contract - Space Systems Engineer, Denver CO (duration of program hardware build and integration), posted 28 Nov 2026; KSAT Denver also advertising ground systems, antenna and lunar network roles",
+        "url": "https://www.wayup.com/i-j-Contract-Space-Systems-Engineer-KSAT-INC-118809357931531"
+      },
+      {
+        "body": "Hi Mukundan,\n\nI saw Slingshot has the DevSecOps Engineer 12-month FTC open alongside the Full-Stack and QA fixed-term roles. We've placed five people with Slingshot already, including your Astrodynamics Engineer Lead, so I wanted to put two engineers from my bench in front of you.\n\nFor context, we've placed 35 DevOps, SRE and platform engineers across space companies, including 16 across ICEYE and four at True Anomaly.\n\nThe first is an SRE with around three years at an AWS Premier Partner MSP, running Terraform modules, Kubernetes (Helm) and Bitbucket CI/CD pipelines across 80 client environments, with 24/7 on-call and root-cause analysis. Based in Orange County, happy to be on-site in El Segundo five days a week, and open to contract. $160/hr.\n\nThe second is a cloud and SRE engineer with zero trust, Palo Alto firewall and infrastructure-as-code depth across data center and Azure, including Azure Government. US citizen who previously held a clearance (now expired), and has supported a microsatellite company on and off for around ten years. South Bay local and open to on-site in El Segundo.\n\nHappy to send over anonymized resumes and set up interviews.\n\nIf it's worth a conversation, grab 30 minutes here: https://calendly.com/m-carter-evona/30min\n\nThanks,\nMatt",
+        "ccList": [
+          "h.spellmeyer@slingshot.space"
+        ],
+        "company": "Slingshot Aerospace",
+        "contactId": "ac-cla038-mukundan-m",
+        "createdAt": "2026-11-30T14:40:00.000Z",
+        "deckChunks": 0,
+        "deckData": "",
+        "deckKey": "",
+        "deckName": "",
+        "deckReady": false,
+        "deckUrl": "",
+        "grade": "A",
+        "id": "bd-20261130-slingshot-aerospace",
+        "kind": "bd_outreach",
+        "linkedin": "https://www.linkedin.com/in/mukundmuralikrishnan",
+        "name": "Mukundan M.",
+        "needsDeck": false,
+        "note": "Spec-in: 2 candidate(s) from your bench for DevSecOps Engineer (12-month FTC). Outlook draft ready — check rates and send. Both are in process with Varda; Paul has no charge rate set so his rate is left out. Existing client (5 placements incl. Astrodynamics Engineer Lead). CC Hannah Spellmeyer (CPO). Note Mukundan's email is on slingshotaerospace.com (Slingshot's own legacy domain).",
+        "outlookDraftId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AxWYe9rHrSU26d8QeUUlpFQAAaVDB-gAA",
+        "outlookDraftUrl": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AxWYe9rHrSU26d8QeUUlpFQAAaVDB%2FgAA&exvsurl=1&viewmodel=ReadMessageItem",
+        "play": "spec_in",
+        "source": "signal_bd",
+        "specCandidates": [
+          {
+            "charge": "$160/hr",
+            "disc": "Site Reliability Engineer (SRE / AWS)",
+            "id": "gc-ff2a693f-4eb8-4a43-90c7-53fecdd1f895",
+            "name": "Artiom Kuchin",
+            "rate": "~$100/hr",
+            "status": "Submitted (in process elsewhere: Varda)",
+            "why": "AWS, Terraform, Kubernetes/Helm and CI/CD at an AWS MSP; El Segundo commutable"
+          },
+          {
+            "charge": "",
+            "disc": "Site Reliability / Cloud Engineer",
+            "id": "gc-21346d7c-fa17-4aa6-8f81-cee070c2601a",
+            "name": "Paul Hoffman",
+            "rate": "$100/hr",
+            "status": "Interviewing (in process elsewhere: Varda, 4 Dec)",
+            "why": "Zero trust, Palo Alto, IaC, Azure Government; US citizen, ex-clearance; South Bay local"
+          }
+        ],
+        "status": "pending",
+        "subject": "DevSecOps Engineers for Slingshot | AWS, Kubernetes and Zero Trust Experience",
+        "title": "Vice President of Engineering",
+        "to": "m.muralikrishnan@slingshotaerospace.com",
+        "toName": "Mukundan",
+        "trigger": "Hiring: DevSecOps Engineer - 12 month FTC (El Segundo / US remote), posted 28 Nov 2026, alongside Full-Stack and QA fixed-term roles",
+        "url": "https://jobs.techstars.com/companies/slingshot-aerospace/jobs/47495662-devsecops-engineer-12-month-ftc"
       },
       {
         "createdAt": "2026-11-29T18:50:00.000Z",
@@ -51477,6 +51774,18 @@
         "touchDate": "2026-11-26"
       },
       {
+        "campaignId": "bd-bd-20261124-astrolab",
+        "company": "Astrolab",
+        "createdAt": "2026-11-30T17:55:00.000Z",
+        "id": "mpcu-1796061900000-astrolab-dup",
+        "kind": "mpc_update",
+        "note": "The fu1 bump to Andrew at Astrolab went out 6 times (26 Nov x2, 27 Nov x2, 30 Nov x2) but the sequence never recorded it, so it kept looking due. I have marked fu1 done and did not send again. No reply from Andrew yet. Worth a look at why the send wasn't being saved, and you may want to send a short note or leave the thread quiet.",
+        "status": "pending",
+        "title": "Follow-up check: Andrew · Astrolab",
+        "touchDate": "2026-11-30",
+        "url": "https://outlook.office365.com/owa/?ItemID=AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEPAADFZh72setJTbp3xB5RSWkVAABpUGlOAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+      },
+      {
         "body": "Hi,\n\nCongratulations on Sole-source MILSATCOM/WGS sustainment — full life-cycle engineering, cyber, modernization . Teams scaling at this pace usually need engineering capacity faster than permanent hiring allows — that’s where my contract desk comes in.\n\nEVONA has made 1606 placements across 263 US space & defence clients. We already support teams like ICEYE, Voyager Technologies, AST SpaceMobile, York Space Systems.\n\nWe place contract engineers — electrical/RF, GNC, flight software, structures & thermal, manufacturing, PMP — on W-2, 1099 and C2C, and typically get the first CVs over within days.\n\nWorth a short call to see where we could add capacity? Grab a time here: https://calendly.com/m-carter-evona/30min\n\nThanks,\nMatt @ Evona",
         "coKey": "boeing",
         "company": "Boeing",
@@ -51695,6 +52004,23 @@
         "source": "touchlog",
         "status": "approved",
         "touchDate": "2026-11-24"
+      },
+      {
+        "channel": "email",
+        "company": "Varda Space",
+        "contactId": "nw378",
+        "createdAt": "2026-11-30T17:22:00Z",
+        "email": "amy.zhou@varda.com",
+        "id": "tl-BN0P110MB22097416FBD677089FC6189B864EA@BN0P110MB2209.NAMP110.PROD.OUTLOOK.COM-amy-zhou",
+        "kind": "touch",
+        "messageId": "BN0P110MB22097416FBD677089FC6189B864EA@BN0P110MB2209.NAMP110.PROD.OUTLOOK.COM",
+        "name": "Amy Zhou",
+        "nextDue": "2026-12-28",
+        "nextDueBasis": "A*-tier cadence",
+        "reason": "Two emails 30 Nov: sent SRE scorecard for Jaime Sardina (then said it was a mix-up, disregard); created new Greenhouse req '[Agency] Site Reliability Engineer' for EVONA candidates and asked whether candidates without direct contact details should be scheduled through you.",
+        "source": "touchlog",
+        "status": "pending",
+        "touchDate": "2026-11-30"
       },
       {
         "channel": "email",
@@ -55173,6 +55499,46 @@
         "touchpoint": "email"
       },
       {
+        "body": "• Opener: congratulations on the DARPA Carbon Crunch Phase 1 selection for carbon-carbon rapid densification (17 Nov).\n• Angle: an 18-month program starting late 2026 needs Manufacturing, Materials and Test engineers fast, and Textron is already using temps (Contract Closeout Specialist, Hunt Valley).\n• Ask: will Carbon Crunch be staffed from existing teams or new reqs, and is contract an option for the ramp (W-2, 1099 or C2C, option to convert).\n• Proof: 94 placements at Voyager Technologies; 12 at General Atomics across Systems, Electrical and RF.\n• Open thread: follow-up to his BD outreach on 20 Nov (Manager, Talent Acquisition); email bquigg@textronsystems.com.",
+        "callType": "priority",
+        "company": "Textron Systems",
+        "contactId": "g1795174348190",
+        "createdAt": "2026-11-30T07:24:44.000Z",
+        "grade": "C",
+        "id": "tp-20261130-g1795174348190",
+        "kind": "touch",
+        "linkedin": "https://www.linkedin.com/in/brady-quigg-393118b1",
+        "name": "Brady",
+        "proof": "94 placements at Voyager Technologies; 12 at General Atomics",
+        "recWhy": "Priority — DARPA Carbon Crunch Phase 1 award (17 Nov) plus a temp Contract Closeout Specialist posted; no Textron touch since 20 Nov",
+        "source": "recommender",
+        "status": "pending",
+        "subject": "",
+        "to": "",
+        "touchDate": "2026-11-30",
+        "touchpoint": "call"
+      },
+      {
+        "body": "• Opener: follow up on his reply to the Senior FPGA/DSP (SDR and satcom) profile last week; find out where it landed and whether it maps to a live need on his antenna team.\n• Angle: Viasat has temp Systems Integration Engineer (Antenna Installation), Systems Test Engineer and Software QA (Viasat Government) roles posted this week, on top of the NASA Ka-band relay award (5 Nov) and the Space Force SDN-B IDIQ (10 Nov).\n• Ask: which antenna, RF or test seats is he struggling to fill before year end, and would contract engineers (W-2, 1099 or C2C, option to convert) bridge it.\n• Proof: 12 placements at General Atomics incl. Senior Antenna Engineer, Lead Radar Systems Engineer and 2 RF Sensors project engineers; 89 Embedded/FPGA and RF placements across the desk.\n• Open thread: contract MSA call with Tony Gilbert (Government TA) is booked for 8 Dec; mention it so Davis knows paper is in motion.",
+        "callType": "priority",
+        "company": "Viasat",
+        "contactId": "g1795372602593785",
+        "createdAt": "2026-11-30T07:24:44.000Z",
+        "grade": "B",
+        "id": "tp-20261130-g1795372602593785",
+        "kind": "touch",
+        "linkedin": "https://www.linkedin.com/in/davis-minor-213289165",
+        "name": "Davis Minor",
+        "proof": "12 placements at General Atomics, incl. Senior Antenna Engineer, Lead Radar Systems Engineer and 2 Senior Project Engineer - RF Sensors",
+        "recWhy": "Priority — hot contact (2-day rotation); replied to the FPGA/DSP MPC on 25 Nov, Viasat MSA call with Tony Gilbert set for 8 Dec",
+        "source": "recommender",
+        "status": "pending",
+        "subject": "",
+        "to": "",
+        "touchDate": "2026-11-30",
+        "touchpoint": "call"
+      },
+      {
         "id": "undefined",
         "nextDue": "2026-12-16",
         "resolvedAt": "2026-11-18T17:23:29.101Z",
@@ -55193,7 +55559,7 @@
         "start": "2026-12-09T17:00:00",
         "startLabel": "5 PM",
         "subject": "EOI Space & Evona",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55208,7 +55574,7 @@
         "start": "2026-12-10T18:00:00",
         "startLabel": "6 PM",
         "subject": "Evona & Voyager",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55221,7 +55587,7 @@
         "start": "2026-11-30T08:45:00",
         "startLabel": "8:45 AM",
         "subject": "Jess clinic",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55234,7 +55600,7 @@
         "start": "2026-12-03T14:30:00",
         "startLabel": "2:30 PM",
         "subject": "Weekly HM calls - Widds",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55247,7 +55613,7 @@
         "start": "2026-12-01T15:00:00",
         "startLabel": "3 PM",
         "subject": "Client communication: What is EVONA’s tongue - LEWIS",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55260,7 +55626,7 @@
         "start": "2026-12-08T15:30:00",
         "startLabel": "3:30 PM",
         "subject": "Talent Insights & Market Mapping - Chlo",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": true,
@@ -55273,7 +55639,7 @@
         "start": "2026-11-30T00:00:00",
         "startLabel": "All day",
         "subject": "Holiday",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55286,7 +55652,7 @@
         "start": "2026-12-07T09:30:00",
         "startLabel": "9:30 AM",
         "subject": "Jess Clinic",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55299,7 +55665,7 @@
         "start": "2026-12-09T09:00:00",
         "startLabel": "9 AM",
         "subject": "Jess Clinic",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55315,7 +55681,7 @@
         "start": "2026-12-03T23:00:00",
         "startLabel": "11 PM",
         "subject": "Interview | West Coast Solutions - Contract Power Electronics Engineer | Craig Stodart",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55331,7 +55697,7 @@
         "start": "2026-12-01T22:00:00",
         "startLabel": "10 PM",
         "subject": "Interview | West Coast Solutions - Contract Power Electronics Engineer | Raffi Ezikian",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55347,7 +55713,7 @@
         "start": "2026-12-01T23:30:00",
         "startLabel": "11:30 PM",
         "subject": "Interview | Voyager - Contract Thermal Analyst | Derek Taylor",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55362,7 +55728,7 @@
         "start": "2026-12-08T19:00:00",
         "startLabel": "7 PM",
         "subject": "Evona & Voyager",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55375,7 +55741,7 @@
         "start": "2026-12-04T23:15:00",
         "startLabel": "11:15 PM",
         "subject": "Interview | Paul Hoffman @ Varda Space",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55388,7 +55754,7 @@
         "start": "2026-12-04T23:15:00",
         "startLabel": "11:15 PM",
         "subject": "Vacancy #8662: Contract SRE",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55403,7 +55769,7 @@
         "start": "2026-12-08T21:00:00",
         "startLabel": "9 PM",
         "subject": "Shae Johnson and Matthew Carter",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55418,7 +55784,7 @@
         "start": "2026-12-08T17:30:00",
         "startLabel": "5:30 PM",
         "subject": "Evona & Viasat - Contract MSA",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55433,7 +55799,7 @@
         "start": "2026-12-07T19:30:00",
         "startLabel": "7:30 PM",
         "subject": "Clara Patterson and Matthew Carter",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55446,7 +55812,7 @@
         "start": "2026-12-07T14:30:00",
         "startLabel": "2:30 PM",
         "subject": "Matthew Carter and Tom",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55461,7 +55827,7 @@
         "start": "2026-12-08T20:30:00",
         "startLabel": "8:30 PM",
         "subject": "michael zack eckblad and Matthew Carter",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55476,7 +55842,7 @@
         "start": "2026-12-09T14:00:00",
         "startLabel": "2 PM",
         "subject": "FullEnrich x Evona sync",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55491,7 +55857,7 @@
         "start": "2026-12-07T17:00:00",
         "startLabel": "5 PM",
         "subject": "Andrew Cantu and Matthew Carter",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55506,7 +55872,7 @@
         "start": "2026-12-07T14:00:00",
         "startLabel": "2 PM",
         "subject": "Jeff Barrasso and Matthew Carter",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55521,7 +55887,7 @@
         "start": "2026-12-07T19:00:00",
         "startLabel": "7 PM",
         "subject": "Andrew James and Matthew Carter",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55534,7 +55900,7 @@
         "start": "2026-11-30T13:30:00",
         "startLabel": "1:30 PM",
         "subject": "LUNCH",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55547,7 +55913,7 @@
         "start": "2026-11-30T12:30:00",
         "startLabel": "12:30 PM",
         "subject": "POD catch up",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55560,7 +55926,7 @@
         "start": "2026-11-30T16:00:00",
         "startLabel": "4 PM",
         "subject": "Weekly Contract tag up",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55573,7 +55939,7 @@
         "start": "2026-12-01T13:00:00",
         "startLabel": "1 PM",
         "subject": "LUNCH",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55586,7 +55952,7 @@
         "start": "2026-12-01T14:30:00",
         "startLabel": "2:30 PM",
         "subject": "Sales Daily Huddle",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55604,7 +55970,7 @@
         "start": "2026-12-01T22:30:00",
         "startLabel": "10:30 PM",
         "subject": "Machinist Recruiting Tag-up",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55617,7 +55983,7 @@
         "start": "2026-12-03T13:00:00",
         "startLabel": "1 PM",
         "subject": "LUNCH",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55630,7 +55996,7 @@
         "start": "2026-12-03T14:30:00",
         "startLabel": "2:30 PM",
         "subject": "Sales Daily Huddle",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55643,7 +56009,7 @@
         "start": "2026-12-02T13:00:00",
         "startLabel": "1 PM",
         "subject": "LUNCH",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55656,7 +56022,7 @@
         "start": "2026-12-02T14:30:00",
         "startLabel": "2:30 PM",
         "subject": "Sales Daily Huddle",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55671,7 +56037,7 @@
         "start": "2026-12-02T14:30:00",
         "startLabel": "2:30 PM",
         "subject": "EVONA/Justin catch up: Contractor resource",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55684,7 +56050,7 @@
         "start": "2026-12-04T13:00:00",
         "startLabel": "1 PM",
         "subject": "POD Catch up",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55705,7 +56071,7 @@
         "start": "2026-12-04T14:00:00",
         "startLabel": "2 PM",
         "subject": "Friday Wash Up",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55718,7 +56084,7 @@
         "start": "2026-12-04T13:00:00",
         "startLabel": "1 PM",
         "subject": "LUNCH",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55731,7 +56097,7 @@
         "start": "2026-12-07T13:30:00",
         "startLabel": "1:30 PM",
         "subject": "LUNCH",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55744,7 +56110,7 @@
         "start": "2026-12-07T12:30:00",
         "startLabel": "12:30 PM",
         "subject": "POD catch up",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55763,7 +56129,7 @@
         "start": "2026-12-07T15:00:00",
         "startLabel": "3 PM",
         "subject": "All Hands Meeting",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55776,7 +56142,7 @@
         "start": "2026-12-07T16:00:00",
         "startLabel": "4 PM",
         "subject": "Weekly Contract tag up",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55789,7 +56155,7 @@
         "start": "2026-12-08T13:00:00",
         "startLabel": "1 PM",
         "subject": "LUNCH",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55802,7 +56168,7 @@
         "start": "2026-12-08T14:30:00",
         "startLabel": "2:30 PM",
         "subject": "Sales Daily Huddle",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55817,7 +56183,7 @@
         "start": "2026-12-08T20:00:00",
         "startLabel": "8 PM",
         "subject": "Evona & Lyntris - Contract Applied AI Architect",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55835,7 +56201,7 @@
         "start": "2026-12-08T22:30:00",
         "startLabel": "10:30 PM",
         "subject": "Machinist Recruiting Tag-up",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55848,7 +56214,7 @@
         "start": "2026-12-09T13:00:00",
         "startLabel": "1 PM",
         "subject": "LUNCH",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55861,7 +56227,7 @@
         "start": "2026-12-09T14:30:00",
         "startLabel": "2:30 PM",
         "subject": "Sales Daily Huddle",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55874,7 +56240,7 @@
         "start": "2026-12-10T13:00:00",
         "startLabel": "1 PM",
         "subject": "LUNCH",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55887,7 +56253,7 @@
         "start": "2026-12-10T14:30:00",
         "startLabel": "2:30 PM",
         "subject": "Sales Daily Huddle",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55900,7 +56266,7 @@
         "start": "2026-12-11T13:00:00",
         "startLabel": "1 PM",
         "subject": "POD Catch up",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55921,7 +56287,7 @@
         "start": "2026-12-11T14:00:00",
         "startLabel": "2 PM",
         "subject": "Friday Wash Up",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
       },
       {
         "allDay": false,
@@ -55934,7 +56300,65 @@
         "start": "2026-12-11T13:00:00",
         "startLabel": "1 PM",
         "subject": "LUNCH",
-        "updatedAt": "2026-11-29T17:17:27Z"
+        "updatedAt": "2026-11-30T12:15:00Z"
+      },
+      {
+        "allDay": false,
+        "attendees": [],
+        "day": "2026-12-14",
+        "end": "2026-12-14T14:00:00",
+        "id": "AAkBOQAICN9ZdTJPQAAuAAAAAB2EAxGqZhHNm8gAqgAvxFoNAMVmHvax60lNunfEHlFJaRUAAAvBVkgAABA=",
+        "isOnline": false,
+        "location": null,
+        "start": "2026-12-14T13:30:00",
+        "startLabel": "1:30 PM",
+        "subject": "LUNCH",
+        "updatedAt": "2026-11-30T12:15:00Z"
+      },
+      {
+        "allDay": false,
+        "attendees": [],
+        "day": "2026-12-14",
+        "end": "2026-12-14T13:00:00",
+        "id": "AAkBOQAICN9ZdTJPQAAuAAAAAB2EAxGqZhHNm8gAqgAvxFoNAMVmHvax60lNunfEHlFJaRUAABbrQAIAABA=",
+        "isOnline": true,
+        "location": "Microsoft Teams Meeting",
+        "start": "2026-12-14T12:30:00",
+        "startLabel": "12:30 PM",
+        "subject": "POD catch up",
+        "updatedAt": "2026-11-30T12:15:00Z"
+      },
+      {
+        "allDay": false,
+        "attendees": [
+          "Jelena Nagorna",
+          "Kelly Tobin",
+          "Kirstin Rawlings",
+          "Seth Blumenthal",
+          "James Roberts"
+        ],
+        "day": "2026-12-14",
+        "end": "2026-12-14T15:30:00",
+        "id": "AAkBOQAICN9ZdTJPQAAuAAAAAB2EAxGqZhHNm8gAqgAvxFoNAMVmHvax60lNunfEHlFJaRUAACQxGcUAABA=",
+        "isOnline": true,
+        "location": "Microsoft Teams Meeting",
+        "start": "2026-12-14T15:00:00",
+        "startLabel": "3 PM",
+        "subject": "All Hands Meeting",
+        "updatedAt": "2026-11-30T12:15:00Z"
+      },
+      {
+        "allDay": false,
+        "attendees": [],
+        "day": "2026-12-14",
+        "end": "2026-12-14T16:30:00",
+        "id": "AAkBOQAICN9ZdTJPQAAuAAAAAB2EAxGqZhHNm8gAqgAvxFoNAMVmHvax60lNunfEHlFJaRUAAGP2kLUAABA=",
+        "isOnline": true,
+        "location": "Microsoft Teams Meeting",
+        "start": "2026-12-14T16:00:00",
+        "startLabel": "4 PM",
+        "subject": "Weekly Contract tag up",
+        "updatedAt": "2026-11-30T12:15:00Z"
       }
     ],
     "feeds": [
@@ -60410,6 +60834,22 @@
         "to": "roberthon@wecoso.com"
       },
       {
+        "id": "ct1792516304402106-C2",
+        "code": "C2",
+        "draftedAt": "2026-11-30T07:46:55.000Z",
+        "placementId": "ct1792516304402106",
+        "subject": "Checking in, and a quick favour",
+        "to": "garrett.oliekan@gmail.com"
+      },
+      {
+        "id": "ct1792516304402106-K2",
+        "code": "K2",
+        "draftedAt": "2026-11-30T07:46:55.000Z",
+        "placementId": "ct1792516304402106",
+        "subject": "Checking in on Garrett, and a quick favour",
+        "to": "mark.sprenger@voyagertechnologies.com"
+      },
+      {
         "id": "ct1793394068926181-C1",
         "code": "C1",
         "draftedAt": "2026-11-16T07:45:00.000Z",
@@ -60440,6 +60880,14 @@
         "placementId": "ct1793624304189624",
         "subject": "Checking in on Patrick's first week",
         "to": "cmoore@spinlaunch.com"
+      },
+      {
+        "id": "ct1794912760801415-C1",
+        "code": "C1",
+        "draftedAt": "2026-11-30T07:46:55.000Z",
+        "placementId": "ct1794912760801415",
+        "subject": "Good luck with day one at Antenna Research Associates",
+        "to": "jaren.marler@aps-engineering.com"
       },
       {
         "id": "ct1795023244136212-C3",
@@ -60600,6 +61048,15 @@
         "trigger": "Contract award - $31M US Navy Virginia-class submarine propulsor tailcones (20 Nov 2026)"
       },
       {
+        "id": "ksat-inc",
+        "company": "KSAT Inc.",
+        "contact": "Anton",
+        "deckReady": true,
+        "lastDraft": "2026-11-30T14:45:00.000Z",
+        "play": "credentials",
+        "trigger": "Hiring: Contract - Space Systems Engineer, Denver CO (duration of program hardware build and integration), posted 28 Nov 2026; KSAT Denver also advertising ground systems, antenna and lunar network roles"
+      },
+      {
         "id": "nominal",
         "company": "Nominal",
         "contact": "Cameron McCord",
@@ -60687,6 +61144,19 @@
         "lastDraft": "2026-11-18T22:45:00.000Z",
         "play": "credentials-led",
         "trigger": "Series H - ~$1B alongside $5.3B Echodyne acquisition"
+      },
+      {
+        "id": "slingshot-aerospace",
+        "candidates": [
+          "Artiom Kuchin",
+          "Paul Hoffman"
+        ],
+        "company": "Slingshot Aerospace",
+        "contact": "Mukundan",
+        "deckReady": false,
+        "lastDraft": "2026-11-30T14:45:00.000Z",
+        "play": "spec_in",
+        "trigger": "Hiring: DevSecOps Engineer - 12 month FTC (28 Nov 2026)"
       },
       {
         "id": "spaceworks-enterprises",
@@ -60897,6 +61367,14 @@
         "email": "andrewcantu1@gmail.com",
         "name": "Andrew Cantu",
         "seenAt": "2026-11-25T07:36:14Z",
+        "source": "outlook"
+      },
+      {
+        "id": "andrewjjames@hotmail.com",
+        "company": "",
+        "email": "andrewjjames@hotmail.com",
+        "name": "Andrew James",
+        "seenAt": "2026-11-30T07:40:00Z",
         "source": "outlook"
       },
       {
@@ -61572,6 +62050,14 @@
         "source": "outlook"
       },
       {
+        "id": "jeff@maxqmfg.com",
+        "company": "MaxQ",
+        "email": "jeff@maxqmfg.com",
+        "name": "Jeff Barrasso",
+        "seenAt": "2026-11-30T07:40:00Z",
+        "source": "outlook"
+      },
+      {
         "id": "jelena@grampartners.com",
         "company": "Gram Partners",
         "email": "jelena@grampartners.com",
@@ -61722,6 +62208,14 @@
         "name": "Kelly Tobin",
         "seenAt": "2026-11-18T22:00:00.000Z",
         "source": "granola"
+      },
+      {
+        "id": "kelly@thefractionals.ai",
+        "company": "The Fractionals",
+        "email": "kelly@thefractionals.ai",
+        "name": "Kelly Morton",
+        "seenAt": "2026-11-30T07:40:00Z",
+        "source": "calendar"
       },
       {
         "id": "kelsie.trigger@voyagertechnologies.com",
@@ -61890,6 +62384,14 @@
         "name": "Meg Durkin",
         "seenAt": "2026-11-25T07:36:14Z",
         "source": "outlook"
+      },
+      {
+        "id": "mark.sprenger@voyagertechnologies.com",
+        "company": "Voyager Technologies",
+        "email": "mark.sprenger@voyagertechnologies.com",
+        "name": "Mark Sprenger",
+        "seenAt": "2026-11-30T07:40:00Z",
+        "source": "calendar"
       },
       {
         "id": "marshalwood@hotmail.com",
@@ -62426,6 +62928,22 @@
         "name": "Stephen Ellsworth",
         "seenAt": "2026-11-24T07:38:29Z",
         "source": "outlook"
+      },
+      {
+        "id": "steve@grampartners.com",
+        "company": "Gram Partners",
+        "email": "steve@grampartners.com",
+        "name": "Steve Finder",
+        "seenAt": "2026-11-30T07:40:00Z",
+        "source": "calendar"
+      },
+      {
+        "id": "thomas@allinfinance.co",
+        "company": "All In Finance",
+        "email": "thomas@allinfinance.co",
+        "name": "Thomas DeVito",
+        "seenAt": "2026-11-30T07:40:00Z",
+        "source": "calendar"
       },
       {
         "id": "tony.e.christensen@gmail.com",
@@ -64333,6 +64851,234 @@
         "createdAt": "2026-11-27T13:52:00.000Z",
         "date": "2026-11-27",
         "id": "ix1795787520000",
+        "kind": "bd",
+        "step": "fu1",
+        "type": "touch"
+      },
+      {
+        "campaignId": "mpc1795371548110267",
+        "channel": "email-followup",
+        "company": "INSPYR Solutions",
+        "contactId": "g1795372609066443",
+        "createdAt": "2026-11-30T13:53:03.618Z",
+        "date": "2026-11-30",
+        "id": "ix179604678361800",
+        "kind": "mpc",
+        "step": "fu2",
+        "type": "touch"
+      },
+      {
+        "campaignId": "mpc1795371548110267",
+        "channel": "email-followup",
+        "company": "True Anomaly",
+        "contactId": "g1795372622719544",
+        "createdAt": "2026-11-30T13:53:03.618Z",
+        "date": "2026-11-30",
+        "id": "ix179604678361801",
+        "kind": "mpc",
+        "step": "fu2",
+        "type": "touch"
+      },
+      {
+        "campaignId": "mpc1795371548110267",
+        "channel": "email-followup",
+        "company": "NUVIEW",
+        "contactId": "g1795210470702234",
+        "createdAt": "2026-11-30T13:53:03.618Z",
+        "date": "2026-11-30",
+        "id": "ix179604678361802",
+        "kind": "mpc",
+        "step": "fu2",
+        "type": "touch"
+      },
+      {
+        "campaignId": "mpc1795371548110267",
+        "channel": "email-followup",
+        "company": "York Space Systems",
+        "contactId": "nw209",
+        "createdAt": "2026-11-30T13:53:03.618Z",
+        "date": "2026-11-30",
+        "id": "ix179604678361803",
+        "kind": "mpc",
+        "step": "fu2",
+        "type": "touch"
+      },
+      {
+        "campaignId": "mpc1795371548110267",
+        "channel": "email-followup",
+        "company": "General Atomics",
+        "contactId": "g1795372637621929",
+        "createdAt": "2026-11-30T13:53:03.618Z",
+        "date": "2026-11-30",
+        "id": "ix179604678361804",
+        "kind": "mpc",
+        "step": "fu2",
+        "type": "touch"
+      },
+      {
+        "campaignId": "mpc1795371548110267",
+        "channel": "email-followup",
+        "company": "Rocket Lab",
+        "contactId": "g1795372641888474",
+        "createdAt": "2026-11-30T13:53:03.618Z",
+        "date": "2026-11-30",
+        "id": "ix179604678361805",
+        "kind": "mpc",
+        "step": "fu2",
+        "type": "touch"
+      },
+      {
+        "campaignId": "mpc1795371548110267",
+        "channel": "email-followup",
+        "company": "Muon Space",
+        "contactId": "g1795372643595356",
+        "createdAt": "2026-11-30T13:53:03.618Z",
+        "date": "2026-11-30",
+        "id": "ix179604678361806",
+        "kind": "mpc",
+        "step": "fu2",
+        "type": "touch"
+      },
+      {
+        "campaignId": "mpc1795371548110267",
+        "channel": "email-followup",
+        "company": "Sceye",
+        "contactId": "g1795372841584128",
+        "createdAt": "2026-11-30T13:53:03.618Z",
+        "date": "2026-11-30",
+        "id": "ix179604678361807",
+        "kind": "mpc",
+        "step": "fu2",
+        "type": "touch"
+      },
+      {
+        "campaignId": "mpc1795371548110267",
+        "channel": "email-followup",
+        "company": "AST SpaceMobile",
+        "contactId": "g1795372853979581",
+        "createdAt": "2026-11-30T13:54:59.092Z",
+        "date": "2026-11-30",
+        "id": "ix179604689909200",
+        "kind": "mpc",
+        "step": "fu2",
+        "type": "touch"
+      },
+      {
+        "campaignId": "mpc1795371548110267",
+        "channel": "email-followup",
+        "company": "Vitesse Systems",
+        "contactId": "g1795372866580666",
+        "createdAt": "2026-11-30T13:54:59.092Z",
+        "date": "2026-11-30",
+        "id": "ix179604689909201",
+        "kind": "mpc",
+        "step": "fu2",
+        "type": "touch"
+      },
+      {
+        "campaignId": "mpc1795371548110267",
+        "channel": "email-followup",
+        "company": "Ensign Bickford Aerospace & Defense (EBAD)",
+        "contactId": "g1795372873157296",
+        "createdAt": "2026-11-30T13:54:59.092Z",
+        "date": "2026-11-30",
+        "id": "ix179604689909202",
+        "kind": "mpc",
+        "step": "fu2",
+        "type": "touch"
+      },
+      {
+        "campaignId": "mpc1795371548110267",
+        "channel": "email-followup",
+        "company": "Odyssey Space Research",
+        "contactId": "g1795372885805181",
+        "createdAt": "2026-11-30T13:54:59.092Z",
+        "date": "2026-11-30",
+        "id": "ix179604689909203",
+        "kind": "mpc",
+        "step": "fu2",
+        "type": "touch"
+      },
+      {
+        "campaignId": "mpc1795371548110267",
+        "channel": "email-followup",
+        "company": "Innoflight",
+        "contactId": "g1795372892403475",
+        "createdAt": "2026-11-30T13:54:59.092Z",
+        "date": "2026-11-30",
+        "id": "ix179604689909204",
+        "kind": "mpc",
+        "step": "fu2",
+        "type": "touch"
+      },
+      {
+        "campaignId": "mpc1795371548110267",
+        "channel": "email-followup",
+        "company": "Millennium Space Systems, A Boeing Company",
+        "contactId": "g1795372812670811",
+        "createdAt": "2026-11-30T13:54:59.092Z",
+        "date": "2026-11-30",
+        "id": "ix179604689909205",
+        "kind": "mpc",
+        "step": "fu2",
+        "type": "touch"
+      },
+      {
+        "campaignId": "mpc1795371548110267",
+        "channel": "email-followup",
+        "company": "Red Canyon Engineering & Software",
+        "contactId": "g1795372832132629",
+        "createdAt": "2026-11-30T13:54:59.092Z",
+        "date": "2026-11-30",
+        "id": "ix179604689909206",
+        "kind": "mpc",
+        "step": "fu2",
+        "type": "touch"
+      },
+      {
+        "campaignId": "bd-bd-20261123-karman-space-defense",
+        "channel": "email-followup",
+        "company": "Karman Space & Defense",
+        "contactId": "g1795433297942",
+        "createdAt": "2026-11-30T13:54:59.092Z",
+        "date": "2026-11-30",
+        "id": "ix179604689909207",
+        "kind": "bd",
+        "step": "fu2",
+        "type": "touch"
+      },
+      {
+        "campaignId": "bd-bd-20261126-a-i-solutions",
+        "channel": "email-followup",
+        "company": "a.i. solutions",
+        "contactId": "ac-cla072-christy-fenner",
+        "createdAt": "2026-11-30T13:55:56.108Z",
+        "date": "2026-11-30",
+        "id": "ix179604695610800",
+        "kind": "bd",
+        "step": "fu1",
+        "type": "touch"
+      },
+      {
+        "campaignId": "bd-bd-20261126-busek",
+        "channel": "email-followup",
+        "company": "Busek",
+        "contactId": "ac-cla047-stephen-kimball",
+        "createdAt": "2026-11-30T13:55:56.108Z",
+        "date": "2026-11-30",
+        "id": "ix179604695610801",
+        "kind": "bd",
+        "step": "fu1",
+        "type": "touch"
+      },
+      {
+        "campaignId": "bd-bd-20261126-spaceworks-enterprises",
+        "channel": "email-followup",
+        "company": "SpaceWorks Enterprises",
+        "contactId": "nwtd081",
+        "createdAt": "2026-11-30T13:55:56.108Z",
+        "date": "2026-11-30",
+        "id": "ix179604695610802",
         "kind": "bd",
         "step": "fu1",
         "type": "touch"
@@ -67533,6 +68279,25 @@
         "why": "Launched May 2026 with a $12M seed for a Casimir-effect quantum energy chip; won a SpaceWERX STTR Phase I in Aug 2026"
       },
       {
+        "company": "Covenant",
+        "createdAt": "2026-11-30T07:51:00.000Z",
+        "dismissed": false,
+        "foundISO": "2026-09-09",
+        "id": "ne-covenant",
+        "location": "Grand Prairie, TX",
+        "sector": "Missiles / long-range strike",
+        "skills": [
+          "Propulsion",
+          "Avionics",
+          "GNC",
+          "Manufacturing"
+        ],
+        "source": "Dallas Innovates",
+        "stage": "Stealth",
+        "url": "https://dallasinnovates.com/defense-startup-covenant-exits-stealth-with-grand-prairie-missile-factory-and-250m-raise/",
+        "why": "Exited stealth Sep 2026 with $250M (a16z, Thiel) and a Grand Prairie, TX missile factory; builds Anthem, a low-cost long-range deep-strike cruise missile the US Army is flight-testing; ~$150M order book"
+      },
+      {
         "company": "Ethos Space Resources",
         "createdAt": "2026-11-27T07:51:00.000Z",
         "dismissed": false,
@@ -67628,6 +68393,25 @@
         "why": "Ex-SpaceX Starlink / Amazon Leo founder; $10M seed (~$14M total) for fully reusable satellites; Delphi demo flight 2027"
       },
       {
+        "company": "Mara",
+        "createdAt": "2026-11-30T07:51:00.000Z",
+        "dismissed": false,
+        "foundISO": "2026-08-26",
+        "id": "ne-mara",
+        "location": "San Francisco, CA",
+        "sector": "Counter-drone",
+        "skills": [
+          "Autonomy",
+          "GNC",
+          "Avionics",
+          "Software"
+        ],
+        "source": "SiliconANGLE",
+        "stage": "Seed",
+        "url": "https://siliconangle.com/2026/08/26/autonomous-drone-intercept-startup-mara-raises-7m-to-secure-the-modern-battlefield/",
+        "why": "$7M seed (Khosla, a16z Speedrun) to build Spike, a low-cost autonomous counter-drone / counter-swarm interceptor for the modern battlefield"
+      },
+      {
         "company": "Orbital Operations",
         "createdAt": "2026-11-28T07:51:00.000Z",
         "dismissed": false,
@@ -67685,6 +68469,25 @@
         "why": "Atlanta YC startup; $7.1M seed (Dec 2025) for reusable reentry vehicles / returnable satellites (microgravity-as-a-service, ENOS)"
       },
       {
+        "company": "Singularity",
+        "createdAt": "2026-11-30T07:51:00.000Z",
+        "dismissed": false,
+        "foundISO": "2026-07-17",
+        "id": "ne-singularity",
+        "location": "Los Angeles, CA",
+        "sector": "Air defense",
+        "skills": [
+          "Avionics",
+          "GNC",
+          "Propulsion",
+          "Manufacturing"
+        ],
+        "source": "Tectonic Defense",
+        "stage": "Seed",
+        "url": "https://www.tectonicdefense.com/interceptor-startup-singularity-emerges-from-stealth-with-an-80m-series-a-at-a-400m-valuation/",
+        "why": "Out of stealth Jul 2026 with an $80M Series A ($400M val; Khosla, Felicis) for low-cost air-defense interceptors vs cheap drones/munitions; team drawn from SpaceX, Anduril, Lockheed, Tesla"
+      },
+      {
         "company": "SQUID3 Space",
         "createdAt": "2026-11-27T07:51:00.000Z",
         "dismissed": false,
@@ -67723,6 +68526,25 @@
         "why": "Out of stealth Oct 2026 with $5M pre-seed; power systems for directed energy, fusion & propulsion, plus high-power microwave counter-drone systems"
       },
       {
+        "company": "Surtr Defense Systems",
+        "createdAt": "2026-11-30T07:51:00.000Z",
+        "dismissed": false,
+        "foundISO": "2026-07-08",
+        "id": "ne-surtr-defense-systems",
+        "location": "US",
+        "sector": "Counter-UAS software",
+        "skills": [
+          "Software",
+          "Autonomy",
+          "Systems",
+          "RF"
+        ],
+        "source": "Tectonic Defense",
+        "stage": "Seed",
+        "url": "https://www.tectonicdefense.com/exclusive-surtr-raises-5m-seed-for-c-uas-integration/",
+        "why": "YC (P26) counter-drone startup; $4.8M seed to unify multiple C-UAS systems onto one operator screen"
+      },
+      {
         "company": "Valkryn",
         "createdAt": "2026-11-29T07:51:00.000Z",
         "dismissed": false,
@@ -67753,33 +68575,53 @@
         "skill": "ghostwriter",
         "summary": "4 LinkedIn drafts written to approvals for w/c 30 Nov 2026",
         "why": "Sunday ghostwriter run: Thanksgiving-week roundup; Granola themes = contractor hours/budget not set aside (case study), declining an out-of-scope machinist brief, contract-first speed vs permanent bar"
+      },
+      {
+        "id": "pitch-20261130-1445",
+        "abstained": 1,
+        "at": "2026-11-30T14:45:00.000Z",
+        "bullseye": "Systems Engineering",
+        "company": "KSAT Inc.",
+        "comparables": [
+          "Quindar",
+          "York Space Systems",
+          "Astro Digital",
+          "AST SpaceMobile"
+        ],
+        "enrichCredits": 0,
+        "lessonsApplied": [],
+        "shortlistCandidateIds": [],
+        "shortlistCount": 0,
+        "signal": "Hiring: Contract - Space Systems Engineer, Denver CO (duration of program hardware build and integration), posted 28 Nov 2026; KSAT Denver also advertising ground systems, antenna and lunar network roles",
+        "skill": "pitch",
+        "summary": "Signal-led BD credentials deck for KSAT Inc. on the contract Space Systems Engineer (Denver) signal. Bullseye Systems Engineering (84). No 10/10 bench match so no shortlist slide; 'qualification to offer inside a week' line left out as unverified."
       }
     ],
     "health": [
       {
         "id": "aftercare",
-        "lastRun": "2026-11-29T07:46:35.000Z",
+        "lastRun": "2026-11-30T07:47:30.000Z",
         "name": "Aftercare drafts",
-        "note": "nothing due",
+        "note": "3 drafted, 0 held",
         "ok": true
       },
       {
         "id": "backup",
-        "lastRun": "2026-11-29T02:36:30Z",
+        "lastRun": "2026-11-30T02:40:00Z",
         "name": "Nightly backup",
-        "note": "3,364 records; GitHub push OK",
+        "note": "3,380 records; GitHub push OK",
         "ok": true
       },
       {
         "id": "candidateSync",
-        "lastRun": "2026-11-29T22:29:30Z",
+        "lastRun": "2026-11-30T22:30:00Z",
         "name": "Candidate call sync",
         "note": "0 synced from digest; no new candidate calls in the last 2 days",
         "ok": true
       },
       {
         "id": "contactFinder",
-        "lastRun": "2026-11-29T06:46:00Z",
+        "lastRun": "2026-11-30T06:48:00Z",
         "name": "New-client contact finder",
         "note": "0 clients due, 0 contacts added; 14 uncovered clients all tried in last 30 days with no FullEnrich matches",
         "ok": true
@@ -67787,9 +68629,9 @@
       {
         "fired": [],
         "id": "dispatcher",
-        "lastRun": "2026-11-29T21:10:00Z",
+        "lastRun": "2026-11-30T21:12:00Z",
         "name": "Hourly dispatcher",
-        "note": "nothing waiting (pool builder skipped, after 20:00)",
+        "note": "nothing waiting (bench pool skipped: after 20:00)",
         "ok": true
       },
       {
@@ -67802,23 +68644,23 @@
       },
       {
         "id": "emailHarvest",
-        "lastRun": "2026-11-29T07:38:00Z",
+        "lastRun": "2026-11-30T07:40:00Z",
         "name": "Email harvest",
-        "note": "0 new; all 61 harvested contacts already staged, 0 network fills. All 3 sources OK.",
+        "note": "6 new candidate emails staged, 0 network fills. All 3 sources OK (Granola, Outlook, calendar).",
         "ok": true
       },
       {
         "id": "fundingRefresh",
-        "lastRun": "2026-11-29T06:20:00Z",
+        "lastRun": "2026-11-30T06:25:00Z",
         "name": "Funding + profile refresh",
-        "note": "0 profiles due; 0 funding updated; 26 B/C-tier stages still unsourceable (re-checked 4, nothing new)",
+        "note": "0 profiles due; 0 funding updated; 26 B/C-tier stages still unsourceable (re-checked 14, nothing new)",
         "ok": true
       },
       {
         "id": "granolaDigest",
-        "lastRun": "2026-11-29T22:03:00Z",
+        "lastRun": "2026-11-30T22:03:00Z",
         "name": "Granola digest",
-        "note": "0 meetings digested (no new or changed notes since last run)",
+        "note": "0 meetings digested (no new or changed notes Matt attended since last run)",
         "ok": true
       },
       {
@@ -67844,14 +68686,14 @@
       },
       {
         "id": "newEntrants",
-        "lastRun": "2026-11-29T07:51:00.000Z",
+        "lastRun": "2026-11-30T07:51:00.000Z",
         "name": "New-entrants scout",
-        "note": "2 new entrants added (Applied Atomics, Valkryn)",
+        "note": "4 new entrants added (Singularity, Covenant, Mara, Surtr)",
         "ok": true
       },
       {
         "id": "pitchWriter",
-        "lastRun": "2026-11-27T19:48:01Z",
+        "lastRun": "2026-11-30T19:48:19Z",
         "name": "Pitch writer",
         "note": "nothing queued",
         "ok": true
@@ -67865,23 +68707,23 @@
       },
       {
         "id": "recommender",
-        "lastRun": "2026-11-27T12:25:00.000Z",
+        "lastRun": "2026-11-30T12:32:00.000Z",
         "name": "Call list",
-        "note": "Midday: 0 new cards. Cadence cap full (30 pending from morning); 4 priority already pending; remaining priority accounts (SpaceX, Northwood, Blue Origin, Boeing, Amazon Leo, Viasat hot) were declined in the last 2 days, so skipped; 0 reach-backs (Voyager 8 Dec, Lyntris 7 Dec already set)",
+        "note": "Midday: 0 new cards. Priority all covered: 5 pending (Viasat, Airbus x2 hot; Textron, Velo3D, Iridium); Northwood, SpaceX, Amazon Leo, Blue Origin, Boeing BDS, Shield AI declined 26 Nov with no new signal; Quantum Space touched 23 Nov. Cadence cap full (30 cadence cards still pending from 27 Nov). 0 reach-backs (Voyager 8 Dec, Lyntris 7 Dec already set).",
         "ok": true
       },
       {
         "id": "sendWorker",
-        "lastRun": "2026-11-30T02:00:00Z",
+        "lastRun": "2026-12-01T02:00:00Z",
         "name": "Outlook send worker",
         "note": "queue empty",
         "ok": true
       },
       {
         "id": "signalBd",
-        "lastRun": "2026-11-27T14:25:20.000Z",
+        "lastRun": "2026-11-30T14:45:00.000Z",
         "name": "Signal-led BD",
-        "note": "1 spec-in (Redwire); other fresh signals already in live outreach, on hold or touched this week",
+        "note": "1 spec-in (Slingshot), 1 credentials (KSAT)",
         "ok": true
       },
       {
@@ -67893,9 +68735,9 @@
       },
       {
         "id": "touchlog",
-        "lastRun": "2026-11-29T17:22:00Z",
+        "lastRun": "2026-11-30T17:22:00Z",
         "name": "Touch log",
-        "note": "0 new; digest empty/stale (last run 28 Nov 22:03), Granola fallback found only cancelled Jason Miller call; new inbound only candidate Calendly bookings (Andrew James, Jeff Barrasso), none known clients",
+        "note": "1 touch (email: Amy Zhou, Varda), 0 new roles; digest stale (last 29 Nov), no Granola calls since 27 Nov",
         "ok": true
       }
     ]
@@ -67907,26 +68749,26 @@
     "candidates": 62,
     "signals": 394,
     "book": 10,
-    "approvals": 469,
-    "calendar": 53,
+    "approvals": 478,
+    "calendar": 57,
     "feeds": 2,
     "outbox": 0,
     "aftercare": 0,
-    "aftercare_log": 10,
-    "outreach_log": 35,
+    "aftercare_log": 13,
+    "outreach_log": 37,
     "bd_queue": 0,
-    "candidate_emails": 220,
+    "candidate_emails": 226,
     "weekblocks": 0,
     "weekplan": 0,
-    "interactions": 156,
+    "interactions": 175,
     "mpc_campaigns": 3,
     "mpc_owned": 3,
     "timesheets": 1,
     "lgws_timesheets": 2,
     "granola_digest": 21,
-    "newentrants": 14,
+    "newentrants": 18,
     "lessons": 0,
-    "skill_runs": 1,
+    "skill_runs": 2,
     "health": 20
   }
 }
