@@ -1,7 +1,7 @@
 {
   "schema": "evona-launchpad-backup/v1",
-  "backup_date": "2026-12-01",
-  "generated_at": "2026-12-01T02:35:37Z",
+  "backup_date": "2026-12-02",
+  "generated_at": "2026-12-02T02:36:09.718466Z",
   "source": "EVONA Launchpad dashboard DB",
   "collections": {
     "register": [
@@ -2735,7 +2735,10 @@
       {
         "addedAt": "2026-11-25",
         "company": "SAIC",
-        "email": "",
+        "email": "cory.pike@saic.com",
+        "emailAt": "2026-12-01T09:12:18Z",
+        "emailSource": "fullenrich",
+        "enrichReason": "signal: hiring 2026-11-26",
         "grade": "C",
         "hygieneAt": "2026-11-29T19:29:03.000Z",
         "id": "ac-cla009-cory-pike",
@@ -2753,7 +2756,10 @@
       {
         "addedAt": "2026-11-25",
         "company": "SAIC",
-        "email": "",
+        "email": "doc.robinson@saic.com",
+        "emailAt": "2026-12-01T09:12:18Z",
+        "emailSource": "fullenrich",
+        "enrichReason": "signal: hiring 2026-11-26",
         "grade": "C",
         "id": "ac-cla009-doc-robinson",
         "kind": "network",
@@ -14104,7 +14110,8 @@
         "source": "bd_outreach",
         "terms": "None",
         "tier": "C",
-        "updatedAt": "2026-11-26T20:13:18.758Z"
+        "updatedAt": "2026-11-26T20:13:18.758Z",
+        "watchedAt": "2026-12-01T08:42:00Z"
       },
       {
         "buyingTrigger": "MPC: Senior propulsion project engineer with solid rocket motor and launch vehicle integration experience (2026-11-23)",
@@ -17511,7 +17518,7 @@
         "contactsAutoN": 3,
         "domain": "novo.space",
         "fundingAt": "2026-11-18",
-        "fundingCheckedAt": "2026-11-25T13:12:12Z",
+        "fundingCheckedAt": "2026-12-01T06:10:00Z",
         "fundingSrc": "research",
         "fundingStage": "",
         "groups": [
@@ -17739,7 +17746,7 @@
         "contactsAutoN": 1,
         "domain": "earthtraq.space",
         "fundingAt": "2026-11-18",
-        "fundingCheckedAt": "2026-11-25T13:12:12Z",
+        "fundingCheckedAt": "2026-12-01T06:10:00Z",
         "fundingSrc": "research",
         "fundingStage": "",
         "groups": [
@@ -18981,7 +18988,7 @@
         "company": "Rhodium Scientific",
         "domain": "rhodium-scientific.com",
         "fundingAt": "2026-11-18",
-        "fundingCheckedAt": "2026-11-25T13:12:12Z",
+        "fundingCheckedAt": "2026-12-01T06:10:00Z",
         "fundingSrc": "research",
         "fundingStage": "",
         "groups": [
@@ -20319,7 +20326,7 @@
       },
       {
         "company": "Neutralino Space",
-        "fundingCheckedAt": "2026-11-26T17:20:00Z",
+        "fundingCheckedAt": "2026-12-01T06:10:00Z",
         "fundingSrc": "research",
         "groups": [
           "Earth Observation",
@@ -20350,7 +20357,8 @@
         "lastRound": "Series C · $375M · 19 Nov 2026",
         "profileSrc": "Industry Atlas",
         "tier": "B",
-        "updatedAt": "2026-11-26T20:13:19.384Z"
+        "updatedAt": "2026-11-26T20:13:19.384Z",
+        "watchedAt": "2026-12-01T08:42:00Z"
       },
       {
         "company": "Sceye",
@@ -20394,7 +20402,8 @@
         "profileSrc": "Industry Atlas",
         "region": "Hawthorne, CA",
         "tier": "B",
-        "updatedAt": "2026-11-26T20:13:20.291Z"
+        "updatedAt": "2026-11-26T20:13:20.291Z",
+        "watchedAt": "2026-12-01T08:42:00Z"
       },
       {
         "company": "i-Space",
@@ -20592,7 +20601,8 @@
         "tierAuto": true,
         "tierPrev": "A",
         "tierWhy": "Placed before — no live contractor",
-        "updatedAt": "2026-11-26T20:13:24.007Z"
+        "updatedAt": "2026-11-26T20:13:24.007Z",
+        "watchedAt": "2026-12-01T08:42:00Z"
       },
       {
         "company": "Muon Space",
@@ -20840,7 +20850,8 @@
         "tierAuto": true,
         "tierPrev": "A*",
         "tierWhy": "Live contractor on 40h/wk",
-        "updatedAt": "2026-11-26T20:13:28.413Z"
+        "updatedAt": "2026-11-26T20:13:28.413Z",
+        "watchedAt": "2026-12-01T08:42:00Z"
       },
       {
         "company": "Xona Space Systems",
@@ -21098,7 +21109,8 @@
         "lastRound": "IPO · $868M · Aug 2025",
         "profileSrc": "Industry Atlas",
         "tier": "C",
-        "updatedAt": "2026-11-26T20:13:36.622Z"
+        "updatedAt": "2026-11-26T20:13:36.622Z",
+        "watchedAt": "2026-12-01T08:42:00Z"
       },
       {
         "buyingTrigger": "Funding round",
@@ -21122,7 +21134,8 @@
         "tierAuto": true,
         "tierPrev": "A",
         "tierWhy": "Live contractor on 40h/wk",
-        "updatedAt": "2026-11-26T20:13:37.430Z"
+        "updatedAt": "2026-11-26T20:13:37.430Z",
+        "watchedAt": "2026-12-01T08:42:00Z"
       },
       {
         "company": "ICEYE US",
@@ -21155,7 +21168,8 @@
         "lastRound": "Series D extension · $308M · Sep 2026",
         "profileSrc": "Industry Atlas",
         "tier": "C",
-        "updatedAt": "2026-11-26T20:13:38.753Z"
+        "updatedAt": "2026-11-26T20:13:38.753Z",
+        "watchedAt": "2026-12-01T08:42:00Z"
       },
       {
         "company": "Lodestar US",
@@ -21368,7 +21382,8 @@
         "sites": [],
         "terms": "",
         "tier": "B",
-        "updatedAt": "2026-11-26T20:13:44.281Z"
+        "updatedAt": "2026-11-26T20:13:44.281Z",
+        "watchedAt": "2026-12-01T08:42:00Z"
       },
       {
         "company": "Inversion",
@@ -21421,7 +21436,8 @@
         "profileSrc": "Industry Atlas",
         "region": "Torrance, CA / Seattle, WA",
         "tier": "C",
-        "updatedAt": "2026-11-26T20:13:45.927Z"
+        "updatedAt": "2026-11-26T20:13:45.927Z",
+        "watchedAt": "2026-12-01T08:42:00Z"
       },
       {
         "company": "NUVIEW",
@@ -21604,7 +21620,7 @@
       {
         "buyingTrigger": "Satellite Systems I&T Engineer – HWIL/SWIL (Contract)",
         "company": "Red Canyon Engineering & Software",
-        "fundingCheckedAt": "2026-11-26T17:20:00Z",
+        "fundingCheckedAt": "2026-12-01T06:10:00Z",
         "groups": [
           "Space Domain Awareness, Ground & Software",
           "Engineering Services"
@@ -21704,7 +21720,8 @@
         "profileSrc": "Industry Atlas",
         "region": "Denver, CO",
         "tier": "B",
-        "updatedAt": "2026-11-26T20:13:55.229Z"
+        "updatedAt": "2026-11-26T20:13:55.229Z",
+        "watchedAt": "2026-12-01T08:42:00Z"
       },
       {
         "company": "Helios Space Technologies",
@@ -21788,7 +21805,8 @@
         "lastRound": "Series D · $730M · Nov 2026",
         "profileSrc": "Industry Atlas",
         "tier": "B",
-        "updatedAt": "2026-11-26T20:13:55.506Z"
+        "updatedAt": "2026-11-26T20:13:55.506Z",
+        "watchedAt": "2026-12-01T08:42:00Z"
       },
       {
         "company": "BlackSky",
@@ -21868,7 +21886,8 @@
         "profileAt": "2026-11-24T21:10:00Z",
         "profileSrc": "research",
         "tier": "B",
-        "updatedAt": "2026-11-20T16:15:00.000Z"
+        "updatedAt": "2026-11-20T16:15:00.000Z",
+        "watchedAt": "2026-12-01T08:42:00Z"
       },
       {
         "company": "Archer Aviation",
@@ -21905,7 +21924,8 @@
         "lastRound": "Series E · $300M · May 2026",
         "profileSrc": "Industry Atlas",
         "tier": "C",
-        "updatedAt": "2026-11-26T20:13:29.826Z"
+        "updatedAt": "2026-11-26T20:13:29.826Z",
+        "watchedAt": "2026-12-01T08:42:00Z"
       },
       {
         "company": "D-Orbit",
@@ -22037,7 +22057,8 @@
         "tierAuto": true,
         "tierPrev": "A",
         "tierWhy": "Live contractor(s) under 40h/wk",
-        "updatedAt": "2026-11-24T14:25:13.824Z"
+        "updatedAt": "2026-11-24T14:25:13.824Z",
+        "watchedAt": "2026-12-01T08:42:00Z"
       },
       {
         "company": "Parallax Space",
@@ -22118,7 +22139,7 @@
         "company": "Lyra Systems",
         "contactsAutoAt": "2026-11-24T20:44:50.000Z",
         "contactsAutoN": 0,
-        "fundingCheckedAt": "2026-11-26T17:20:00Z",
+        "fundingCheckedAt": "2026-12-01T06:10:00Z",
         "fundingSrc": "research",
         "groups": [
           "Defence & National Security",
@@ -22155,7 +22176,8 @@
         "tierAuto": true,
         "tierPrev": "A",
         "tierWhy": "Live contractor(s) under 40h/wk",
-        "updatedAt": "2026-11-26T20:13:33.808Z"
+        "updatedAt": "2026-11-26T20:13:33.808Z",
+        "watchedAt": "2026-12-01T08:42:00Z"
       },
       {
         "company": "West Coast Solutions",
@@ -22182,11 +22204,13 @@
         "tierAuto": true,
         "tierPrev": "A*",
         "tierWhy": "40h/wk contract ended 2026-10-16 — tier held until 2027-01-15",
-        "updatedAt": "2026-11-20T22:04:00.607Z"
+        "updatedAt": "2026-11-20T22:04:00.607Z",
+        "watchedAt": "2026-12-01T08:42:00Z"
       },
       {
         "company": "Mach Industries",
         "fundingAt": "2026-09-01",
+        "fundingCheckedAt": "2026-12-01T06:10:00Z",
         "fundingSrc": "signal",
         "fundingStage": "Series C",
         "groups": [
@@ -22229,7 +22253,8 @@
         "tierAuto": true,
         "tierPrev": "A*",
         "tierWhy": "40h/wk contract ended 2026-11-13 — tier held until 2027-02-12",
-        "updatedAt": "2026-11-26T20:13:34.134Z"
+        "updatedAt": "2026-11-26T20:13:34.134Z",
+        "watchedAt": "2026-12-01T08:42:00Z"
       },
       {
         "company": "AstronetX",
@@ -22404,13 +22429,17 @@
       },
       {
         "company": "Skyloom Global",
-        "fundingCheckedAt": "2026-11-26T17:20:00Z",
+        "fundingAt": "2026-12-01",
+        "fundingCheckedAt": "2026-12-01T06:10:00Z",
+        "fundingSrc": "research",
+        "fundingStage": "Series A",
         "groups": [
           "Satellite Communications",
           "Components & Subsystems"
         ],
         "id": "cli65",
         "kind": "client",
+        "lastRound": "Series A · $29.4M · Nov 2023",
         "pHQ": "Broomfield, CO",
         "pRole": "Builds optical communication terminals and relay networks for satellite and space data links.",
         "pSector": "satcom",
@@ -22458,7 +22487,8 @@
         "tierAuto": true,
         "tierPrev": "A",
         "tierWhy": "Live contractor(s) under 40h/wk",
-        "updatedAt": "2026-11-26T20:13:39.362Z"
+        "updatedAt": "2026-11-26T20:13:39.362Z",
+        "watchedAt": "2026-12-01T08:42:00Z"
       },
       {
         "company": "Power Device Corporation",
@@ -22679,7 +22709,8 @@
         "lastRound": "Series E · $1B · Sep 2026",
         "profileSrc": "Industry Atlas",
         "tier": "B",
-        "updatedAt": "2026-11-26T20:13:45.927Z"
+        "updatedAt": "2026-11-26T20:13:45.927Z",
+        "watchedAt": "2026-12-01T08:42:00Z"
       },
       {
         "buyingTrigger": "Commercial Manager – Contract (part-time MSA negotiator, Muscle Shoals)",
@@ -22727,7 +22758,8 @@
         "lastRound": "",
         "profileSrc": "Industry Atlas",
         "tier": "B",
-        "updatedAt": "2026-11-26T20:13:47.544Z"
+        "updatedAt": "2026-11-26T20:13:47.544Z",
+        "watchedAt": "2026-12-01T08:42:00Z"
       },
       {
         "company": "AiTech Systems",
@@ -22851,7 +22883,7 @@
       },
       {
         "company": "Bastion Technologies",
-        "fundingCheckedAt": "2026-11-26T17:20:00Z",
+        "fundingCheckedAt": "2026-12-01T06:10:00Z",
         "groups": [
           "Engineering Services"
         ],
@@ -22885,7 +22917,8 @@
         "profileSrc": "Industry Atlas",
         "region": "Los Angeles, CA",
         "tier": "C",
-        "updatedAt": "2026-11-26T20:13:49.593Z"
+        "updatedAt": "2026-11-26T20:13:49.593Z",
+        "watchedAt": "2026-12-01T08:42:00Z"
       },
       {
         "company": "Teledyne Brown Engineering",
@@ -22938,7 +22971,8 @@
         "tierAuto": true,
         "tierPrev": "B",
         "tierWhy": "Live contractor(s) under 40h/wk",
-        "updatedAt": "2026-11-26T20:13:50.842Z"
+        "updatedAt": "2026-11-26T20:13:50.842Z",
+        "watchedAt": "2026-12-01T08:42:00Z"
       },
       {
         "company": "IonQ",
@@ -26816,7 +26850,7 @@
         "hireTags": [],
         "id": "g1795461313507523",
         "kind": "network",
-        "lastTouch": "2026-11-26",
+        "lastTouch": "2026-12-01",
         "linkedin": "https://www.linkedin.com/in/david-h-1989622",
         "location": "Dallas, Texas, US",
         "mpc": {
@@ -26846,7 +26880,7 @@
         "hireTags": [],
         "id": "g1795461321759651",
         "kind": "network",
-        "lastTouch": "2026-11-23",
+        "lastTouch": "2026-12-01",
         "linkedin": "https://www.linkedin.com/in/sylvia-david-west-8a451131",
         "location": "Rochester, New York, US",
         "mpc": {
@@ -26899,7 +26933,7 @@
         "hireTags": [],
         "id": "g1795461326711547",
         "kind": "network",
-        "lastTouch": "2026-11-23",
+        "lastTouch": "2026-12-01",
         "linkedin": "https://www.linkedin.com/in/joe-carleone-b3419210",
         "location": "Las Vegas, Nevada, US",
         "mpc": {
@@ -26929,7 +26963,7 @@
         "hireTags": [],
         "id": "g1795461330906821",
         "kind": "network",
-        "lastTouch": "2026-11-23",
+        "lastTouch": "2026-12-01",
         "linkedin": "https://www.linkedin.com/in/taylorsjoberg",
         "location": "Minneapolis, Minnesota, US",
         "mpc": {
@@ -26982,7 +27016,7 @@
         "hireTags": [],
         "id": "g1795461335517656",
         "kind": "network",
-        "lastTouch": "2026-11-23",
+        "lastTouch": "2026-12-01",
         "linkedin": "https://www.linkedin.com/in/billy-walkingstick-0249201",
         "location": "Mesa, Arizona, US",
         "mpc": {
@@ -27012,7 +27046,7 @@
         "hireTags": [],
         "id": "g1795461339773293",
         "kind": "network",
-        "lastTouch": "2026-11-26",
+        "lastTouch": "2026-12-01",
         "linkedin": "https://www.linkedin.com/in/aprilcuaresma",
         "location": "Los Angeles, California, US",
         "mpc": {
@@ -27065,7 +27099,7 @@
         "hireTags": [],
         "id": "g1795461344846825",
         "kind": "network",
-        "lastTouch": "2026-11-23",
+        "lastTouch": "2026-12-01",
         "linkedin": "https://www.linkedin.com/in/sean-keon-b55a86",
         "location": "Weatogue, Connecticut, US",
         "mpc": {
@@ -27141,7 +27175,7 @@
         "hireTags": [],
         "id": "g1795461358646962",
         "kind": "network",
-        "lastTouch": "2026-11-23",
+        "lastTouch": "2026-12-01",
         "linkedin": "https://www.linkedin.com/in/dr-wes-naylor-73237813",
         "location": "Winter Park, Florida, US",
         "mpc": {
@@ -28872,7 +28906,7 @@
         "grade": "C",
         "id": "nw212",
         "kind": "network",
-        "lastTouch": "2026-11-23",
+        "lastTouch": "2026-12-01",
         "mpc": {
           "active": true,
           "campaignId": "mpc1795459898080777",
@@ -29177,7 +29211,7 @@
         "grade": "C",
         "id": "nw234",
         "kind": "network",
-        "lastTouch": "2026-11-26",
+        "lastTouch": "2026-12-01",
         "mpc": {
           "active": true,
           "campaignId": "mpc1795459898080777",
@@ -29206,15 +29240,23 @@
         "kind": "network",
         "lastMpcCc": "mpc1795459898080777",
         "lastTouch": "2026-11-23",
+        "mpc": {
+          "active": false,
+          "campaignId": "mpc1795459898080777",
+          "outcome": "not_interested",
+          "step": 3
+        },
         "mpcHold": {
-          "active": true,
+          "active": false,
           "campaignId": "mpc1795459898080777",
           "candidate": "Senior propulsion project engineer with solid rocket motor and launch vehicle integration experience",
+          "clearedAt": "2026-12-01T17:55:00.000Z",
+          "reason": "reply",
           "since": "2026-11-23",
           "until": "2026-12-21"
         },
         "name": "Jesse Goodale",
-        "nextDue": "2027-01-18",
+        "nextDue": "2027-01-26",
         "updatedAt": "2026-11-23T19:16:07.909Z"
       },
       {
@@ -29225,23 +29267,26 @@
         "grade": "C",
         "id": "nw236",
         "kind": "network",
-        "lastTouch": "2026-11-26",
+        "lastTouch": "2026-12-01",
         "mpc": {
-          "active": true,
+          "active": false,
           "campaignId": "mpc1795459898080777",
           "candidate": "Senior propulsion project engineer with solid rocket motor and launch vehicle integration experience",
+          "outcome": "not_interested",
           "sentAt": "2026-11-23",
-          "step": 1
+          "step": 3
         },
         "mpcHold": {
-          "active": true,
+          "active": false,
           "campaignId": "mpc1795459898080777",
           "candidate": "Senior propulsion project engineer with solid rocket motor and launch vehicle integration experience",
+          "clearedAt": "2026-12-01T17:55:00.000Z",
+          "reason": "reply",
           "since": "2026-11-23",
           "until": "2026-12-21"
         },
         "name": "Ryder Soucy",
-        "nextDue": "2026-12-21",
+        "nextDue": "2027-01-26",
         "updatedAt": "2026-11-23T19:16:07.909Z"
       },
       {
@@ -29291,7 +29336,7 @@
         "grade": "C",
         "id": "nw240",
         "kind": "network",
-        "lastTouch": "2026-11-26",
+        "lastTouch": "2026-12-01",
         "mpc": {
           "active": true,
           "campaignId": "mpc1795459898080777",
@@ -29905,7 +29950,7 @@
         "grade": "C",
         "id": "nw290",
         "kind": "network",
-        "lastTouch": "2026-11-26",
+        "lastTouch": "2026-12-01",
         "mpc": {
           "active": true,
           "campaignId": "mpc1795459898080777",
@@ -33659,7 +33704,7 @@
         "grade": "C",
         "id": "nwtc045",
         "kind": "network",
-        "lastTouch": "2026-11-26",
+        "lastTouch": "2026-12-01",
         "linkedin": "https://www.linkedin.com/in/rachel-gnall-59a89846",
         "location": "Seattle",
         "mpcHold": {
@@ -36736,11 +36781,10 @@
     ],
     "signals": [
       {
-        "id": "_meta",
-        "generated_at": "2026-11-29T08:35:39Z",
-        "newClientsSwept": 0,
-        "scan_date": "2026-11-29",
-        "watchlist": 407
+        "generated_at": "2026-12-01T08:42:00Z",
+        "newClientsSwept": 23,
+        "scan_date": "2026-12-01",
+        "watchlist": 408
       },
       {
         "client": "AeroVironment",
@@ -37636,6 +37680,19 @@
         "source": "Space Intel launches",
         "type": "launch",
         "url": "https://www.spacex.com/launches/ussf266"
+      },
+      {
+        "client": "Karman Space & Defense",
+        "company": "Karman Space & Defense",
+        "date": "30 Nov 2026",
+        "dateISO": "2026-11-30",
+        "detail": "Karman eliminated its COO role (8-K, 30 Nov 2026). Jonathan Beaudoin — COO -> President, Hypersonics & Strategic Missile Defense and SVP, Advanced Programs & Engineering, reporting to CEO Jon Rambeau. Reorg names focus execs: Sarah Kane (Space & Launch), Chris Stessing (Tactical Missiles & Integrated Defense), Sid Charbonnet (Maritime Defense).",
+        "id": "scan-20261201-e-01",
+        "role": "COO position eliminated (org restructure)",
+        "source": "sec.gov",
+        "tier": "C",
+        "type": "exec",
+        "url": "https://www.sec.gov/Archives/edgar/data/2040127/000119312526482208/krmn-20261130.htm"
       },
       {
         "company": "Aetos Systems",
@@ -42299,10 +42356,9 @@
       {
         "id": "granolaDigest",
         "lastCount": 0,
-        "lastRun": "2026-11-30T22:03:00Z"
+        "lastRun": "2026-12-01T22:03:00Z"
       },
       {
-        "id": "granolaTag",
         "done": [
           "55f2a9f0-9363-40f7-bb48-1538ac48079e",
           "6a28e5d3-37f1-4718-a7c7-96df62bea047",
@@ -43458,21 +43514,18 @@
         "updatedAt": "2026-11-30T08:15:34Z"
       },
       {
-        "date": "2026-11-27",
-        "fullEnrichCredits": 1870.75,
-        "generatedAt": "2026-11-27T08:59:01Z",
+        "date": "2026-12-01",
+        "fullEnrichCredits": 1829.75,
+        "generatedAt": "2026-12-01T08:52:00Z",
         "id": "morningBrief",
-        "seenDate": "2026-11-27",
-        "text": "Morning, Matt. Here's your desk for Friday, 27 Nov.\n\n🔥 Replies: none overnight\n⚡ Needs you: 34 approvals waiting (34 touch) · 22 calls due today, 8 on accounts with a live signal\n📨 Sequences: 35 MPC/BD sequences live, 1 follow-up going out today, 74 contacts on hold\n🚀 Deals to announce: none\n📅 Interviews today: candidate + client calls — 2:00 PM Jason Miller, 3:00 PM Andrew Cantu\n⏳ Ending ≤6 weeks: 4 contracts, £2,536/wk at risk — Jaren Marler · Antenna Research Associates · ends in 7d, ready to redeploy; Si Fang · West Coast Solutions · ends in 42d, ready to redeploy; James DiCorcia · Physical Superintelligence · ends in 42d, ready to redeploy; Sean Jeung · Orbital Operations · ends in 42d, ready to redeploy\n🎯 Roles under 5 CVs: 10 — oldest: Voyager Contract Thermal Analyst (3 CVs), Redwire Contract Electrical Test Engineer (3), Helogen Contract Manufacturing Engineer (1)\n📡 Hot signals: quiet\n💳 FullEnrich: 1,871 credits"
+        "text": "Morning, Matt. Here's your desk for Tuesday, 1 Dec.\n\n🔥 Replies: none overnight\n⚡ Needs you: 53 approvals waiting (39 calls/touches, 4 BD outreach, 4 aftercare, 4 LinkedIn posts, 2 follow-up checks) · 49 calls due today\n📨 Sequences: 35 MPC/BD sequences live, 2 follow-ups going out today\n🚀 Deals to announce: none\n📅 Interviews today: 10 PM — West Coast Solutions, Contract Power Electronics (Raffi Ezikian); 11:30 PM — Voyager, Contract Thermal Analyst (Derek Taylor)\n⏳ Ending ≤6 weeks: 4 contracts, £2,536/wk at risk — Jaren Marler · Antenna Research Associates · ends in 3d, ready to redeploy; Si Fang · West Coast Solutions · ends in 38d, ready to redeploy; Sean Jeung · Orbital Operations · ends in 38d, ready to redeploy; James DiCorcia · Physical Superintelligence · ends in 38d, ready to redeploy\n🤝 Month 1 recommendation asks: Garrett Olikean (Voyager)\n🎯 Roles under 5 CVs: 8 — oldest: Voyager Contract Thermal Analyst (3 CVs), Redwire Contract Electrical Test Engineer (3), Varda Contract Avionics (1)\n📡 Hot signals: Karman Space & Defense — COO role cut in reorg, Jon Rambeau now CEO\n💳 FullEnrich: 1,830 credits"
       },
       {
-        "id": "mpcEngine",
         "by": "scheduled",
-        "finishedAt": "2026-11-30T17:56:00.000Z",
+        "finishedAt": "2026-12-01T17:51:30.000Z",
         "until": 0
       },
       {
-        "id": "mpcSettings",
         "address": "",
         "updatedAt": "2026-11-23T18:51:38.080Z"
       },
@@ -43517,25 +43570,8 @@
       },
       {
         "id": "stageSync",
-        "lastRun": "2026-11-30T21:40:00Z",
+        "lastRun": "2026-12-01T21:36:48Z",
         "seen": [
-          "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AxWYe9rHrSU26d8QeUUlpFQAAYfM5kAAA",
-          "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AxWYe9rHrSU26d8QeUUlpFQAAXWMtnwAA",
-          "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AxWYe9rHrSU26d8QeUUlpFQAAYm4tcgAA",
-          "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AxWYe9rHrSU26d8QeUUlpFQAAYfNipgAA",
-          "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AxWYe9rHrSU26d8QeUUlpFQAAYfNgcwAA",
-          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEMAADFZh72setJTbp3xB5RSWkVAABh8kh4AAA=",
-          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABfhwVQAAA=",
-          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABfhwVYAAA=",
-          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABh8r5iAAA=",
-          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABfhwVRAAA=",
-          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABfhwVTAAA=",
-          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABibeqbAAA=",
-          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABifnTAAAA=",
-          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEMAADFZh72setJTbp3xB5RSWkVAABjVM0AAAA=",
-          "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AxWYe9rHrSU26d8QeUUlpFQAAX4lGOgAA",
-          "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AxWYe9rHrSU26d8QeUUlpFQAAX4lGKgAA",
-          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEMAADFZh72setJTbp3xB5RSWkVAABjVM0BAAA=",
           "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAIQWtAADFZh72setJTbp3xB5RSWkVAABjVPSEAAA=",
           "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAIQWtAADFZh72setJTbp3xB5RSWkVAABjVPSDAAA=",
           "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABjVT-jAAA=",
@@ -44107,7 +44143,35 @@
           "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEMAADFZh72setJTbp3xB5RSWkVAABpUIx3AAA=",
           "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEMAADFZh72setJTbp3xB5RSWkVAABpUIx2AAA=",
           "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEMAADFZh72setJTbp3xB5RSWkVAABpUIx1AAA=",
-          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEMAADFZh72setJTbp3xB5RSWkVAABpUIx0AAA="
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEMAADFZh72setJTbp3xB5RSWkVAABpUIx0AAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABp_twUAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABp_twTAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABp_twSAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABp_twRAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABp_twQAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABp_twPAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABp_twOAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABp_twNAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABp_twMAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABp_twLAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABp_twKAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABp_twJAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABp_twIAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABp_twHAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABp_twGAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABp_twFAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABp_twEAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABp_twDAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABpULABAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABpULAAAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABpUK--AAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEMAADFZh72setJTbp3xB5RSWkVAABp_m__AAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEMAADFZh72setJTbp3xB5RSWkVAABp_m_5AAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEMAADFZh72setJTbp3xB5RSWkVAABpUIyXAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEMAADFZh72setJTbp3xB5RSWkVAABpUIyUAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEMAADFZh72setJTbp3xB5RSWkVAABpUIyTAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAIQWtAADFZh72setJTbp3xB5RSWkVAABp_qqgAAA=",
+          "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEPAADFZh72setJTbp3xB5RSWkVAABp_qB9AAA="
         ]
       },
       {
@@ -44372,6 +44436,22 @@
         "to": "cmoore@spinlaunch.com",
         "toName": "Chris Moore",
         "touchpoint": "1st Week"
+      },
+      {
+        "body": "Hi Daniel,\n\nJust a quick note to wish you good luck for your first day at Helogen as Microfluidics Engineer. I hope it goes well and the team makes you feel welcome.\n\nI'm on hand for anything over the first few weeks, big or small. If something doesn't feel right or you have a question you'd rather not ask the client, just call or email me.\n\nOne practical thing: please log your hours in Lead & Gain each week so your timesheets and pay run smoothly.\n\nSpeak soon,\nMatt",
+        "company": "Helogen",
+        "createdAt": "2026-12-01T07:46:00.000Z",
+        "id": "ac-ct1794849345048381-C1",
+        "kind": "aftercare",
+        "note": "Drafted in your Outlook — review and send.",
+        "recommendationAsk": false,
+        "source": "aftercare",
+        "status": "pending",
+        "subject": "Good luck with day one at Helogen",
+        "title": "1st Day · Daniel Qi",
+        "to": "shize2001@yahoo.com",
+        "toName": "Daniel Qi",
+        "touchpoint": "1st Day"
       },
       {
         "body": "Hi Jaren,\n\nJust a quick note to wish you luck on your first day at Antenna Research Associates as their Inkjet Consultant.\n\nI'm on hand for anything while you're there, so if anything comes up, big or small, give me a shout.\n\nOne admin point: please log your hours in Lead & Gain as you go, so everything gets paid on time.\n\nHope it goes well today.\n\nMatt",
@@ -45961,7 +46041,7 @@
           "Hiring now: Satellite Payload Operations Engineer",
           "Target"
         ],
-        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
+        "replyCheckedAt": "2026-12-01T17:55:00.000Z",
         "resolvedAt": "2026-11-22T18:36:47.115Z",
         "sentAt": "2026-11-22T18:36:47.115Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cCFAAA=",
@@ -46147,7 +46227,7 @@
           "Sector: Satellite Manufacturing, Defence & National Security, Space Domain Awareness, Ground & Software",
           "2 placements in Embedded / Firmware / FPGA/RF / Payload / Comms"
         ],
-        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
+        "replyCheckedAt": "2026-12-01T17:55:00.000Z",
         "resolvedAt": "2026-11-22T18:37:01.933Z",
         "sentAt": "2026-11-22T18:37:01.933Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cCOAAA=",
@@ -46208,7 +46288,7 @@
           "Sector: Earth Observation",
           "Network hires for: RF Engineering"
         ],
-        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
+        "replyCheckedAt": "2026-12-01T17:55:00.000Z",
         "resolvedAt": "2026-11-22T18:37:07.048Z",
         "sentAt": "2026-11-22T18:37:07.048Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cCRAAA=",
@@ -46262,7 +46342,7 @@
           "Sector: Satellite Manufacturing, Defence & National Security",
           "4 placements in Embedded / Firmware / FPGA/RF / Payload / Comms"
         ],
-        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
+        "replyCheckedAt": "2026-12-01T17:55:00.000Z",
         "resolvedAt": "2026-11-22T18:37:11.615Z",
         "sentAt": "2026-11-22T18:37:11.615Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cCUAAA=",
@@ -46329,7 +46409,7 @@
           "Sector: Satellite Manufacturing, Defence & National Security",
           "4 placements in Embedded / Firmware / FPGA/RF / Payload / Comms"
         ],
-        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
+        "replyCheckedAt": "2026-12-01T17:55:00.000Z",
         "resolvedAt": "2026-11-22T18:37:17.432Z",
         "sentAt": "2026-11-22T18:37:17.432Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cCXAAA=",
@@ -46389,7 +46469,7 @@
           "EVONA placed 2 here",
           "Sector: Satellite Manufacturing, Components & Subsystems"
         ],
-        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
+        "replyCheckedAt": "2026-12-01T17:55:00.000Z",
         "resolvedAt": "2026-11-22T18:37:22.100Z",
         "sentAt": "2026-11-22T18:37:22.100Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cCbAAA=",
@@ -46456,7 +46536,7 @@
           "Sector: Satellite Manufacturing, Earth Observation",
           "1 placements in Embedded / Firmware / FPGA/RF / Payload / Comms"
         ],
-        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
+        "replyCheckedAt": "2026-12-01T17:55:00.000Z",
         "resolvedAt": "2026-11-22T18:37:27.013Z",
         "sentAt": "2026-11-22T18:37:27.013Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cCdAAA=",
@@ -46682,7 +46762,7 @@
           "EVONA placed 9 here",
           "Sector: Satellite Communications, Earth Observation"
         ],
-        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
+        "replyCheckedAt": "2026-12-01T17:55:00.000Z",
         "resolvedAt": "2026-11-22T18:40:40.261Z",
         "sentAt": "2026-11-22T18:40:40.261Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cChAAA=",
@@ -46748,7 +46828,7 @@
           "EVONA placed 88 here",
           "Sector: Satellite Communications, Satellite Manufacturing"
         ],
-        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
+        "replyCheckedAt": "2026-12-01T17:55:00.000Z",
         "resolvedAt": "2026-11-22T18:40:44.060Z",
         "sentAt": "2026-11-22T18:40:44.060Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cCiAAA=",
@@ -46808,7 +46888,7 @@
           "EVONA placed 3 here",
           "Sector: Defence & National Security, Components & Subsystems"
         ],
-        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
+        "replyCheckedAt": "2026-12-01T17:55:00.000Z",
         "resolvedAt": "2026-11-22T18:40:56.912Z",
         "sentAt": "2026-11-22T18:40:56.912Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cCjAAA=",
@@ -46868,7 +46948,7 @@
           "EVONA placed 11 here",
           "Sector: Defence & National Security, Components & Subsystems"
         ],
-        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
+        "replyCheckedAt": "2026-12-01T17:55:00.000Z",
         "resolvedAt": "2026-11-22T18:41:09.034Z",
         "sentAt": "2026-11-22T18:41:09.034Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cCkAAA=",
@@ -46928,7 +47008,7 @@
           "EVONA placed 1 here",
           "Sector: Space Domain Awareness, Ground & Software, Engineering Services"
         ],
-        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
+        "replyCheckedAt": "2026-12-01T17:55:00.000Z",
         "resolvedAt": "2026-11-22T18:41:15.678Z",
         "sentAt": "2026-11-22T18:41:15.678Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cClAAA=",
@@ -46988,7 +47068,7 @@
           "EVONA placed 1 here",
           "Sector: Satellite Communications, Components & Subsystems"
         ],
-        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
+        "replyCheckedAt": "2026-12-01T17:55:00.000Z",
         "resolvedAt": "2026-11-22T18:41:28.249Z",
         "sentAt": "2026-11-22T18:41:28.249Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cCmAAA=",
@@ -47049,7 +47129,7 @@
           "Sector: Satellite Manufacturing, Defence & National Security",
           "Known contact in a hiring seat"
         ],
-        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
+        "replyCheckedAt": "2026-12-01T17:55:00.000Z",
         "resolvedAt": "2026-11-22T18:40:13.474Z",
         "sentAt": "2026-11-22T18:40:13.474Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cCfAAA=",
@@ -47115,7 +47195,7 @@
           "Target",
           "Sector: Space Domain Awareness, Ground & Software, Engineering Services"
         ],
-        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
+        "replyCheckedAt": "2026-12-01T17:55:00.000Z",
         "resolvedAt": "2026-11-22T18:40:22.407Z",
         "sentAt": "2026-11-22T18:40:22.407Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cCgAAA=",
@@ -47810,17 +47890,18 @@
           "Target",
           "Sector: Solid Rocket Motors & Energetics, Propulsion, Defence & National Security"
         ],
-        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
+        "replyCheckedAt": "2026-12-01T17:55:00.000Z",
         "resolvedAt": "2026-11-23T19:15:11.766Z",
         "sentAt": "2026-11-23T19:15:11.766Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cC9AAA=",
         "seq": {
           "active": true,
           "done": {
-            "fu1": "2026-11-26"
+            "fu1": "2026-11-26",
+            "fu2": "2026-12-01"
           },
           "errNotified": "fu1",
-          "lastFuAt": "2026-11-26T14:02:00Z",
+          "lastFuAt": "2026-12-01T14:05:00.000Z",
           "stopped": ""
         },
         "status": "sent",
@@ -47863,17 +47944,18 @@
           "Target",
           "Sector: Solid Rocket Motors & Energetics, Launch Vehicles"
         ],
-        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
+        "replyCheckedAt": "2026-12-01T17:55:00.000Z",
         "resolvedAt": "2026-11-23T19:15:16.087Z",
         "sentAt": "2026-11-23T19:15:16.087Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cC_AAA=",
         "seq": {
           "active": true,
           "done": {
-            "fu1": "2026-11-26"
+            "fu1": "2026-11-26",
+            "fu2": "2026-12-01"
           },
           "errNotified": "fu1",
-          "lastFuAt": "2026-11-26T14:02:00Z",
+          "lastFuAt": "2026-12-01T14:05:00.000Z",
           "stopped": ""
         },
         "status": "sent",
@@ -47929,17 +48011,18 @@
           "Target",
           "Sector: Solid Rocket Motors & Energetics, Defence & National Security"
         ],
-        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
+        "replyCheckedAt": "2026-12-01T17:55:00.000Z",
         "resolvedAt": "2026-11-23T19:15:20.076Z",
         "sentAt": "2026-11-23T19:15:20.076Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cC-AAA=",
         "seq": {
           "active": true,
           "done": {
-            "fu1": "2026-11-26"
+            "fu1": "2026-11-26",
+            "fu2": "2026-12-01"
           },
           "errNotified": "fu1",
-          "lastFuAt": "2026-11-26T17:10:16Z",
+          "lastFuAt": "2026-12-01T14:05:00.000Z",
           "stopped": ""
         },
         "status": "sent",
@@ -48007,17 +48090,18 @@
           "New target",
           "FullEnrich: \"solid rocket motor\""
         ],
-        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
+        "replyCheckedAt": "2026-12-01T17:55:00.000Z",
         "resolvedAt": "2026-11-23T19:15:24.898Z",
         "sentAt": "2026-11-23T19:15:24.898Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cDAAAA=",
         "seq": {
           "active": true,
           "done": {
-            "fu1": "2026-11-26"
+            "fu1": "2026-11-26",
+            "fu2": "2026-12-01"
           },
           "errNotified": "fu1",
-          "lastFuAt": "2026-11-26T17:10:16Z",
+          "lastFuAt": "2026-12-01T14:05:00.000Z",
           "stopped": ""
         },
         "status": "sent",
@@ -48091,17 +48175,18 @@
           "New target",
           "Claude: sector fit"
         ],
-        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
+        "replyCheckedAt": "2026-12-01T17:55:00.000Z",
         "resolvedAt": "2026-11-23T19:15:29.270Z",
         "sentAt": "2026-11-23T19:15:29.270Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cDBAAA=",
         "seq": {
           "active": true,
           "done": {
-            "fu1": "2026-11-26"
+            "fu1": "2026-11-26",
+            "fu2": "2026-12-01"
           },
           "errNotified": "fu1",
-          "lastFuAt": "2026-11-26T17:10:16Z",
+          "lastFuAt": "2026-12-01T14:05:00.000Z",
           "stopped": ""
         },
         "status": "sent",
@@ -48169,17 +48254,18 @@
           "New target",
           "Claude: sector fit"
         ],
-        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
+        "replyCheckedAt": "2026-12-01T17:55:00.000Z",
         "resolvedAt": "2026-11-23T19:15:33.933Z",
         "sentAt": "2026-11-23T19:15:33.933Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cDCAAA=",
         "seq": {
           "active": true,
           "done": {
-            "fu1": "2026-11-26"
+            "fu1": "2026-11-26",
+            "fu2": "2026-12-01"
           },
           "errNotified": "fu1",
-          "lastFuAt": "2026-11-26T17:10:16Z",
+          "lastFuAt": "2026-12-01T14:05:00.000Z",
           "stopped": ""
         },
         "status": "sent",
@@ -48253,17 +48339,18 @@
           "New target",
           "Direction: Market the contractor to hiring managers at propulsion companies."
         ],
-        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
+        "replyCheckedAt": "2026-12-01T17:55:00.000Z",
         "resolvedAt": "2026-11-23T19:15:38.101Z",
         "sentAt": "2026-11-23T19:15:38.101Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cDDAAA=",
         "seq": {
           "active": true,
           "done": {
-            "fu1": "2026-11-26"
+            "fu1": "2026-11-26",
+            "fu2": "2026-12-01"
           },
           "errNotified": "fu1",
-          "lastFuAt": "2026-11-26T14:02:00Z",
+          "lastFuAt": "2026-12-01T14:05:00.000Z",
           "stopped": ""
         },
         "status": "sent",
@@ -48521,17 +48608,18 @@
           "Sector: Solid Rocket Motors & Energetics, Defence & National Security",
           "1 placements in Program & Project Management/Propulsion/Mechanical Engineering"
         ],
-        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
+        "replyCheckedAt": "2026-12-01T17:55:00.000Z",
         "resolvedAt": "2026-11-23T19:15:42.975Z",
         "sentAt": "2026-11-23T19:15:42.975Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cDEAAA=",
         "seq": {
           "active": true,
           "done": {
-            "fu1": "2026-11-26"
+            "fu1": "2026-11-26",
+            "fu2": "2026-12-01"
           },
           "errNotified": "fu1",
-          "lastFuAt": "2026-11-26T17:10:16Z",
+          "lastFuAt": "2026-12-01T14:05:00.000Z",
           "stopped": ""
         },
         "status": "sent",
@@ -48574,17 +48662,18 @@
           "EVONA placed 1 here",
           "Sector: Solid Rocket Motors & Energetics, Defence & National Security"
         ],
-        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
+        "replyCheckedAt": "2026-12-01T17:55:00.000Z",
         "resolvedAt": "2026-11-23T19:15:47.869Z",
         "sentAt": "2026-11-23T19:15:47.869Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cDFAAA=",
         "seq": {
           "active": true,
           "done": {
-            "fu1": "2026-11-26"
+            "fu1": "2026-11-26",
+            "fu2": "2026-12-01"
           },
           "errNotified": "fu1",
-          "lastFuAt": "2026-11-26T14:02:00Z",
+          "lastFuAt": "2026-12-01T14:05:00.000Z",
           "stopped": ""
         },
         "status": "sent",
@@ -48633,17 +48722,18 @@
           "Target",
           "Sector: Defence & National Security, Hypersonics & Aviation"
         ],
-        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
+        "replyCheckedAt": "2026-12-01T17:55:00.000Z",
         "resolvedAt": "2026-11-23T19:15:52.169Z",
         "sentAt": "2026-11-23T19:15:52.169Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cDGAAA=",
         "seq": {
           "active": true,
           "done": {
-            "fu1": "2026-11-26"
+            "fu1": "2026-11-26",
+            "fu2": "2026-12-01"
           },
           "errNotified": "fu1",
-          "lastFuAt": "2026-11-26T14:02:00Z",
+          "lastFuAt": "2026-12-01T14:05:00.000Z",
           "stopped": ""
         },
         "status": "sent",
@@ -48693,17 +48783,18 @@
           "Target",
           "Sector: Launch Vehicles, Propulsion"
         ],
-        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
+        "replyCheckedAt": "2026-12-01T17:55:00.000Z",
         "resolvedAt": "2026-11-23T19:15:57.226Z",
         "sentAt": "2026-11-23T19:15:57.226Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cDHAAA=",
         "seq": {
           "active": true,
           "done": {
-            "fu1": "2026-11-26"
+            "fu1": "2026-11-26",
+            "fu2": "2026-12-01"
           },
           "errNotified": "fu1",
-          "lastFuAt": "2026-11-26T17:10:16Z",
+          "lastFuAt": "2026-12-01T14:05:00.000Z",
           "stopped": ""
         },
         "status": "sent",
@@ -48862,18 +48953,27 @@
           "Target",
           "Sector: Solid Rocket Motors & Energetics"
         ],
-        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
+        "reply": {
+          "at": "2026-12-01T14:15:22.000Z",
+          "from": "Jesse.Goodale@valt-ent.com",
+          "id": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEMAADFZh72setJTbp3xB5RSWkVAABp_m_qAAA=",
+          "kind": "not_interested",
+          "summary": "Jesse Goodale: \"We are all set for now!\"",
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEMAADFZh72setJTbp3xB5RSWkVAABp%2Bm%2BqAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+        },
+        "replyCheckedAt": "2026-12-01T17:55:00.000Z",
         "resolvedAt": "2026-11-23T19:16:06.555Z",
         "sentAt": "2026-11-23T19:16:06.555Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cDJAAA=",
         "seq": {
-          "active": true,
+          "active": false,
           "done": {
-            "fu1": "2026-11-26"
+            "fu1": "2026-11-26",
+            "fu2": "2026-12-01"
           },
           "errNotified": "fu1",
-          "lastFuAt": "2026-11-26T14:02:00Z",
-          "stopped": ""
+          "lastFuAt": "2026-12-01T14:05:00.000Z",
+          "stopped": "reply"
         },
         "status": "sent",
         "subject": "Propulsion Engineer for VALT | Solid Rocket Motor Experience",
@@ -48915,17 +49015,18 @@
           "Target",
           "Sector: Solid Rocket Motors & Energetics"
         ],
-        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
+        "replyCheckedAt": "2026-12-01T17:55:00.000Z",
         "resolvedAt": "2026-11-23T19:16:10.834Z",
         "sentAt": "2026-11-23T19:16:10.834Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cDKAAA=",
         "seq": {
           "active": true,
           "done": {
-            "fu1": "2026-11-26"
+            "fu1": "2026-11-26",
+            "fu2": "2026-12-01"
           },
           "errNotified": "fu1",
-          "lastFuAt": "2026-11-26T17:10:16Z",
+          "lastFuAt": "2026-12-01T14:05:00.000Z",
           "stopped": ""
         },
         "status": "sent",
@@ -50420,7 +50521,7 @@
         "outlookDraftId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AxWYe9rHrSU26d8QeUUlpFQAAY-Z4dwAA",
         "outlookDraftUrl": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AxWYe9rHrSU26d8QeUUlpFQAAY%2FZ4dwAA&exvsurl=1&viewmodel=ReadMessageItem",
         "play": "credentials-led",
-        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
+        "replyCheckedAt": "2026-12-01T17:55:00.000Z",
         "resolvedAt": "2026-11-23T11:28:17.471Z",
         "sentAt": "2026-11-23T11:28:17.689Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABj9cCqAAA=",
@@ -50476,7 +50577,7 @@
         "outlookDraftId": "",
         "outlookDraftUrl": "",
         "play": "credentials",
-        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
+        "replyCheckedAt": "2026-12-01T17:55:00.000Z",
         "resolvedAt": "2026-11-24T14:24:30.841Z",
         "sentAt": "2026-11-24T14:24:31.074Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABlTML4AAA=",
@@ -50596,17 +50697,18 @@
         "outlookDraftId": "",
         "outlookDraftUrl": "",
         "play": "expansion",
-        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
+        "replyCheckedAt": "2026-12-01T17:51:07.000Z",
         "resolvedAt": "2026-11-24T14:27:35.985Z",
         "sentAt": "2026-11-24T14:27:36.194Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABlTML5AAA=",
         "seq": {
           "active": true,
           "done": {
-            "fu1": "2026-11-26"
+            "fu1": "2026-11-26",
+            "fu2": "2026-12-01"
           },
           "errNotified": "fu1",
-          "lastFuAt": "2026-11-26T17:58:00Z",
+          "lastFuAt": "2026-12-01T17:51:07.000Z",
           "stopped": ""
         },
         "source": "signal_bd",
@@ -50681,7 +50783,7 @@
         "outlookDraftId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AxWYe9rHrSU26d8QeUUlpFQAAZgrR5QAA",
         "outlookDraftUrl": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AxWYe9rHrSU26d8QeUUlpFQAAZgrR5QAA&exvsurl=1&viewmodel=ReadMessageItem",
         "play": "exec",
-        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
+        "replyCheckedAt": "2026-12-01T17:55:00.000Z",
         "resolvedAt": "2026-11-25T11:55:04.319Z",
         "sentAt": "2026-11-25T11:55:04.539Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABmCwlnAAA=",
@@ -50864,7 +50966,7 @@
         "outlookDraftId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AxWYe9rHrSU26d8QeUUlpFQAAZgwztwAA",
         "outlookDraftUrl": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AxWYe9rHrSU26d8QeUUlpFQAAZgwztwAA&exvsurl=1&viewmodel=ReadMessageItem",
         "play": "credentials",
-        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
+        "replyCheckedAt": "2026-12-01T17:55:00.000Z",
         "resolvedAt": "2026-11-26T12:21:01.081Z",
         "sentAt": "2026-11-26T12:21:01.317Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABmCwmYAAA=",
@@ -50914,7 +51016,7 @@
         "outlookDraftId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AxWYe9rHrSU26d8QeUUlpFQAAZgwzswAA",
         "outlookDraftUrl": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AxWYe9rHrSU26d8QeUUlpFQAAZgwzswAA&exvsurl=1&viewmodel=ReadMessageItem",
         "play": "credentials",
-        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
+        "replyCheckedAt": "2026-12-01T17:55:00.000Z",
         "resolvedAt": "2026-11-26T12:21:36.940Z",
         "sentAt": "2026-11-26T12:21:37.273Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABmCwmdAAA=",
@@ -50964,7 +51066,7 @@
         "outlookDraftId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AxWYe9rHrSU26d8QeUUlpFQAAZgwztQAA",
         "outlookDraftUrl": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AxWYe9rHrSU26d8QeUUlpFQAAZgwztQAA&exvsurl=1&viewmodel=ReadMessageItem",
         "play": "credentials",
-        "replyCheckedAt": "2026-11-30T17:55:00.000Z",
+        "replyCheckedAt": "2026-12-01T17:55:00.000Z",
         "resolvedAt": "2026-11-26T12:22:53.345Z",
         "sentAt": "2026-11-26T12:22:53.601Z",
         "sentMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEJAADFZh72setJTbp3xB5RSWkVAABmCwmoAAA=",
@@ -51185,6 +51287,152 @@
         "toName": "Mukundan",
         "trigger": "Hiring: DevSecOps Engineer - 12 month FTC (El Segundo / US remote), posted 28 Nov 2026, alongside Full-Stack and QA fixed-term roles",
         "url": "https://jobs.techstars.com/companies/slingshot-aerospace/jobs/47495662-devsecops-engineer-12-month-ftc"
+      },
+      {
+        "body": "Hi Rachael,\n\nI saw Hughes is hiring a Software Engineer and a Systems Administrator with TS clearance on contract in Germantown. Cleared seats are the slowest to fill, and the government programs behind them rarely wait.\n\nThe contract desk has placed 207 Software Engineers, plus 19 Ground Software and 27 Flight Software engineers, with comparable teams built at True Anomaly, Quindar, York Space Systems and AST SpaceMobile (88 hires).\n\nContract works well here for a cleared Software Engineer to keep a government delivery on schedule, a Systems Administrator to cover a secure network while a perm hire works through onboarding, or Ground Software surge ahead of a program milestone. We employ contractors on W-2 through our EOR, or engage on 1099 or C2C, so you cut time-to-fill without adding recruiter headcount, and can convert to perm if it makes sense.\n\nI've attached a short credentials deck mapping our placement history to your open roles, so you can see the fit rather than take my word for it.\n\nIf it's worth a conversation, grab 30 minutes here: https://calendly.com/m-carter-evona/30min\n\nThanks,\nMatt",
+        "ccList": [],
+        "company": "EchoStar",
+        "contactId": "",
+        "createdAt": "2026-12-01T09:40:00.000Z",
+        "deckChunks": 7,
+        "deckData": "",
+        "deckKey": "bd-20261201-echostar",
+        "deckName": "Evona_EchoStar_Launchpad.pdf",
+        "deckReady": true,
+        "deckUrl": "",
+        "grade": "A",
+        "id": "bd-20261201-echostar",
+        "kind": "bd_outreach",
+        "linkedin": "https://www.linkedin.com/in/rachael-ostertag-62826b114",
+        "name": "Rachael Ostertag",
+        "needsDeck": true,
+        "note": "Credentials deck ready (7 chunks) and Outlook draft ready — attach the deck PDF and send. Email is @dish.com (EchoStar group domain, FullEnrich high probability). Kathryn Purdy (Director TA) is more senior but has no email on file. Honest gap: only 1 cleared placement in the database, so the email doesn't claim cleared depth. 207 = Software Engineering excluding the non-space Huboo account. The TS Software Engineer posting looks like a recurring requisition.",
+        "outlookDraftId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AxWYe9rHrSU26d8QeUUlpFQAAafq4UwAA",
+        "outlookDraftUrl": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AxWYe9rHrSU26d8QeUUlpFQAAafq4UwAA&exvsurl=1&viewmodel=ReadMessageItem",
+        "play": "credentials",
+        "source": "signal_bd",
+        "status": "pending",
+        "subject": "Software Engineer with TS Clearance for Hughes | Contract Cover in Germantown",
+        "title": "Senior Manager, Talent Acquisition",
+        "to": "rachael.ostertag@dish.com",
+        "toName": "Rachael Ostertag",
+        "trigger": "Hiring (28 Nov): Software Engineer with TS Clearance (Contract) and Systems Administrator (TS Clearance) (Contract), Hughes, Germantown MD.",
+        "url": "https://builtin.com/job/software-engineer-ts-clearance-contract/4637512"
+      },
+      {
+        "body": "Hi Emilee,\n\nI saw ORBCOMM has a contract Component Engineer role open. Parts selection and qualification on satellite IoT hardware backs up quickly when that seat sits empty.\n\nThe contract desk has placed 110 Electrical, Avionics and Power engineers across space programs, including three Component Engineers at Voyager Technologies, and 88 hires at AST SpaceMobile as they scaled their direct-to-cell constellation.\n\nContract is usually how teams like yours cover a Component or EEE Parts Engineer to clear a qualification backlog, Electrical and Quality support through a hardware build, or Buyer and Supply Chain cover while a perm search runs. We employ contractors on W-2 through our EOR, or engage on 1099 or C2C, so you cut time-to-fill without adding recruiter headcount, and can convert to perm if it makes sense.\n\nI've attached a short credentials deck mapping our placement history to your open roles, so you can see the fit rather than take my word for it.\n\nIf it's worth a conversation, grab 30 minutes here: https://calendly.com/m-carter-evona/30min\n\nThanks,\nMatt",
+        "ccList": [],
+        "company": "ORBCOMM",
+        "contactId": "ac-cla022-emilee-brown",
+        "createdAt": "2026-12-01T09:40:00.000Z",
+        "deckChunks": 7,
+        "deckData": "",
+        "deckKey": "bd-20261201-orbcomm",
+        "deckName": "Evona_ORBCOMM_Launchpad.pdf",
+        "deckReady": true,
+        "deckUrl": "",
+        "grade": "A",
+        "id": "bd-20261201-orbcomm",
+        "kind": "bd_outreach",
+        "linkedin": "https://www.linkedin.com/in/emileebrown",
+        "name": "Emilee Brown",
+        "needsDeck": true,
+        "note": "Credentials deck ready (7 chunks) and Outlook draft ready — attach the deck PDF and send. Figures: 341 = six disciplines on slide 2; 110 Electrical/Avionics/Power; 3 Component Engineers all at Voyager; AST 88. No live ORBCOMM news found, so it opens on the hiring signal. No bench fit for Component Engineer.",
+        "outlookDraftId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AxWYe9rHrSU26d8QeUUlpFQAAafq0aAAA",
+        "outlookDraftUrl": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AxWYe9rHrSU26d8QeUUlpFQAAafq0aAAA&exvsurl=1&viewmodel=ReadMessageItem",
+        "play": "credentials",
+        "source": "signal_bd",
+        "status": "pending",
+        "subject": "Component Engineer for ORBCOMM | Contract Cover for Parts and Electrical Hardware",
+        "title": "Manager, Talent Acquisition",
+        "to": "brown.emilee@orbcomm.com",
+        "toName": "Emilee Brown",
+        "trigger": "Hiring (28 Nov): Component Engineer (Contract), location not stated.",
+        "url": "https://www.career.com/job/orbcomm/component-engineer-contract/j202603101807470584576"
+      },
+      {
+        "body": "Hi Kristin,\n\nI saw Red Canyon is hiring a Remote Satellite Systems I&T Engineer for HWIL/SWIL work, alongside a Senior GNC Engineer.\n\nFor context, the contract desk has placed 62 engineers at York Space Systems, across Systems, Flight Software and Test.\n\nTwo Denver-based engineers on my bench map closely to the I&T role:\n\nThe first is an Aerospace Test Engineer with around four years at a national security space startup and a space infrastructure company. He designs test setups and automated test racks, writes test scripts, flows systems-level requirements into test plans, and has taken hardware through acceptance and qualification testing to SMC-016. Open to contract.\n\nThe second is an Electrical Test Engineer with a long tenure at a tier-one defense prime, covering box-level and system-level testing on GPS satellites in Colorado, Artemis developmental flight instrumentation, some GNC work and console test operations. Available immediately and open to contract.\n\nHappy to send over anonymized resumes and set up interviews.\n\nIf it's worth a conversation, grab 30 minutes here: https://calendly.com/m-carter-evona/30min\n\nThanks,\nMatt",
+        "ccList": [
+          "cameron.knight@redcanyonsoftware.com"
+        ],
+        "company": "Red Canyon Engineering & Software",
+        "contactId": "",
+        "createdAt": "2026-12-01T09:40:00.000Z",
+        "deckChunks": 0,
+        "deckData": "",
+        "deckKey": "",
+        "deckName": "",
+        "deckReady": false,
+        "deckUrl": "",
+        "grade": "A",
+        "id": "bd-20261201-red-canyon",
+        "kind": "bd_outreach",
+        "linkedin": "https://www.linkedin.com/in/kristin-thomas-403b2610",
+        "name": "Kristin Thomas",
+        "needsDeck": false,
+        "note": "Spec-in: 2 candidate(s) from your bench for Remote Satellite Systems I&T Engineer (HWIL/SWIL). Outlook draft ready — check rates and send. No chargeRate on either, so no rates in the email. Steve Midzor (HW/SW Integration PM, the natural hiring manager) and Matt Sherwood are on MPC hold to 20 Dec, so this goes to the COO with TA Manager Cameron Knight cc'd. Erin is in process at Redwire. Posting couldn't be fetched, so fit is from title and HWIL/SWIL scope only. No bench fit for the Senior GNC role.",
+        "outlookDraftId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AxWYe9rHrSU26d8QeUUlpFQAAafq0ZQAA",
+        "outlookDraftUrl": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AxWYe9rHrSU26d8QeUUlpFQAAafq0ZQAA&exvsurl=1&viewmodel=ReadMessageItem",
+        "play": "spec_in",
+        "source": "signal_bd",
+        "specCandidates": [
+          {
+            "charge": "",
+            "disc": "Aerospace Test Engineer",
+            "id": "gc-8ed7a633-1d60-4382-842b-ee2a46f2f238",
+            "name": "Robert Young",
+            "rate": "$85/hr",
+            "status": "Screened",
+            "why": "Automated test racks, test scripts and requirements verification at True Anomaly and Redwire; Denver."
+          },
+          {
+            "charge": "",
+            "disc": "Electrical Test Engineer",
+            "id": "gc-64d68628-7f44-42bb-8317-91b3446a7a62",
+            "name": "Erin Vreeland",
+            "rate": "$65/hr",
+            "status": "Submitted",
+            "why": "System-level GPS satellite testing, console test ops and some GNC at Lockheed; Denver. In process elsewhere (submitted to Redwire 24 Nov)."
+          }
+        ],
+        "status": "pending",
+        "subject": "Satellite Systems I&T Engineers for Red Canyon | HWIL/SWIL and Spacecraft Test Experience",
+        "title": "Chief Operating Officer",
+        "to": "kristin.thomas@redcanyonsoftware.com",
+        "toName": "Kristin Thomas",
+        "trigger": "Hiring (28 Nov): Remote Satellite Systems I&T Engineer (HWIL/SWIL) and Senior GNC Engineer, both remote US (Lever).",
+        "url": "https://jobs.lever.co/redcanyonsoftware/8a41fc98-618a-4a90-9a33-537703e3ac15"
+      },
+      {
+        "body": "Hi Alfredo,\n\nEVONA has placed six people at Satellogic so far, including three Software Engineers, a Remote Sensing Engineer and a Mission Manager. I saw a contract Cloud Engineer role has just opened, so I wanted to make sure you knew the contract desk can cover it.\n\nWe've placed 36 DevOps, SRE, platform and cloud engineers across space companies, including 15 across ICEYE, four at True Anomaly and two at Quindar.\n\nContract fits the seats an Earth observation platform can't leave open: cloud and platform engineers to scale imagery processing and delivery, SREs to hold uptime through a migration or a compliance push, and ground software cover while you hire permanently. We employ contractors through our EOR on W-2, or engage on 1099 or C2C, which cuts time-to-fill without adding recruiter headcount, and you can convert to perm if it makes sense.\n\nI've attached a short credentials deck mapping our placement history to your open roles, so you can see the fit rather than take my word for it.\n\nIf it's worth a conversation, grab 30 minutes here: https://calendly.com/m-carter-evona/30min\n\nThanks,\nMatt",
+        "ccList": [],
+        "company": "Satellogic",
+        "contactId": "ac-cla033-alfredo-cabrera",
+        "createdAt": "2026-12-01T14:30:00.000Z",
+        "deckChunks": 7,
+        "deckData": "",
+        "deckKey": "bd-20261201-satellogic",
+        "deckName": "Evona_Satellogic_Launchpad.pdf",
+        "deckReady": true,
+        "deckUrl": "",
+        "grade": "A",
+        "id": "bd-20261201-satellogic",
+        "kind": "bd_outreach",
+        "linkedin": "https://www.linkedin.com/in/alfredo-cabrera-hr",
+        "name": "Alfredo Cabrera",
+        "needsDeck": true,
+        "note": "Expansion BD: credentials deck ready (7 chunks) and Outlook draft ready — attach Evona_Satellogic_Launchpad.pdf and send. Alfredo is the existing Talent contact on file (Senior HR Manager, @satellogic.com). The 6 prior placements were with Satellogic Solutions SL (Spain), so the relationship is with the European entity. No bench spec-in: the job page couldn't be read, so location and stack are unknown, and the bench SREs are all SoCal and mid-process with Varda. 36 = DevOps/SRE/platform/cloud job titles in Software Engineering (non-space Huboo excluded). Worth checking the role is US-based before sending.",
+        "outlookDraftId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AxWYe9rHrSU26d8QeUUlpFQAAafrolgAA",
+        "outlookDraftUrl": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AxWYe9rHrSU26d8QeUUlpFQAAafrolgAA&exvsurl=1&viewmodel=ReadMessageItem",
+        "play": "expansion",
+        "source": "signal_bd",
+        "status": "pending",
+        "subject": "Contract Cloud Engineer for Satellogic | DevOps and SRE Depth",
+        "title": "Senior Human Resources Manager",
+        "to": "alfredo.cabrera@satellogic.com",
+        "toName": "Alfredo Cabrera",
+        "trigger": "Hiring (28 Nov): Cloud Engineer, Contractor at Satellogic (location not stated); existing client with 6 EVONA placements (Satellogic Solutions SL)",
+        "url": "https://jobs.spacetalent.org/companies/satellogic/jobs/53777843-cloud-engineer-contractor"
       },
       {
         "createdAt": "2026-11-29T18:50:00.000Z",
@@ -51739,6 +51987,25 @@
         "url": "https://outlook.office365.com/owa/?ItemID=AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAIQWtAADFZh72setJTbp3xB5RSWkVAABmCuWGAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
       },
       {
+        "campaignId": "mpc1795459898080777",
+        "company": "Valt Enterprizes",
+        "createdAt": "2026-12-01T17:55:00.000Z",
+        "id": "mpcr-mpc1795459898080777-valt-enterprizes",
+        "kind": "mpc_update",
+        "note": "Not interested — Jesse Goodale (CC'd) replied: \"We are all set for now!\"\nFollow-ups stopped.",
+        "replyFrom": "Jesse.Goodale@valt-ent.com",
+        "replyMessageId": "AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEMAADFZh72setJTbp3xB5RSWkVAABp_m_qAAA=",
+        "replyNames": [
+          "Ryder Soucy"
+        ],
+        "replySubject": "Re: [EXTERNAL]RE: Propulsion Engineer for VALT | Solid Rocket Motor Experience",
+        "status": "pending",
+        "suggestedReply": "Hi Jesse,\n\nThanks for letting me know, and thanks to you and Ryder for taking a look. If anything changes on the propulsion side, I'm happy to help.\n\nThanks,\nMatt",
+        "title": "Reply: Ryder Soucy · Valt Enterprizes",
+        "touchDate": "2026-12-01",
+        "url": "https://outlook.office365.com/owa/?ItemID=AAMkADIwYjFiZjc1LWRmOTgtNDM5Ni1hZjhkLWM1MzA3MTAyOTljNABGAAAAAAAPzkXkoXDQQ4Dd6VE9dO7VBwDFZh72setJTbp3xB5RSWkVAAAAAAEMAADFZh72setJTbp3xB5RSWkVAABp%2Bm%2BqAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+      },
+      {
         "campaignId": "mpc1795371548110267",
         "company": "Airbus US Space & Defense",
         "createdAt": "2026-11-23T13:50:00.000Z",
@@ -52007,6 +52274,23 @@
       },
       {
         "channel": "email",
+        "company": "Redwire Space",
+        "contactId": "nw379",
+        "createdAt": "2026-12-01T08:24:00Z",
+        "email": "krista.dardini@rdw.com",
+        "id": "tl-870233412.342344.1796064954402@pronewdomain-app-blue-ip-10-248-5-40-krista-dardini",
+        "kind": "touch",
+        "messageId": "870233412.342344.1796064954402@pronewdomain-app-blue-ip-10-248-5-40",
+        "name": "Krista Dardini",
+        "nextDue": "2026-12-28",
+        "nextDueBasis": "A*-tier cadence",
+        "reason": "Sent a recruiter screen request 30 Nov (via Redwire's ATS) to Shanese Sanders for the Contract Benefits Administrator role; candidate moved past hiring manager resume review.",
+        "source": "touchlog",
+        "status": "pending",
+        "touchDate": "2026-11-30"
+      },
+      {
+        "channel": "email",
         "company": "Varda Space",
         "contactId": "nw378",
         "createdAt": "2026-11-30T17:22:00Z",
@@ -52039,6 +52323,23 @@
         "source": "touchlog",
         "status": "approved",
         "touchDate": "2026-11-24"
+      },
+      {
+        "channel": "email",
+        "company": "Helogen",
+        "contactId": "nw385",
+        "createdAt": "2026-12-01T17:24:00Z",
+        "email": "david.breen@helogen.com",
+        "id": "tl-CAEAFfg4yryXYTFxThgRLnK0C9dU-yCKz+WWzSCmqJ-9qrP+7Vw@mail.gmail.com-david-breen",
+        "kind": "touch",
+        "messageId": "<CAEAFfg4yryXYTFxThgRLnK0C9dU=yCKz+WWzSCmqJ-9qrP+7Vw@mail.gmail.com>",
+        "name": "David Breen",
+        "nextDue": "2026-12-29",
+        "nextDueBasis": "A-tier cadence",
+        "reason": "Email 1 Dec (My first day with Helogen): welcomed contractor Daniel Qi aboard on his start day and offered onboarding/project walkthrough after 1:30pm PST.",
+        "source": "touchlog",
+        "status": "pending",
+        "touchDate": "2026-12-01"
       },
       {
         "channel": "email",
@@ -52132,6 +52433,23 @@
       },
       {
         "channel": "email",
+        "company": "Voyager Technologies",
+        "contactId": "nw1",
+        "createdAt": "2026-12-01T17:24:00Z",
+        "email": "dylan.perry@voyagertechnologies.com",
+        "id": "tl-PH3P110MB2215B2808A28063FBF004D11F84DA@PH3P110MB2215.NAMP110.PROD.OUTLOOK.COM-dylan-perry",
+        "kind": "touch",
+        "messageId": "<PH3P110MB2215B2808A28063FBF004D11F84DA@PH3P110MB2215.NAMP110.PROD.OUTLOOK.COM>",
+        "name": "Dylan Perry",
+        "nextDue": "2026-12-29",
+        "nextDueBasis": "A*-tier cadence",
+        "reason": "Email 1 Dec (Garry Ware resignation): no word from Garry; asked EVONA to confirm he ships Voyager's equipment back and remind him of his NDAs. Richard replied we're on it. Thermal Analyst interview (Derek) tonight and Evona & Voyager call booked 8 Dec.",
+        "source": "touchlog",
+        "status": "pending",
+        "touchDate": "2026-12-01"
+      },
+      {
+        "channel": "email",
         "company": "Varda Space",
         "contactId": "g1795173016640",
         "createdAt": "2026-11-24T08:30:00Z",
@@ -52204,6 +52522,23 @@
       },
       {
         "channel": "email",
+        "company": "Voyager Technologies",
+        "contactId": "nw325",
+        "createdAt": "2026-12-01T08:24:00Z",
+        "email": "douglas.howe@voyagertechnologies.com",
+        "id": "tl-SA1P110MB22986FDF983BB29F0F5B3859984EA@SA1P110MB2298.NAMP110.PROD.OUTLOOK.COM-doug-howe",
+        "kind": "touch",
+        "messageId": "SA1P110MB22986FDF983BB29F0F5B3859984EA@SA1P110MB2298.NAMP110.PROD.OUTLOOK.COM",
+        "name": "Doug Howe",
+        "nextDue": "2026-12-28",
+        "nextDueBasis": "A*-tier cadence",
+        "reason": "Emailed 30 Nov re Garry Ware's resignation: asked Matt to have Garry ship his Voyager equipment back to Diana Farmer (Folsom) on Voyager's FedEx account; followed up adding Richard while Matt is OOO.",
+        "source": "touchlog",
+        "status": "pending",
+        "touchDate": "2026-11-30"
+      },
+      {
+        "channel": "email",
         "company": "West Coast Solutions",
         "contactId": "nw19",
         "createdAt": "2026-11-24T17:25:00Z",
@@ -52237,6 +52572,23 @@
         "source": "touchlog",
         "status": "approved",
         "touchDate": "2026-11-25"
+      },
+      {
+        "channel": "email",
+        "company": "Voyager Technologies",
+        "contactId": "nw42",
+        "createdAt": "2026-12-01T17:24:00Z",
+        "email": "justin.carpenter@voyagertechnologies.com",
+        "id": "tl-SN5P110MB08299C91950AF67E906D95749D4DA@SN5P110MB0829.NAMP110.PROD.OUTLOOK.COM-justin-carpenter",
+        "kind": "touch",
+        "messageId": "<SN5P110MB08299C91950AF67E906D95749D4DA@SN5P110MB0829.NAMP110.PROD.OUTLOOK.COM>",
+        "name": "Justin Carpenter",
+        "nextDue": "2026-12-29",
+        "nextDueBasis": "A*-tier cadence",
+        "reason": "Email 1 Dec (Update on Contract Hiring): his only contract need was the Chief Engineer role and he's now good, finding most candidates as direct hires. Richard's catch-up with Justin is booked 2 Dec.",
+        "source": "touchlog",
+        "status": "pending",
+        "touchDate": "2026-12-01"
       },
       {
         "body": "Hi Maxie,\n\nWith ExoTerra now inside Voyager and the recent run of awards on the Voyager side — the NASA CLPS 2 award and the small-sat dispenser contract — I expect the propulsion group will be busy into the new year.\n\nIf you are carrying any gaps on the contract side — propulsion, manufacturing, test — EVONA can get ahead of them. We place space and defense contractors on W-2, 1099 or C2C through our EOR, usually with the first resumes over within days.\n\nHappy to jump on a quick call if it is useful.\n\nThanks,\nMatt\nEVONA",
@@ -55539,7 +55891,6 @@
         "touchpoint": "call"
       },
       {
-        "id": "undefined",
         "nextDue": "2026-12-16",
         "resolvedAt": "2026-11-18T17:23:29.101Z",
         "status": "approved"
@@ -55559,7 +55910,7 @@
         "start": "2026-12-09T17:00:00",
         "startLabel": "5 PM",
         "subject": "EOI Space & Evona",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -55574,20 +55925,7 @@
         "start": "2026-12-10T18:00:00",
         "startLabel": "6 PM",
         "subject": "Evona & Voyager",
-        "updatedAt": "2026-11-30T12:15:00Z"
-      },
-      {
-        "allDay": false,
-        "attendees": [],
-        "day": "2026-11-30",
-        "end": "2026-11-30T11:45:00",
-        "id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AxWYe9rHrSU26d8QeUUlpFQAATLZ4lwAA",
-        "isOnline": false,
-        "location": null,
-        "start": "2026-11-30T08:45:00",
-        "startLabel": "8:45 AM",
-        "subject": "Jess clinic",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -55600,20 +55938,20 @@
         "start": "2026-12-03T14:30:00",
         "startLabel": "2:30 PM",
         "subject": "Weekly HM calls - Widds",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
         "attendees": [],
-        "day": "2026-12-01",
-        "end": "2026-12-01T15:30:00",
+        "day": "2026-12-10",
+        "end": "2026-12-10T15:00:00",
         "id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AxWYe9rHrSU26d8QeUUlpFQAAUUqZ3gAA",
         "isOnline": true,
         "location": "Microsoft Teams Meeting",
-        "start": "2026-12-01T15:00:00",
-        "startLabel": "3 PM",
+        "start": "2026-12-10T14:30:00",
+        "startLabel": "2:30 PM",
         "subject": "Client communication: What is EVONA’s tongue - LEWIS",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T17:21:25Z"
       },
       {
         "allDay": false,
@@ -55626,20 +55964,7 @@
         "start": "2026-12-08T15:30:00",
         "startLabel": "3:30 PM",
         "subject": "Talent Insights & Market Mapping - Chlo",
-        "updatedAt": "2026-11-30T12:15:00Z"
-      },
-      {
-        "allDay": true,
-        "attendees": [],
-        "day": "2026-11-30",
-        "end": "2026-12-05T00:00:00",
-        "id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AxWYe9rHrSU26d8QeUUlpFQAAWAV7RgAA",
-        "isOnline": false,
-        "location": null,
-        "start": "2026-11-30T00:00:00",
-        "startLabel": "All day",
-        "subject": "Holiday",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -55652,7 +55977,7 @@
         "start": "2026-12-07T09:30:00",
         "startLabel": "9:30 AM",
         "subject": "Jess Clinic",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -55665,7 +55990,7 @@
         "start": "2026-12-09T09:00:00",
         "startLabel": "9 AM",
         "subject": "Jess Clinic",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -55681,7 +56006,7 @@
         "start": "2026-12-03T23:00:00",
         "startLabel": "11 PM",
         "subject": "Interview | West Coast Solutions - Contract Power Electronics Engineer | Craig Stodart",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -55697,7 +56022,7 @@
         "start": "2026-12-01T22:00:00",
         "startLabel": "10 PM",
         "subject": "Interview | West Coast Solutions - Contract Power Electronics Engineer | Raffi Ezikian",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -55713,7 +56038,7 @@
         "start": "2026-12-01T23:30:00",
         "startLabel": "11:30 PM",
         "subject": "Interview | Voyager - Contract Thermal Analyst | Derek Taylor",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -55728,7 +56053,7 @@
         "start": "2026-12-08T19:00:00",
         "startLabel": "7 PM",
         "subject": "Evona & Voyager",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -55741,7 +56066,7 @@
         "start": "2026-12-04T23:15:00",
         "startLabel": "11:15 PM",
         "subject": "Interview | Paul Hoffman @ Varda Space",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -55754,7 +56079,7 @@
         "start": "2026-12-04T23:15:00",
         "startLabel": "11:15 PM",
         "subject": "Vacancy #8662: Contract SRE",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -55769,7 +56094,7 @@
         "start": "2026-12-08T21:00:00",
         "startLabel": "9 PM",
         "subject": "Shae Johnson and Matthew Carter",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -55784,7 +56109,7 @@
         "start": "2026-12-08T17:30:00",
         "startLabel": "5:30 PM",
         "subject": "Evona & Viasat - Contract MSA",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -55799,7 +56124,7 @@
         "start": "2026-12-07T19:30:00",
         "startLabel": "7:30 PM",
         "subject": "Clara Patterson and Matthew Carter",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -55812,7 +56137,7 @@
         "start": "2026-12-07T14:30:00",
         "startLabel": "2:30 PM",
         "subject": "Matthew Carter and Tom",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -55827,7 +56152,7 @@
         "start": "2026-12-08T20:30:00",
         "startLabel": "8:30 PM",
         "subject": "michael zack eckblad and Matthew Carter",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -55842,7 +56167,7 @@
         "start": "2026-12-09T14:00:00",
         "startLabel": "2 PM",
         "subject": "FullEnrich x Evona sync",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -55857,7 +56182,7 @@
         "start": "2026-12-07T17:00:00",
         "startLabel": "5 PM",
         "subject": "Andrew Cantu and Matthew Carter",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -55872,7 +56197,7 @@
         "start": "2026-12-07T14:00:00",
         "startLabel": "2 PM",
         "subject": "Jeff Barrasso and Matthew Carter",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -55887,46 +56212,78 @@
         "start": "2026-12-07T19:00:00",
         "startLabel": "7 PM",
         "subject": "Andrew James and Matthew Carter",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
-        "attendees": [],
-        "day": "2026-11-30",
-        "end": "2026-11-30T14:00:00",
-        "id": "AAkBOQAICN9OdOCGwAAuAAAAAB2EAxGqZhHNm8gAqgAvxFoNAMVmHvax60lNunfEHlFJaRUAAAvBVkgAABA=",
+        "attendees": [
+          "Sharmika Allen"
+        ],
+        "day": "2026-12-07",
+        "end": "2026-12-07T18:00:00",
+        "id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AxWYe9rHrSU26d8QeUUlpFQAAaVDN7gAA",
         "isOnline": false,
-        "location": null,
-        "start": "2026-11-30T13:30:00",
-        "startLabel": "1:30 PM",
-        "subject": "LUNCH",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "location": "+1 240-425-2979",
+        "start": "2026-12-07T17:30:00",
+        "startLabel": "5:30 PM",
+        "subject": "Sharmika Allen and Matthew Carter",
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
         "attendees": [],
-        "day": "2026-11-30",
-        "end": "2026-11-30T13:00:00",
+        "day": "2026-12-08",
+        "end": "2026-12-08T11:30:00",
+        "id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AxWYe9rHrSU26d8QeUUlpFQAAaVEk2QAA",
+        "isOnline": true,
+        "location": "Microsoft Teams Meeting",
+        "start": "2026-12-08T11:00:00",
+        "startLabel": "11 AM",
+        "subject": "Sam/Matt - 5th Month Review",
+        "updatedAt": "2026-12-01T07:23:13Z"
+      },
+      {
+        "allDay": false,
+        "attendees": [
+          "Luis M Hernandez"
+        ],
+        "day": "2026-12-09",
+        "end": "2026-12-09T17:00:00",
+        "id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AxWYe9rHrSU26d8QeUUlpFQAAaVEyGQAA",
+        "isOnline": false,
+        "location": "+1 415-347-5847",
+        "start": "2026-12-09T16:30:00",
+        "startLabel": "4:30 PM",
+        "subject": "Luis M Hernandez and Matthew Carter",
+        "updatedAt": "2026-12-01T07:23:13Z"
+      },
+      {
+        "allDay": false,
+        "attendees": [
+          "Mark Marzec"
+        ],
+        "day": "2026-12-07",
+        "end": "2026-12-07T21:00:00",
+        "id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AxWYe9rHrSU26d8QeUUlpFQAAaVFFrwAA",
+        "isOnline": false,
+        "location": "+1 832-362-7601",
+        "start": "2026-12-07T20:30:00",
+        "startLabel": "8:30 PM",
+        "subject": "Mark Marzec and Matthew Carter",
+        "updatedAt": "2026-12-01T07:23:13Z"
+      },
+      {
+        "allDay": false,
+        "attendees": [],
+        "day": "2026-12-02",
+        "end": "2026-12-02T13:00:00",
         "id": "AAkBOQAICN9OdOCGwAAuAAAAAB2EAxGqZhHNm8gAqgAvxFoNAMVmHvax60lNunfEHlFJaRUAABbrQAIAABA=",
         "isOnline": true,
         "location": "Microsoft Teams Meeting",
-        "start": "2026-11-30T12:30:00",
+        "start": "2026-12-02T12:30:00",
         "startLabel": "12:30 PM",
         "subject": "POD catch up",
-        "updatedAt": "2026-11-30T12:15:00Z"
-      },
-      {
-        "allDay": false,
-        "attendees": [],
-        "day": "2026-11-30",
-        "end": "2026-11-30T16:30:00",
-        "id": "AAkBOQAICN9OdOCGwAAuAAAAAB2EAxGqZhHNm8gAqgAvxFoNAMVmHvax60lNunfEHlFJaRUAAGP2kLUAABA=",
-        "isOnline": true,
-        "location": "Microsoft Teams Meeting",
-        "start": "2026-11-30T16:00:00",
-        "startLabel": "4 PM",
-        "subject": "Weekly Contract tag up",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -55939,20 +56296,7 @@
         "start": "2026-12-01T13:00:00",
         "startLabel": "1 PM",
         "subject": "LUNCH",
-        "updatedAt": "2026-11-30T12:15:00Z"
-      },
-      {
-        "allDay": false,
-        "attendees": [],
-        "day": "2026-12-01",
-        "end": "2026-12-01T14:45:00",
-        "id": "AAkBOQAICN9PPgrwgAAuAAAAAB2EAxGqZhHNm8gAqgAvxFoNAMVmHvax60lNunfEHlFJaRUAABhGBJ4AABA=",
-        "isOnline": true,
-        "location": "Microsoft Teams Meeting",
-        "start": "2026-12-01T14:30:00",
-        "startLabel": "2:30 PM",
-        "subject": "Sales Daily Huddle",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -55970,7 +56314,7 @@
         "start": "2026-12-01T22:30:00",
         "startLabel": "10:30 PM",
         "subject": "Machinist Recruiting Tag-up",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -55983,7 +56327,7 @@
         "start": "2026-12-03T13:00:00",
         "startLabel": "1 PM",
         "subject": "LUNCH",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -55996,7 +56340,7 @@
         "start": "2026-12-03T14:30:00",
         "startLabel": "2:30 PM",
         "subject": "Sales Daily Huddle",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -56009,7 +56353,7 @@
         "start": "2026-12-02T13:00:00",
         "startLabel": "1 PM",
         "subject": "LUNCH",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -56022,7 +56366,7 @@
         "start": "2026-12-02T14:30:00",
         "startLabel": "2:30 PM",
         "subject": "Sales Daily Huddle",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -56037,7 +56381,7 @@
         "start": "2026-12-02T14:30:00",
         "startLabel": "2:30 PM",
         "subject": "EVONA/Justin catch up: Contractor resource",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -56050,7 +56394,7 @@
         "start": "2026-12-04T13:00:00",
         "startLabel": "1 PM",
         "subject": "POD Catch up",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -56071,7 +56415,7 @@
         "start": "2026-12-04T14:00:00",
         "startLabel": "2 PM",
         "subject": "Friday Wash Up",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -56084,7 +56428,7 @@
         "start": "2026-12-04T13:00:00",
         "startLabel": "1 PM",
         "subject": "LUNCH",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -56097,7 +56441,7 @@
         "start": "2026-12-07T13:30:00",
         "startLabel": "1:30 PM",
         "subject": "LUNCH",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -56110,7 +56454,7 @@
         "start": "2026-12-07T12:30:00",
         "startLabel": "12:30 PM",
         "subject": "POD catch up",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -56129,7 +56473,7 @@
         "start": "2026-12-07T15:00:00",
         "startLabel": "3 PM",
         "subject": "All Hands Meeting",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -56142,7 +56486,7 @@
         "start": "2026-12-07T16:00:00",
         "startLabel": "4 PM",
         "subject": "Weekly Contract tag up",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -56155,7 +56499,7 @@
         "start": "2026-12-08T13:00:00",
         "startLabel": "1 PM",
         "subject": "LUNCH",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -56168,7 +56512,7 @@
         "start": "2026-12-08T14:30:00",
         "startLabel": "2:30 PM",
         "subject": "Sales Daily Huddle",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -56183,7 +56527,7 @@
         "start": "2026-12-08T20:00:00",
         "startLabel": "8 PM",
         "subject": "Evona & Lyntris - Contract Applied AI Architect",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -56201,7 +56545,7 @@
         "start": "2026-12-08T22:30:00",
         "startLabel": "10:30 PM",
         "subject": "Machinist Recruiting Tag-up",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -56214,7 +56558,7 @@
         "start": "2026-12-09T13:00:00",
         "startLabel": "1 PM",
         "subject": "LUNCH",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -56227,7 +56571,7 @@
         "start": "2026-12-09T14:30:00",
         "startLabel": "2:30 PM",
         "subject": "Sales Daily Huddle",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -56240,7 +56584,7 @@
         "start": "2026-12-10T13:00:00",
         "startLabel": "1 PM",
         "subject": "LUNCH",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -56253,7 +56597,7 @@
         "start": "2026-12-10T14:30:00",
         "startLabel": "2:30 PM",
         "subject": "Sales Daily Huddle",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -56266,7 +56610,7 @@
         "start": "2026-12-11T13:00:00",
         "startLabel": "1 PM",
         "subject": "POD Catch up",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -56287,7 +56631,7 @@
         "start": "2026-12-11T14:00:00",
         "startLabel": "2 PM",
         "subject": "Friday Wash Up",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -56300,7 +56644,7 @@
         "start": "2026-12-11T13:00:00",
         "startLabel": "1 PM",
         "subject": "LUNCH",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -56313,7 +56657,7 @@
         "start": "2026-12-14T13:30:00",
         "startLabel": "1:30 PM",
         "subject": "LUNCH",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -56326,7 +56670,7 @@
         "start": "2026-12-14T12:30:00",
         "startLabel": "12:30 PM",
         "subject": "POD catch up",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -56345,7 +56689,7 @@
         "start": "2026-12-14T15:00:00",
         "startLabel": "3 PM",
         "subject": "All Hands Meeting",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       },
       {
         "allDay": false,
@@ -56358,12 +56702,11 @@
         "start": "2026-12-14T16:00:00",
         "startLabel": "4 PM",
         "subject": "Weekly Contract tag up",
-        "updatedAt": "2026-11-30T12:15:00Z"
+        "updatedAt": "2026-12-01T07:23:13Z"
       }
     ],
     "feeds": [
       {
-        "id": "contractjobs",
         "coverage": [
           {
             "board": "TriNet Hire - 21 jobs, all Full-time",
@@ -60315,7 +60658,6 @@
         "window_start": "2026-11-27T08:00:00Z"
       },
       {
-        "id": "timesheets",
         "entries": [
           {
             "approvalDate": "2026-11-16",
@@ -60818,7 +61160,6 @@
     "aftercare": [],
     "aftercare_log": [
       {
-        "id": "ct178906187733898-C3",
         "code": "C3",
         "draftedAt": "2026-11-24T07:46:43.000Z",
         "placementId": "ct178906187733898",
@@ -60826,7 +61167,6 @@
         "to": "si.fang@tifomy.com"
       },
       {
-        "id": "ct178906187733898-K3",
         "code": "K3",
         "draftedAt": "2026-11-24T07:46:43.000Z",
         "placementId": "ct178906187733898",
@@ -60834,7 +61174,6 @@
         "to": "roberthon@wecoso.com"
       },
       {
-        "id": "ct1792516304402106-C2",
         "code": "C2",
         "draftedAt": "2026-11-30T07:46:55.000Z",
         "placementId": "ct1792516304402106",
@@ -60842,7 +61181,6 @@
         "to": "garrett.oliekan@gmail.com"
       },
       {
-        "id": "ct1792516304402106-K2",
         "code": "K2",
         "draftedAt": "2026-11-30T07:46:55.000Z",
         "placementId": "ct1792516304402106",
@@ -60850,7 +61188,6 @@
         "to": "mark.sprenger@voyagertechnologies.com"
       },
       {
-        "id": "ct1793394068926181-C1",
         "code": "C1",
         "draftedAt": "2026-11-16T07:45:00.000Z",
         "placementId": "ct1793394068926181",
@@ -60858,7 +61195,6 @@
         "to": "analysispros@yahoo.com"
       },
       {
-        "id": "ct1793394068926181-K1",
         "code": "K1",
         "draftedAt": "2026-11-22T07:47:28.000Z",
         "placementId": "ct1793394068926181",
@@ -60866,7 +61202,6 @@
         "to": "dylan.perry@voyagertechnologies.com"
       },
       {
-        "id": "ct1793624304189624-C1",
         "code": "C1",
         "draftedAt": "2026-11-16T07:45:00.000Z",
         "placementId": "ct1793624304189624",
@@ -60874,7 +61209,6 @@
         "to": "finespd@gmail.com"
       },
       {
-        "id": "ct1793624304189624-K1",
         "code": "K1",
         "draftedAt": "2026-11-22T07:47:28.000Z",
         "placementId": "ct1793624304189624",
@@ -60882,7 +61216,13 @@
         "to": "cmoore@spinlaunch.com"
       },
       {
-        "id": "ct1794912760801415-C1",
+        "code": "C1",
+        "draftedAt": "2026-12-01T07:46:00.000Z",
+        "placementId": "ct1794849345048381",
+        "subject": "Good luck with day one at Helogen",
+        "to": "shize2001@yahoo.com"
+      },
+      {
         "code": "C1",
         "draftedAt": "2026-11-30T07:46:55.000Z",
         "placementId": "ct1794912760801415",
@@ -60890,7 +61230,6 @@
         "to": "jaren.marler@aps-engineering.com"
       },
       {
-        "id": "ct1795023244136212-C3",
         "code": "C3",
         "draftedAt": "2026-11-24T07:46:43.000Z",
         "placementId": "ct1795023244136212",
@@ -60898,7 +61237,6 @@
         "to": "sean.jeung@gmail.com"
       },
       {
-        "id": "ct1795023244136212-K3",
         "code": "K3",
         "draftedAt": "2026-11-24T07:46:43.000Z",
         "placementId": "ct1795023244136212",
@@ -60906,7 +61244,6 @@
         "to": "hunter@orbitalops.tech"
       },
       {
-        "id": "ct1795023368342389-C3",
         "code": "C3",
         "draftedAt": "2026-11-24T07:46:43.000Z",
         "placementId": "ct1795023368342389",
@@ -60914,7 +61251,6 @@
         "to": "james@dcore.space"
       },
       {
-        "id": "ct1795023368342389-K3",
         "code": "K3",
         "draftedAt": "2026-11-24T07:46:43.000Z",
         "placementId": "ct1795023368342389",
@@ -60924,7 +61260,6 @@
     ],
     "outreach_log": [
       {
-        "id": "a-i-solutions",
         "candidates": [],
         "company": "a.i. solutions",
         "contact": "Christy Fenner",
@@ -60934,7 +61269,6 @@
         "trigger": "Hiring: Systems Engineer / Navigation Engineer SME - NASA Lunar Navigation Systems (Temporary), US (posted 26 Nov 2026)"
       },
       {
-        "id": "astranis-space-technologies",
         "candidates": [],
         "company": "Astranis Space Technologies",
         "contact": "Nick",
@@ -60944,7 +61278,6 @@
         "trigger": "Hiring surge: Senior Technical Recruiter + Technical Recruiter (Fixed Term), San Francisco (posted 23 Nov); MicroGEO production ramp on $468M EXIM loan (Sep 2026)"
       },
       {
-        "id": "astrion",
         "candidates": [],
         "company": "Astrion",
         "contact": "Jennifer Raymond",
@@ -60954,7 +61287,6 @@
         "trigger": "Exec move: Chris Leger named SVP & Chief Engineer at Astrion (24 Nov 2026)"
       },
       {
-        "id": "astrolab",
         "company": "Astrolab",
         "contact": "Andrew",
         "deckReady": true,
@@ -60963,7 +61295,6 @@
         "trigger": "Hiring surge - temporary Sr. RF Analysis Engineer (24 Nov), Engineering Technician (23 Nov), Quality Inspector, Purchasing/Inventory Coordinator, Warehouse/Logistics Clerk, Facilities Technician (21 Nov), Hawthorne CA"
       },
       {
-        "id": "avio-usa",
         "company": "Avio USA",
         "contact": "James Syring",
         "deckReady": true,
@@ -60972,13 +61303,11 @@
         "trigger": "Contract award - RTX / Avio USA joint SRM booster for Navy Tactical Tomahawk (18 Nov 2026)"
       },
       {
-        "id": "blue-origin",
         "company": "Blue Origin",
         "lastDraft": "2026-11-18T21:35:29.000Z",
         "trigger": "NSSL Phase 3 Lane 2 launch award — $985M ceiling (SpaceX/ULA/Blue Origin)"
       },
       {
-        "id": "busek",
         "candidates": [],
         "company": "Busek",
         "contact": "Stephen Kimball",
@@ -60988,7 +61317,6 @@
         "trigger": "Hiring: Contract Manufacturing Technician + BPMA Testing Technician (Contract-to-Perm), Natick MA (posted 26 Nov 2026)"
       },
       {
-        "id": "cesiumastro",
         "company": "CesiumAstro",
         "contact": "Shey Sabripour",
         "lastDraft": "2026-11-18T22:45:00.000Z",
@@ -60996,14 +61324,21 @@
         "trigger": "Series D - $730M (Janus Henderson lead), Synchronicity satellite constellation"
       },
       {
-        "id": "eutelsat-network-solutions",
+        "candidates": [],
+        "company": "EchoStar",
+        "contact": "Rachael Ostertag",
+        "deckReady": true,
+        "lastDraft": "2026-12-01T09:40:00.000Z",
+        "play": "credentials",
+        "trigger": "Hiring (28 Nov): Software Engineer with TS Clearance (Contract) and Systems Administrator (TS Clearance) (Contract), Hughes, Germantown MD."
+      },
+      {
         "company": "Eutelsat Network Solutions",
         "lastDraft": "2026-11-18T22:05:00.000Z",
         "play": "credentials-led",
         "trigger": "US Space Force CSCO Warrior Plans - $60M+ (OneWeb Technologies, Houston)"
       },
       {
-        "id": "ge-aerospace-defense-systems",
         "company": "GE Aerospace Defense & Systems",
         "contact": "Darin DiTommaso",
         "deckReady": true,
@@ -61012,7 +61347,6 @@
         "trigger": "Exec move: Darin DiTommaso named Interim CEO of GE Aerospace Defense & Systems as Amy Gowder departs (announced 23 Nov 2026)"
       },
       {
-        "id": "general-dynamics-mission-systems",
         "company": "General Dynamics Mission Systems",
         "contact": "Rachel Oberc",
         "deckReady": true,
@@ -61021,7 +61355,6 @@
         "trigger": "Exec move - Rachel Oberc to VP & GM Space, Cyber & Intelligence Systems"
       },
       {
-        "id": "huntington-ingalls",
         "company": "Huntington Ingalls (Mission Technologies)",
         "contact": "Nicole Goldman",
         "lastDraft": "2026-11-18T22:30:00.000Z",
@@ -61029,7 +61362,6 @@
         "trigger": "SDA notice of intent to sole-source to Huntington Ingalls (SDA-SN-27-0004), comments due 20 Nov 2026"
       },
       {
-        "id": "impulse-space",
         "candidates": [],
         "company": "Impulse Space",
         "contact": "Sara",
@@ -61039,7 +61371,6 @@
         "trigger": "Hiring: Recruiting Coordinator (6-month contract) posted 21-25 Nov; $308M Series D extension (Sep 2026)"
       },
       {
-        "id": "karman-space-defense",
         "company": "Karman Space & Defense",
         "contact": "Kara King",
         "deckReady": true,
@@ -61048,7 +61379,6 @@
         "trigger": "Contract award - $31M US Navy Virginia-class submarine propulsor tailcones (20 Nov 2026)"
       },
       {
-        "id": "ksat-inc",
         "company": "KSAT Inc.",
         "contact": "Anton",
         "deckReady": true,
@@ -61057,7 +61387,6 @@
         "trigger": "Hiring: Contract - Space Systems Engineer, Denver CO (duration of program hardware build and integration), posted 28 Nov 2026; KSAT Denver also advertising ground systems, antenna and lunar network roles"
       },
       {
-        "id": "nominal",
         "company": "Nominal",
         "contact": "Cameron McCord",
         "lastDraft": "2026-11-18T22:45:00.000Z",
@@ -61065,14 +61394,12 @@
         "trigger": "Series C - $240M (Lightspeed lead), defense/aerospace test & simulation software"
       },
       {
-        "id": "northrop-grumman",
         "company": "Northrop Grumman",
         "lastDraft": "2026-11-18T22:05:00.000Z",
         "play": "credentials-led",
         "trigger": "$1.6B multiyear order - PAC-3 MSE solid rocket motor production"
       },
       {
-        "id": "northwood-space",
         "company": "Northwood Space",
         "contact": "Bridgit Mendler",
         "deckReady": false,
@@ -61081,7 +61408,15 @@
         "trigger": "Series C — $375M at $2B valuation (a16z & DFJ Growth), satellite ground network"
       },
       {
-        "id": "parallax-space",
+        "candidates": [],
+        "company": "ORBCOMM",
+        "contact": "Emilee Brown",
+        "deckReady": true,
+        "lastDraft": "2026-12-01T09:40:00.000Z",
+        "play": "credentials",
+        "trigger": "Hiring (28 Nov): Component Engineer (Contract), location not stated."
+      },
+      {
         "company": "Parallax Space",
         "contact": "Rory",
         "deckReady": true,
@@ -61090,7 +61425,6 @@
         "trigger": "Hiring - Contract Communications Systems Architect (Deep Space), remote US, 4 months part-time (posted 24 Nov 2026); EVONA has placed 2 Contract Communication Systems Engineers at Parallax"
       },
       {
-        "id": "quantum-space",
         "company": "Quantum Space",
         "contact": "Alyssa Coe",
         "deckReady": true,
@@ -61099,14 +61433,24 @@
         "trigger": "Quantum Space completed its SPAC merger with Inflection Point Acquisition Corp. VI, bringing ~$300M of new investment (23 Nov 2026)."
       },
       {
-        "id": "ramon-space",
         "company": "Ramon.Space",
         "lastDraft": "2026-11-18T22:05:00.000Z",
         "play": "credentials-led",
         "trigger": "Series B - $124M (PSG lead), radiation-tolerant onboard space computing"
       },
       {
-        "id": "redwire-space",
+        "candidates": [
+          "Robert Young",
+          "Erin Vreeland"
+        ],
+        "company": "Red Canyon Engineering & Software",
+        "contact": "Kristin Thomas",
+        "deckReady": false,
+        "lastDraft": "2026-12-01T09:40:00.000Z",
+        "play": "spec_in",
+        "trigger": "Hiring (28 Nov): Remote Satellite Systems I&T Engineer (HWIL/SWIL) and Senior GNC Engineer, both remote US (Lever)."
+      },
+      {
         "candidates": [
           "James Nunley",
           "Robert Young"
@@ -61119,7 +61463,6 @@
         "trigger": "Redwire contractor hiring surge in Littleton, CO: Contractor EGSE Test Engineer (Staff, all Sr levels) plus Electrical Test, Electrical Design and Mechanical Engineer contract roles posted 24-27 Nov"
       },
       {
-        "id": "reflect-orbital",
         "company": "Reflect Orbital",
         "contact": "Ben Nowack",
         "deckReady": true,
@@ -61128,7 +61471,6 @@
         "trigger": "Funding - $73.5M round, total past $100M, scaling deployable reflector production"
       },
       {
-        "id": "relativity-space",
         "candidates": [],
         "company": "Relativity Space",
         "contact": "Dave Bowers",
@@ -61138,7 +61480,14 @@
         "trigger": "Hiring surge: contract Sr. Technical Recruiter, Senior University Recruiter and Talent Operations Specialist posted in Long Beach (23-25 Nov)"
       },
       {
-        "id": "shield-ai",
+        "company": "Satellogic",
+        "contact": "Alfredo Cabrera",
+        "deckReady": true,
+        "lastDraft": "2026-12-01T14:30:00.000Z",
+        "play": "expansion",
+        "trigger": "Hiring (28 Nov): Cloud Engineer, Contractor at Satellogic (location not stated); existing client with 6 EVONA placements (Satellogic Solutions SL)"
+      },
+      {
         "company": "Shield AI",
         "contact": "Eryn Jenkins",
         "lastDraft": "2026-11-18T22:45:00.000Z",
@@ -61146,7 +61495,6 @@
         "trigger": "Series H - ~$1B alongside $5.3B Echodyne acquisition"
       },
       {
-        "id": "slingshot-aerospace",
         "candidates": [
           "Artiom Kuchin",
           "Paul Hoffman"
@@ -61159,7 +61507,6 @@
         "trigger": "Hiring: DevSecOps Engineer - 12 month FTC (28 Nov 2026)"
       },
       {
-        "id": "spaceworks-enterprises",
         "candidates": [],
         "company": "SpaceWorks Enterprises",
         "contact": "Mollie Mina Barnes",
@@ -61169,7 +61516,6 @@
         "trigger": "Hiring: Aerospace Engineer - Temporary, Atlanta GA (posted 26 Nov 2026); Space Force on-orbit robotic assembly prototype cleared CDR (1 Oct 2026)"
       },
       {
-        "id": "spacex",
         "company": "SpaceX",
         "contact": "Brian Bjelde",
         "deckReady": false,
@@ -61178,7 +61524,6 @@
         "trigger": "NSSL Phase 3 Lane 2 FY26 mission assignments — SpaceX won 5 of 7 missions"
       },
       {
-        "id": "starpath",
         "candidates": [],
         "company": "Starpath",
         "contact": "Arely",
@@ -61188,7 +61533,6 @@
         "trigger": "Hiring: Technical Recruiter (Contract), Hawthorne (posted 21-25 Nov); existing client, 5 prior placements"
       },
       {
-        "id": "stoke-space",
         "candidates": [],
         "company": "Stoke Space",
         "contact": "Anne Kerker",
@@ -61198,7 +61542,6 @@
         "trigger": "Hiring: Entry Level Aerospace Technician (Contract), Kent / Moses Lake, WA; existing client (2 Senior Structures Engineers placed); $1B Series E, Nova first launch targeted early 2027"
       },
       {
-        "id": "textron-systems",
         "company": "Textron Systems",
         "contact": "Brady Quigg",
         "deckReady": true,
@@ -61207,14 +61550,12 @@
         "trigger": "Contract award - DARPA selects Textron Systems for Phase 1 of Carbon Crunch (carbon-carbon rapid densification for hypersonic manufacturing), 17 Nov 2026"
       },
       {
-        "id": "tiberius-aerospace",
         "company": "Tiberius Aerospace",
         "lastDraft": "2026-11-18T22:05:00.000Z",
         "play": "credentials-led",
         "trigger": "Series A - $85M to add manufacturing partners for Sceptre ramjet 155mm"
       },
       {
-        "id": "united-launch-alliance",
         "company": "United Launch Alliance",
         "contact": "Wayne Whittley",
         "lastDraft": "2026-11-18T22:30:00.000Z",
@@ -61222,7 +61563,6 @@
         "trigger": "NSSL Phase 3 Lane 2 launch-service award - $985M combined ceiling (SpaceX/ULA/Blue Origin)"
       },
       {
-        "id": "ursa-major",
         "company": "Ursa Major",
         "contact": "Brendan Sullivan",
         "deckReady": true,
@@ -61231,7 +61571,6 @@
         "trigger": "Contract award - Raytheon (RTX) / Avio USA joint contract to develop & qualify a new solid rocket motor booster for the Navy's Tactical Tomahawk (18 Nov 2026)"
       },
       {
-        "id": "vast",
         "company": "Vast",
         "contact": "Evelina Laktionova",
         "deckReady": true,
@@ -61240,13 +61579,11 @@
         "trigger": "Hiring surge: fixed-term Technical Recruiter II, Senior Technical Sourcer and Technical Recruiter roles posted, Long Beach CA (24-27 Nov 2026); existing client with 5 EVONA placements"
       },
       {
-        "id": "velo3d",
         "company": "Velo3D",
         "lastDraft": "2026-11-18T21:35:29.000Z",
         "trigger": "US Army DEVCOM OTA — up to $10M, UAS warhead & lethal payloads (metal additive)"
       },
       {
-        "id": "zeno-power",
         "company": "Zeno Power",
         "contact": "Rachel",
         "deckReady": true,
@@ -61258,7 +61595,6 @@
     "bd_queue": [],
     "candidate_emails": [
       {
-        "id": "abdelabdelrahman@outlook.com",
         "company": "",
         "email": "abdelabdelrahman@outlook.com",
         "name": "Abdallah Abdelrahman",
@@ -61266,7 +61602,6 @@
         "source": "outlook"
       },
       {
-        "id": "abelraygozajr@gmail.com",
         "company": "",
         "email": "abelraygozajr@gmail.com",
         "name": "Abel Raygoza Jr",
@@ -61274,7 +61609,6 @@
         "source": "granola"
       },
       {
-        "id": "adam@varda.com",
         "company": "Varda Space",
         "email": "adam@varda.com",
         "name": "Adam Shlensky",
@@ -61282,7 +61616,6 @@
         "source": "calendar"
       },
       {
-        "id": "adeuitch@propelspace.com",
         "company": "Propel Space",
         "email": "adeuitch@propelspace.com",
         "name": "Adeuitch",
@@ -61290,7 +61623,6 @@
         "source": "calendar"
       },
       {
-        "id": "aerotester75@gmail.com",
         "company": "",
         "email": "aerotester75@gmail.com",
         "name": "Derek",
@@ -61298,7 +61630,13 @@
         "source": "outlook"
       },
       {
-        "id": "ajseidcheck@gmail.com",
+        "company": "Innoflight",
+        "email": "aglover@innoflight.com",
+        "name": "Alexandria Glover",
+        "seenAt": "2026-12-01T07:42:00Z",
+        "source": "outlook"
+      },
+      {
         "company": "",
         "email": "ajseidcheck@gmail.com",
         "name": "Alex Seidcheck",
@@ -61306,7 +61644,13 @@
         "source": "granola"
       },
       {
-        "id": "amalik@irocketusa.com",
+        "company": "AST SpaceMobile",
+        "email": "alexandra.marshack@ast-science.com",
+        "name": "Alexandra Marshack",
+        "seenAt": "2026-12-01T07:42:00Z",
+        "source": "outlook"
+      },
+      {
         "company": "iRocket",
         "email": "amalik@irocketusa.com",
         "name": "Asad Malik",
@@ -61314,7 +61658,6 @@
         "source": "outlook"
       },
       {
-        "id": "amoss@mossengr.com",
         "company": "Moss Engineering",
         "email": "amoss@mossengr.com",
         "name": "Alan Moss",
@@ -61322,7 +61665,6 @@
         "source": "granola"
       },
       {
-        "id": "ams_al_2001@yahoo.com",
         "company": "",
         "email": "ams_al_2001@yahoo.com",
         "name": "Akram Sultan",
@@ -61330,7 +61672,6 @@
         "source": "granola"
       },
       {
-        "id": "amy.zhou@varda.com",
         "company": "Varda",
         "email": "amy.zhou@varda.com",
         "name": "Amy Zhou",
@@ -61338,7 +61679,6 @@
         "source": "granola"
       },
       {
-        "id": "amy@varda.com",
         "company": "Varda Space",
         "email": "amy@varda.com",
         "name": "Amy Zhou",
@@ -61346,7 +61686,6 @@
         "source": "calendar"
       },
       {
-        "id": "an-chih.tsai@varda.com",
         "company": "Varda Space",
         "email": "an-chih.tsai@varda.com",
         "name": "An-Chih Tsai",
@@ -61354,7 +61693,6 @@
         "source": "outlook"
       },
       {
-        "id": "analysispros@yahoo.com",
         "company": "",
         "email": "analysispros@yahoo.com",
         "name": "Roni Plachta",
@@ -61362,7 +61700,6 @@
         "source": "granola"
       },
       {
-        "id": "andrewcantu1@gmail.com",
         "company": "",
         "email": "andrewcantu1@gmail.com",
         "name": "Andrew Cantu",
@@ -61370,7 +61707,6 @@
         "source": "outlook"
       },
       {
-        "id": "andrewjjames@hotmail.com",
         "company": "",
         "email": "andrewjjames@hotmail.com",
         "name": "Andrew James",
@@ -61378,7 +61714,6 @@
         "source": "outlook"
       },
       {
-        "id": "andyburkic@wecoso.com",
         "company": "West Coast Solutions",
         "email": "andyburkic@wecoso.com",
         "name": "Andy Burkic",
@@ -61386,7 +61721,6 @@
         "source": "outlook"
       },
       {
-        "id": "anthony.skip5@gmail.com",
         "company": "",
         "email": "anthony.skip5@gmail.com",
         "name": "Anthony",
@@ -61394,7 +61728,6 @@
         "source": "outlook"
       },
       {
-        "id": "april.cuaresma@l3harris.com",
         "company": "L3Harris",
         "email": "april.cuaresma@l3harris.com",
         "name": "April Cuaresma",
@@ -61402,7 +61735,6 @@
         "source": "outlook"
       },
       {
-        "id": "arturo.delaguila@varda.com",
         "company": "Varda Space",
         "email": "arturo.delaguila@varda.com",
         "name": "Art Del Aguila",
@@ -61410,7 +61742,6 @@
         "source": "calendar"
       },
       {
-        "id": "ben@signaledgesolutions.com",
         "company": "Signal Edge Solutions",
         "email": "ben@signaledgesolutions.com",
         "name": "Ben Dannan",
@@ -61418,7 +61749,6 @@
         "source": "granola"
       },
       {
-        "id": "bertoni_leonardo@yahoo.com",
         "company": "",
         "email": "bertoni_leonardo@yahoo.com",
         "name": "Bertoni Leonardo",
@@ -61426,7 +61756,6 @@
         "source": "granola"
       },
       {
-        "id": "bhernan@bhernan.com",
         "company": "",
         "email": "bhernan@bhernan.com",
         "name": "Brian Hernan",
@@ -61434,7 +61763,6 @@
         "source": "granola"
       },
       {
-        "id": "bobz18188@gmail.com",
         "company": "",
         "email": "bobz18188@gmail.com",
         "name": "Robert M (Bob) Zwicker",
@@ -61442,7 +61770,6 @@
         "source": "outlook"
       },
       {
-        "id": "bondarev.george@gmail.com",
         "company": "",
         "email": "bondarev.george@gmail.com",
         "name": "George Bondarev",
@@ -61450,7 +61777,6 @@
         "source": "calendar"
       },
       {
-        "id": "brian.hart@mynaricusa.com",
         "company": "Mynaric",
         "email": "brian.hart@mynaricusa.com",
         "name": "Brian Hart",
@@ -61458,7 +61784,6 @@
         "source": "outlook"
       },
       {
-        "id": "brian.walker@iceye.us",
         "company": "ICEYE",
         "email": "brian.walker@iceye.us",
         "name": "Brian Walker",
@@ -61466,7 +61791,6 @@
         "source": "outlook"
       },
       {
-        "id": "bruce91770@gmail.com",
         "company": "",
         "email": "bruce91770@gmail.com",
         "name": "Bruce",
@@ -61474,7 +61798,6 @@
         "source": "outlook"
       },
       {
-        "id": "btgerike@gmail.com",
         "company": "",
         "email": "btgerike@gmail.com",
         "name": "Brian Gerike",
@@ -61482,7 +61805,6 @@
         "source": "granola"
       },
       {
-        "id": "buchananauston@gmail.com",
         "company": "",
         "email": "buchananauston@gmail.com",
         "name": "Auston Buchanan",
@@ -61490,7 +61812,6 @@
         "source": "granola"
       },
       {
-        "id": "canderson92069@gmail.com",
         "company": "",
         "email": "canderson92069@gmail.com",
         "name": "Christopher Anderson",
@@ -61498,7 +61819,13 @@
         "source": "granola"
       },
       {
-        "id": "carl.starr@millennium-space.com",
+        "company": "AST SpaceMobile",
+        "email": "carl.bowers@ast-science.com",
+        "name": "Carl Bowers",
+        "seenAt": "2026-12-01T07:42:00Z",
+        "source": "outlook"
+      },
+      {
         "company": "Millennium Space Systems",
         "email": "carl.starr@millennium-space.com",
         "name": "Carl Starr",
@@ -61506,7 +61833,6 @@
         "source": "granola"
       },
       {
-        "id": "carlk@wecoso.com",
         "company": "West Coast Solutions",
         "email": "carlk@wecoso.com",
         "name": "Carl Kirkconnell",
@@ -61514,7 +61840,6 @@
         "source": "outlook"
       },
       {
-        "id": "chesterjszatkowski@gmail.com",
         "company": "",
         "email": "chesterjszatkowski@gmail.com",
         "name": "Chester Szatkowski",
@@ -61522,7 +61847,6 @@
         "source": "outlook"
       },
       {
-        "id": "chris@castelion.com",
         "company": "Castelion",
         "email": "chris@castelion.com",
         "name": "Chris",
@@ -61530,7 +61854,6 @@
         "source": "outlook"
       },
       {
-        "id": "christopher.locke88@gmail.com",
         "company": "",
         "email": "christopher.locke88@gmail.com",
         "name": "Christopher Locke",
@@ -61538,7 +61861,6 @@
         "source": "granola"
       },
       {
-        "id": "christy.harris@airbusus.com",
         "company": "Airbus US",
         "email": "christy.harris@airbusus.com",
         "name": "Christy Harris",
@@ -61546,7 +61868,13 @@
         "source": "outlook"
       },
       {
-        "id": "cmarinaste@gmail.com",
+        "company": "EBAD",
+        "email": "cinsixiengmay@ebad.com",
+        "name": "Christine Insixiengmay",
+        "seenAt": "2026-12-01T07:42:00Z",
+        "source": "outlook"
+      },
+      {
         "company": "",
         "email": "cmarinaste@gmail.com",
         "name": "Carlos",
@@ -61554,7 +61882,6 @@
         "source": "outlook"
       },
       {
-        "id": "cmoore@spinlaunch.com",
         "company": "SpinLaunch",
         "email": "cmoore@spinlaunch.com",
         "name": "Chris Moore",
@@ -61562,7 +61889,6 @@
         "source": "calendar"
       },
       {
-        "id": "cmurphy@ara-inc.com",
         "company": "Antenna Research Associates",
         "email": "cmurphy@ara-inc.com",
         "name": "C Murphy",
@@ -61570,7 +61896,6 @@
         "source": "outlook"
       },
       {
-        "id": "codyrustuen@gmail.com",
         "company": "",
         "email": "codyrustuen@gmail.com",
         "name": "Cody Rustuen",
@@ -61578,7 +61903,6 @@
         "source": "outlook"
       },
       {
-        "id": "cstodartmsee@gmail.com",
         "company": "",
         "email": "cstodartmsee@gmail.com",
         "name": "Craig Stodart",
@@ -61586,7 +61910,6 @@
         "source": "outlook"
       },
       {
-        "id": "cxoliphant83@gmail.com",
         "company": "",
         "email": "cxoliphant83@gmail.com",
         "name": "Cristion",
@@ -61594,7 +61917,6 @@
         "source": "granola"
       },
       {
-        "id": "cycle1650@yahoo.com",
         "company": "",
         "email": "cycle1650@yahoo.com",
         "name": "Raffi",
@@ -61602,7 +61924,6 @@
         "source": "granola"
       },
       {
-        "id": "dallas.j.gosselin@hotmail.com",
         "company": "",
         "email": "dallas.j.gosselin@hotmail.com",
         "name": "Dallas Gosselin",
@@ -61610,7 +61931,6 @@
         "source": "outlook"
       },
       {
-        "id": "david.breen@helogen.com",
         "company": "Helogen",
         "email": "david.breen@helogen.com",
         "name": "David Breen",
@@ -61618,7 +61938,6 @@
         "source": "granola"
       },
       {
-        "id": "david.eberlein@protonmail.com",
         "company": "",
         "email": "david.eberlein@protonmail.com",
         "name": "Dave Eberlein",
@@ -61626,7 +61945,6 @@
         "source": "granola"
       },
       {
-        "id": "david.fellbaum@voyagertechnologies.com",
         "company": "Voyager Technologies",
         "email": "david.fellbaum@voyagertechnologies.com",
         "name": "David Fellbaum",
@@ -61634,7 +61952,6 @@
         "source": "granola"
       },
       {
-        "id": "davidgetz0321@gmail.com",
         "company": "",
         "email": "davidgetz0321@gmail.com",
         "name": "David Getz",
@@ -61642,7 +61959,6 @@
         "source": "calendar"
       },
       {
-        "id": "davis.minor@viasat.com",
         "company": "Viasat",
         "email": "davis.minor@viasat.com",
         "name": "Davis Minor",
@@ -61650,7 +61966,6 @@
         "source": "outlook"
       },
       {
-        "id": "dearle@ara-inc.com",
         "company": "Antenna Research Associates",
         "email": "dearle@ara-inc.com",
         "name": "Dan Earle",
@@ -61658,7 +61973,6 @@
         "source": "outlook"
       },
       {
-        "id": "deborah.teal@aurexdefense.com",
         "company": "Aurex",
         "email": "deborah.teal@aurexdefense.com",
         "name": "Deborah Teal",
@@ -61666,7 +61980,6 @@
         "source": "calendar"
       },
       {
-        "id": "dektaylor1@gmail.com",
         "company": "",
         "email": "dektaylor1@gmail.com",
         "name": "Derek Taylor",
@@ -61674,7 +61987,6 @@
         "source": "calendar"
       },
       {
-        "id": "devon@northwoodspace.io",
         "company": "Northwood Space",
         "email": "devon@northwoodspace.io",
         "name": "Devon",
@@ -61682,7 +61994,6 @@
         "source": "outlook"
       },
       {
-        "id": "devontefoley@gmail.com",
         "company": "",
         "email": "devontefoley@gmail.com",
         "name": "Devonte Foley",
@@ -61690,7 +62001,6 @@
         "source": "granola"
       },
       {
-        "id": "dhavalpatel1128@gmail.com",
         "company": "",
         "email": "dhavalpatel1128@gmail.com",
         "name": "Dhaval Patel",
@@ -61698,7 +62008,6 @@
         "source": "calendar"
       },
       {
-        "id": "dhlkc14@gmail.com",
         "company": "",
         "email": "dhlkc14@gmail.com",
         "name": "Luz Kelsey",
@@ -61706,7 +62015,6 @@
         "source": "outlook"
       },
       {
-        "id": "dhowe@firehawkaerospace.com",
         "company": "Firehawk Aerospace",
         "email": "dhowe@firehawkaerospace.com",
         "name": "David Howe",
@@ -61714,7 +62022,13 @@
         "source": "outlook"
       },
       {
-        "id": "douglas.howe@voyagertechnologies.com",
+        "company": "Voyager Technologies",
+        "email": "diana.farmer@voyagertechnologies.com",
+        "name": "Diana Farmer",
+        "seenAt": "2026-12-01T07:42:00Z",
+        "source": "outlook"
+      },
+      {
         "company": "Voyager Technologies",
         "email": "douglas.howe@voyagertechnologies.com",
         "name": "Douglas Howe",
@@ -61722,7 +62036,6 @@
         "source": "calendar"
       },
       {
-        "id": "droz.evan@gmail.com",
         "company": "",
         "email": "droz.evan@gmail.com",
         "name": "Evan Droz",
@@ -61730,7 +62043,6 @@
         "source": "outlook"
       },
       {
-        "id": "dserenio@yahoo.com",
         "company": "",
         "email": "dserenio@yahoo.com",
         "name": "Darvin",
@@ -61738,7 +62050,6 @@
         "source": "granola"
       },
       {
-        "id": "duane.melvin@gmail.com",
         "company": "",
         "email": "duane.melvin@gmail.com",
         "name": "Duane F. Melvin",
@@ -61746,7 +62057,6 @@
         "source": "granola"
       },
       {
-        "id": "dub_smith@hotmail.com",
         "company": "",
         "email": "dub_smith@hotmail.com",
         "name": "William Smith",
@@ -61754,7 +62064,13 @@
         "source": "granola"
       },
       {
-        "id": "dylan.perry@voyagertechnologies.com",
+        "company": "Millennium Space Systems",
+        "email": "duncan.frederick@millennium-space.com",
+        "name": "Duncan Frederick",
+        "seenAt": "2026-12-01T07:42:00Z",
+        "source": "outlook"
+      },
+      {
         "company": "Voyager Technologies",
         "email": "dylan.perry@voyagertechnologies.com",
         "name": "Dylan Perry",
@@ -61762,7 +62078,6 @@
         "source": "granola"
       },
       {
-        "id": "eggerstimothyr@gmail.com",
         "company": "",
         "email": "eggerstimothyr@gmail.com",
         "name": "Tim Eggers",
@@ -61770,7 +62085,6 @@
         "source": "outlook"
       },
       {
-        "id": "emiller@varda.com",
         "company": "Varda Space",
         "email": "emiller@varda.com",
         "name": "Eric Miller",
@@ -61778,7 +62092,6 @@
         "source": "granola"
       },
       {
-        "id": "emily.callaway@helogen.com",
         "company": "Helogen",
         "email": "emily.callaway@helogen.com",
         "name": "Emily Callaway",
@@ -61786,7 +62099,6 @@
         "source": "calendar"
       },
       {
-        "id": "emmoren47@gmail.com",
         "company": "",
         "email": "emmoren47@gmail.com",
         "name": "Emily",
@@ -61794,7 +62106,6 @@
         "source": "outlook"
       },
       {
-        "id": "eric.chrisman@gmail.com",
         "company": "",
         "email": "eric.chrisman@gmail.com",
         "name": "Eric Chrisman",
@@ -61802,7 +62113,6 @@
         "source": "granola"
       },
       {
-        "id": "erin.vreeland@gmail.com",
         "company": "",
         "email": "erin.vreeland@gmail.com",
         "name": "Erin Vreeland",
@@ -61810,7 +62120,6 @@
         "source": "outlook"
       },
       {
-        "id": "eugene061701@gmail.com",
         "company": "",
         "email": "eugene061701@gmail.com",
         "name": "Eugene",
@@ -61818,7 +62127,6 @@
         "source": "outlook"
       },
       {
-        "id": "evelyn.dominguez@odysseysr.com",
         "company": "Odyssey Space Research",
         "email": "evelyn.dominguez@odysseysr.com",
         "name": "Evelyn Dominguez",
@@ -61826,7 +62134,6 @@
         "source": "outlook"
       },
       {
-        "id": "ewagner2995@gmail.com",
         "company": "",
         "email": "ewagner2995@gmail.com",
         "name": "Eric Wagner",
@@ -61834,7 +62141,6 @@
         "source": "outlook"
       },
       {
-        "id": "fabrizio.delvitto@outlook.com",
         "company": "",
         "email": "fabrizio.delvitto@outlook.com",
         "name": "Fabrizio Del Vitto",
@@ -61842,7 +62148,6 @@
         "source": "granola"
       },
       {
-        "id": "george.litts@voyagertechnologies.com",
         "company": "Voyager Technologies",
         "email": "george.litts@voyagertechnologies.com",
         "name": "George Litts",
@@ -61850,7 +62155,6 @@
         "source": "calendar"
       },
       {
-        "id": "glen.lesnick@outlook.com",
         "company": "",
         "email": "glen.lesnick@outlook.com",
         "name": "Glen Lesnick",
@@ -61858,7 +62162,6 @@
         "source": "calendar"
       },
       {
-        "id": "gomezjose.v@gmail.com",
         "company": "",
         "email": "gomezjose.v@gmail.com",
         "name": "Jose Gomez",
@@ -61866,7 +62169,6 @@
         "source": "granola"
       },
       {
-        "id": "gregoryalanhuston@gmail.com",
         "company": "",
         "email": "gregoryalanhuston@gmail.com",
         "name": "Gregory Huston",
@@ -61874,7 +62176,6 @@
         "source": "granola"
       },
       {
-        "id": "hamzahcabbas@gmail.com",
         "company": "",
         "email": "hamzahcabbas@gmail.com",
         "name": "Hamzah Abbas",
@@ -61882,7 +62183,6 @@
         "source": "outlook"
       },
       {
-        "id": "harry@fullenrich.com",
         "company": "FullEnrich",
         "email": "harry@fullenrich.com",
         "name": "Harry Morgan",
@@ -61890,7 +62190,6 @@
         "source": "granola"
       },
       {
-        "id": "heather@rocket.com",
         "company": "Aerojet Rocketdyne",
         "email": "heather@rocket.com",
         "name": "Heather",
@@ -61898,7 +62197,6 @@
         "source": "outlook"
       },
       {
-        "id": "holly@fullenrich.com",
         "company": "FullEnrich",
         "email": "holly@fullenrich.com",
         "name": "Holly Allen",
@@ -61906,7 +62204,6 @@
         "source": "granola"
       },
       {
-        "id": "hshainian@gmail.com",
         "company": "",
         "email": "hshainian@gmail.com",
         "name": "Harry Shainian",
@@ -61914,7 +62211,6 @@
         "source": "granola"
       },
       {
-        "id": "hunter@orbitalops.tech",
         "company": "Orbital Operations",
         "email": "hunter@orbitalops.tech",
         "name": "Hunter Doan",
@@ -61922,7 +62218,6 @@
         "source": "calendar"
       },
       {
-        "id": "huongdong@yahoo.com",
         "company": "",
         "email": "huongdong@yahoo.com",
         "name": "Hanh",
@@ -61930,7 +62225,6 @@
         "source": "granola"
       },
       {
-        "id": "hutchens1010@gmail.com",
         "company": "",
         "email": "hutchens1010@gmail.com",
         "name": "Jacob Hutchens",
@@ -61938,7 +62232,6 @@
         "source": "granola"
       },
       {
-        "id": "ian.maron@apexspace.com",
         "company": "Apex Space",
         "email": "ian.maron@apexspace.com",
         "name": "Ian Maron",
@@ -61946,7 +62239,6 @@
         "source": "granola"
       },
       {
-        "id": "ianmaronkolitch@gmail.com",
         "company": "Apex Space",
         "email": "ianmaronkolitch@gmail.com",
         "name": "Ian Maron-Kolitch",
@@ -61954,7 +62246,6 @@
         "source": "granola"
       },
       {
-        "id": "itaylorv23@gmail.com",
         "company": "",
         "email": "itaylorv23@gmail.com",
         "name": "Taylor",
@@ -61962,7 +62253,6 @@
         "source": "outlook"
       },
       {
-        "id": "jack.bowrey@turionspace.com",
         "company": "Turion Space",
         "email": "jack.bowrey@turionspace.com",
         "name": "Jack Bowrey",
@@ -61970,7 +62260,6 @@
         "source": "outlook"
       },
       {
-        "id": "jakestorms@gmail.com",
         "company": "",
         "email": "jakestorms@gmail.com",
         "name": "Jake A Storms",
@@ -61978,7 +62267,6 @@
         "source": "granola"
       },
       {
-        "id": "james.ekwall@gmail.com",
         "company": "",
         "email": "james.ekwall@gmail.com",
         "name": "James Ekwall",
@@ -61986,7 +62274,6 @@
         "source": "outlook"
       },
       {
-        "id": "james.syring@avio.com",
         "company": "Avio USA",
         "email": "james.syring@avio.com",
         "name": "James Syring",
@@ -61994,7 +62281,6 @@
         "source": "outlook"
       },
       {
-        "id": "james.woodard9154@gmail.com",
         "company": "",
         "email": "james.woodard9154@gmail.com",
         "name": "James Woodard",
@@ -62002,7 +62288,6 @@
         "source": "outlook"
       },
       {
-        "id": "james@grampartners.com",
         "company": "Gram Partners",
         "email": "james@grampartners.com",
         "name": "James Roberts",
@@ -62010,7 +62295,6 @@
         "source": "calendar"
       },
       {
-        "id": "jamesfreitas@aol.com",
         "company": "",
         "email": "jamesfreitas@aol.com",
         "name": "James Freitas",
@@ -62018,7 +62302,6 @@
         "source": "granola"
       },
       {
-        "id": "jamesnunley@live.com",
         "company": "",
         "email": "jamesnunley@live.com",
         "name": "James Nunley",
@@ -62026,7 +62309,13 @@
         "source": "granola"
       },
       {
-        "id": "jaren.marler@aps-engineering.com",
+        "company": "GVSF",
+        "email": "jano@gvsf.com",
+        "name": "Jano",
+        "seenAt": "2026-12-01T07:42:00Z",
+        "source": "outlook"
+      },
+      {
         "company": "APS Engineering",
         "email": "jaren.marler@aps-engineering.com",
         "name": "Jaren Marler",
@@ -62034,7 +62323,13 @@
         "source": "outlook"
       },
       {
-        "id": "jason.miller@thoughtparameters.com",
+        "company": "Odyssey Space Research",
+        "email": "jason.lubrano@odysseysr.com",
+        "name": "Jason Lubrano",
+        "seenAt": "2026-12-01T07:42:00Z",
+        "source": "outlook"
+      },
+      {
         "company": "Thought Parameters",
         "email": "jason.miller@thoughtparameters.com",
         "name": "Jason Miller",
@@ -62042,7 +62337,6 @@
         "source": "outlook"
       },
       {
-        "id": "jbrumfield@curtisswright.com",
         "company": "Curtiss-Wright",
         "email": "jbrumfield@curtisswright.com",
         "name": "",
@@ -62050,7 +62344,6 @@
         "source": "outlook"
       },
       {
-        "id": "jeff@maxqmfg.com",
         "company": "MaxQ",
         "email": "jeff@maxqmfg.com",
         "name": "Jeff Barrasso",
@@ -62058,7 +62351,6 @@
         "source": "outlook"
       },
       {
-        "id": "jelena@grampartners.com",
         "company": "Gram Partners",
         "email": "jelena@grampartners.com",
         "name": "Jelena Nagorna",
@@ -62066,7 +62358,6 @@
         "source": "granola"
       },
       {
-        "id": "jennifer.raymond@astrion.us",
         "company": "Astrion",
         "email": "jennifer.raymond@astrion.us",
         "name": "Jennifer Raymond",
@@ -62074,7 +62365,6 @@
         "source": "outlook"
       },
       {
-        "id": "jesse.goodale@valt-ent.com",
         "company": "VALT",
         "email": "jesse.goodale@valt-ent.com",
         "name": "Jesse Goodale",
@@ -62082,7 +62372,6 @@
         "source": "outlook"
       },
       {
-        "id": "jfreedman@rkf-eng.com",
         "company": "RKF Engineering",
         "email": "jfreedman@rkf-eng.com",
         "name": "Jeff Freedman",
@@ -62090,7 +62379,6 @@
         "source": "outlook"
       },
       {
-        "id": "jfunna@gmail.com",
         "company": "",
         "email": "jfunna@gmail.com",
         "name": "James",
@@ -62098,7 +62386,6 @@
         "source": "outlook"
       },
       {
-        "id": "jliddle@moog.com",
         "company": "Moog",
         "email": "jliddle@moog.com",
         "name": "John Liddle",
@@ -62106,7 +62393,6 @@
         "source": "outlook"
       },
       {
-        "id": "joe.schimpp@gmail.com",
         "company": "",
         "email": "joe.schimpp@gmail.com",
         "name": "Joe Schimpp",
@@ -62114,7 +62400,13 @@
         "source": "granola"
       },
       {
-        "id": "joelsamwise@yahoo.com",
+        "company": "",
+        "email": "joehackel@gmail.com",
+        "name": "Joe Hackel",
+        "seenAt": "2026-12-01T07:42:00Z",
+        "source": "outlook"
+      },
+      {
         "company": "",
         "email": "joelsamwise@yahoo.com",
         "name": "Joel",
@@ -62122,7 +62414,6 @@
         "source": "outlook"
       },
       {
-        "id": "john.dip@varda.com",
         "company": "Varda Space",
         "email": "john.dip@varda.com",
         "name": "John Dip",
@@ -62130,7 +62421,6 @@
         "source": "granola"
       },
       {
-        "id": "jon.cyprian@hermeus.com",
         "company": "Hermeus",
         "email": "jon.cyprian@hermeus.com",
         "name": "Jon Cyprian",
@@ -62138,7 +62428,6 @@
         "source": "outlook"
       },
       {
-        "id": "jonathan@zenopower.com",
         "company": "Zeno Power",
         "email": "jonathan@zenopower.com",
         "name": "Jonathan",
@@ -62146,7 +62435,6 @@
         "source": "outlook"
       },
       {
-        "id": "jonathangonzalez@mailbox.org",
         "company": "",
         "email": "jonathangonzalez@mailbox.org",
         "name": "Jonathan Gonzalez",
@@ -62154,7 +62442,6 @@
         "source": "granola"
       },
       {
-        "id": "justin.carpenter@voyagertechnologies.com",
         "company": "Voyager Technologies",
         "email": "justin.carpenter@voyagertechnologies.com",
         "name": "Justin Carpenter",
@@ -62162,7 +62449,6 @@
         "source": "outlook"
       },
       {
-        "id": "kadeem.nicholas@aurexdefense.com",
         "company": "Aurex",
         "email": "kadeem.nicholas@aurexdefense.com",
         "name": "Kadeem Nicholas",
@@ -62170,7 +62456,6 @@
         "source": "calendar"
       },
       {
-        "id": "kara.king@karman-sd.com",
         "company": "Karman",
         "email": "kara.king@karman-sd.com",
         "name": "Kara King",
@@ -62178,7 +62463,6 @@
         "source": "outlook"
       },
       {
-        "id": "karunaratneanusha@gmail.com",
         "company": "",
         "email": "karunaratneanusha@gmail.com",
         "name": "Anusha Karunaratne",
@@ -62186,7 +62470,6 @@
         "source": "calendar"
       },
       {
-        "id": "kd6qiy@gmail.com",
         "company": "",
         "email": "kd6qiy@gmail.com",
         "name": "Dave Martin",
@@ -62194,7 +62477,6 @@
         "source": "outlook"
       },
       {
-        "id": "keila.barahona@vitessesys.com",
         "company": "Lyntris",
         "email": "keila.barahona@vitessesys.com",
         "name": "Keila Barahona",
@@ -62202,7 +62484,6 @@
         "source": "granola"
       },
       {
-        "id": "kelly@grampartners.com",
         "company": "Gram Partners",
         "email": "kelly@grampartners.com",
         "name": "Kelly Tobin",
@@ -62210,7 +62491,6 @@
         "source": "granola"
       },
       {
-        "id": "kelly@thefractionals.ai",
         "company": "The Fractionals",
         "email": "kelly@thefractionals.ai",
         "name": "Kelly Morton",
@@ -62218,7 +62498,6 @@
         "source": "calendar"
       },
       {
-        "id": "kelsie.trigger@voyagertechnologies.com",
         "company": "Voyager Technologies",
         "email": "kelsie.trigger@voyagertechnologies.com",
         "name": "Kelsie Trigger",
@@ -62226,7 +62505,6 @@
         "source": "outlook"
       },
       {
-        "id": "kevin.a.kayser@gmail.com",
         "company": "",
         "email": "kevin.a.kayser@gmail.com",
         "name": "Kevin Kayser",
@@ -62234,7 +62512,6 @@
         "source": "calendar"
       },
       {
-        "id": "kevin@y4bo.com",
         "company": "Y4bo",
         "email": "kevin@y4bo.com",
         "name": "Kevin Josue Zelaya",
@@ -62242,7 +62519,6 @@
         "source": "granola"
       },
       {
-        "id": "kevinjosuezelaya@gmail.com",
         "company": "",
         "email": "kevinjosuezelaya@gmail.com",
         "name": "Kevin Zelaya",
@@ -62250,7 +62526,6 @@
         "source": "outlook"
       },
       {
-        "id": "kineowallace@gmail.com",
         "company": "",
         "email": "kineowallace@gmail.com",
         "name": "Kineo Wallace",
@@ -62258,7 +62533,6 @@
         "source": "granola"
       },
       {
-        "id": "kirstin@grampartners.com",
         "company": "Gram Partners",
         "email": "kirstin@grampartners.com",
         "name": "Kirstin Rawlings",
@@ -62266,7 +62540,6 @@
         "source": "granola"
       },
       {
-        "id": "kplindbergh@gmail.com",
         "company": "",
         "email": "kplindbergh@gmail.com",
         "name": "Kyle Lindbergh",
@@ -62274,7 +62547,6 @@
         "source": "granola"
       },
       {
-        "id": "krista.dardini@rdw.com",
         "company": "Redwire Space",
         "email": "krista.dardini@rdw.com",
         "name": "Krista Dardini",
@@ -62282,7 +62554,6 @@
         "source": "outlook"
       },
       {
-        "id": "krista.dardini@redwirespace.com",
         "company": "Redwire Space",
         "email": "krista.dardini@redwirespace.com",
         "name": "Krista Dardini",
@@ -62290,7 +62561,6 @@
         "source": "granola"
       },
       {
-        "id": "kschroeder@anduril.com",
         "company": "Anduril",
         "email": "kschroeder@anduril.com",
         "name": "Kyle Schroeder",
@@ -62298,7 +62568,6 @@
         "source": "outlook"
       },
       {
-        "id": "kuchin.cloud@gmail.com",
         "company": "",
         "email": "kuchin.cloud@gmail.com",
         "name": "Artiom Kuchin",
@@ -62306,7 +62575,6 @@
         "source": "granola"
       },
       {
-        "id": "kurt.weiss7@gmail.com",
         "company": "",
         "email": "kurt.weiss7@gmail.com",
         "name": "Kurt Weiss",
@@ -62314,7 +62582,6 @@
         "source": "granola"
       },
       {
-        "id": "ladestiny77@gmail.com",
         "company": "",
         "email": "ladestiny77@gmail.com",
         "name": "Miracle Jones",
@@ -62322,7 +62589,6 @@
         "source": "granola"
       },
       {
-        "id": "larry.thomas.bryant@outlook.com",
         "company": "",
         "email": "larry.thomas.bryant@outlook.com",
         "name": "Larry Bryant",
@@ -62330,7 +62596,6 @@
         "source": "granola"
       },
       {
-        "id": "larry@realengineering.biz",
         "company": "Real Engineering",
         "email": "larry@realengineering.biz",
         "name": "Larry T Bryant",
@@ -62338,7 +62603,6 @@
         "source": "granola"
       },
       {
-        "id": "leo.altmann@varda.com",
         "company": "Varda Space",
         "email": "leo.altmann@varda.com",
         "name": "Leo Altmann",
@@ -62346,7 +62610,6 @@
         "source": "calendar"
       },
       {
-        "id": "luis@sf-analytics.com",
         "company": "SF Analytics",
         "email": "luis@sf-analytics.com",
         "name": "Luis Hernandez",
@@ -62354,7 +62617,6 @@
         "source": "outlook"
       },
       {
-        "id": "m.a.rafiq68@gmail.com",
         "company": "",
         "email": "m.a.rafiq68@gmail.com",
         "name": "Rafiq",
@@ -62362,7 +62624,6 @@
         "source": "calendar"
       },
       {
-        "id": "mackenzie.okeefe@gmail.com",
         "company": "",
         "email": "mackenzie.okeefe@gmail.com",
         "name": "Mackenzie O'Keefe",
@@ -62370,7 +62631,6 @@
         "source": "outlook"
       },
       {
-        "id": "marcusmorgan28@gmail.com",
         "company": "",
         "email": "marcusmorgan28@gmail.com",
         "name": "Marcus Morgan",
@@ -62378,7 +62638,6 @@
         "source": "granola"
       },
       {
-        "id": "margaret.durkin@rdw.com",
         "company": "Redwire Space",
         "email": "margaret.durkin@rdw.com",
         "name": "Meg Durkin",
@@ -62386,7 +62645,6 @@
         "source": "outlook"
       },
       {
-        "id": "mark.sprenger@voyagertechnologies.com",
         "company": "Voyager Technologies",
         "email": "mark.sprenger@voyagertechnologies.com",
         "name": "Mark Sprenger",
@@ -62394,7 +62652,13 @@
         "source": "calendar"
       },
       {
-        "id": "marshalwood@hotmail.com",
+        "company": "",
+        "email": "markmarzec@gmail.com",
+        "name": "Mark Marzec",
+        "seenAt": "2026-12-01T07:42:00Z",
+        "source": "outlook"
+      },
+      {
         "company": "",
         "email": "marshalwood@hotmail.com",
         "name": "Marshal Wood",
@@ -62402,7 +62666,20 @@
         "source": "granola"
       },
       {
-        "id": "mbulman@curtisswright.com",
+        "company": "Red Canyon Software",
+        "email": "matt.sherwood@redcanyonsoftware.com",
+        "name": "Matt Sherwood",
+        "seenAt": "2026-12-01T07:42:00Z",
+        "source": "outlook"
+      },
+      {
+        "company": "Sceye",
+        "email": "mb@sceye.com",
+        "name": "Marc",
+        "seenAt": "2026-12-01T07:42:00Z",
+        "source": "outlook"
+      },
+      {
         "company": "Curtiss-Wright",
         "email": "mbulman@curtisswright.com",
         "name": "",
@@ -62410,7 +62687,13 @@
         "source": "outlook"
       },
       {
-        "id": "michael.pace@trueanomaly.space",
+        "company": "Muon Space",
+        "email": "melissa.lawrence@muonspace.com",
+        "name": "Melissa Lawrence",
+        "seenAt": "2026-12-01T07:42:00Z",
+        "source": "outlook"
+      },
+      {
         "company": "True Anomaly",
         "email": "michael.pace@trueanomaly.space",
         "name": "Michael Pace",
@@ -62418,7 +62701,6 @@
         "source": "outlook"
       },
       {
-        "id": "michael@mrproe.com",
         "company": "MR PROE",
         "email": "michael@mrproe.com",
         "name": "Michael C Stiedle",
@@ -62426,7 +62708,6 @@
         "source": "granola"
       },
       {
-        "id": "mike.zang@ast-science.com",
         "company": "AST SpaceMobile",
         "email": "mike.zang@ast-science.com",
         "name": "Mike Zang",
@@ -62434,7 +62715,6 @@
         "source": "calendar"
       },
       {
-        "id": "mioshi.smith20@gmail.com",
         "company": "",
         "email": "mioshi.smith20@gmail.com",
         "name": "Mioshi Smith",
@@ -62442,7 +62722,6 @@
         "source": "outlook"
       },
       {
-        "id": "mitfred@gmail.com",
         "company": "",
         "email": "mitfred@gmail.com",
         "name": "Fred Bontemps",
@@ -62450,7 +62729,20 @@
         "source": "granola"
       },
       {
-        "id": "natalietrinh102@gmail.com",
+        "company": "SpaceWorks",
+        "email": "mollie.barnes@spaceworks.aero",
+        "name": "Mollie Barnes",
+        "seenAt": "2026-12-01T07:42:00Z",
+        "source": "outlook"
+      },
+      {
+        "company": "Voyager Technologies",
+        "email": "morgan.barulli@voyagertechnologies.com",
+        "name": "Morgan Barulli",
+        "seenAt": "2026-12-01T07:42:00Z",
+        "source": "outlook"
+      },
+      {
         "company": "",
         "email": "natalietrinh102@gmail.com",
         "name": "Natalie Trinh",
@@ -62458,7 +62750,6 @@
         "source": "outlook"
       },
       {
-        "id": "ncollison@tiberius.com",
         "company": "Tiberius Aerospace",
         "email": "ncollison@tiberius.com",
         "name": "Nick Collison",
@@ -62466,7 +62757,6 @@
         "source": "outlook"
       },
       {
-        "id": "neil.daren.morris@gmail.com",
         "company": "",
         "email": "neil.daren.morris@gmail.com",
         "name": "Neil Morris",
@@ -62474,7 +62764,6 @@
         "source": "outlook"
       },
       {
-        "id": "neokoro@gmail.com",
         "company": "",
         "email": "neokoro@gmail.com",
         "name": "Emmanuel Okoro",
@@ -62482,7 +62771,6 @@
         "source": "granola"
       },
       {
-        "id": "ngintel77@gmail.com",
         "company": "",
         "email": "ngintel77@gmail.com",
         "name": "Brian Babukovic",
@@ -62490,7 +62778,6 @@
         "source": "granola"
       },
       {
-        "id": "nhipham.passion@gmail.com",
         "company": "",
         "email": "nhipham.passion@gmail.com",
         "name": "Nhi Pham",
@@ -62498,7 +62785,6 @@
         "source": "outlook"
       },
       {
-        "id": "nickdag@comcast.net",
         "company": "",
         "email": "nickdag@comcast.net",
         "name": "Nicholas D'Agostino",
@@ -62506,7 +62792,6 @@
         "source": "granola"
       },
       {
-        "id": "nitney2100@gmail.com",
         "company": "",
         "email": "nitney2100@gmail.com",
         "name": "Brittany Oldberg",
@@ -62514,7 +62799,6 @@
         "source": "outlook"
       },
       {
-        "id": "ohaimoff@curtisswright.com",
         "company": "Curtiss-Wright",
         "email": "ohaimoff@curtisswright.com",
         "name": "",
@@ -62522,7 +62806,6 @@
         "source": "outlook"
       },
       {
-        "id": "oleg.cohen@kainora.ai",
         "company": "Kainora",
         "email": "oleg.cohen@kainora.ai",
         "name": "Oleg Cohen",
@@ -62530,7 +62813,6 @@
         "source": "granola"
       },
       {
-        "id": "oliver.c.sams@gmail.com",
         "company": "",
         "email": "oliver.c.sams@gmail.com",
         "name": "Oliver Sams",
@@ -62538,7 +62820,6 @@
         "source": "granola"
       },
       {
-        "id": "olsen.rodrigues@gmail.com",
         "company": "",
         "email": "olsen.rodrigues@gmail.com",
         "name": "Olsen Rodrigues",
@@ -62546,7 +62827,6 @@
         "source": "granola"
       },
       {
-        "id": "p.hoffman@live.com",
         "company": "",
         "email": "p.hoffman@live.com",
         "name": "Paul Hoffman",
@@ -62554,7 +62834,6 @@
         "source": "calendar"
       },
       {
-        "id": "paclogic@protonmail.com",
         "company": "",
         "email": "paclogic@protonmail.com",
         "name": "Steven Minichiello",
@@ -62562,7 +62841,6 @@
         "source": "calendar"
       },
       {
-        "id": "patterson.clara21@gmail.com",
         "company": "",
         "email": "patterson.clara21@gmail.com",
         "name": "Clara Patterson",
@@ -62570,7 +62848,6 @@
         "source": "outlook"
       },
       {
-        "id": "paul.peters@varda.com",
         "company": "Varda Space",
         "email": "paul.peters@varda.com",
         "name": "Paul Peters",
@@ -62578,7 +62855,6 @@
         "source": "calendar"
       },
       {
-        "id": "paul@ruggedmicropower.com",
         "company": "Rugged Micropower",
         "email": "paul@ruggedmicropower.com",
         "name": "Paul Shepherd",
@@ -62586,7 +62862,6 @@
         "source": "granola"
       },
       {
-        "id": "pedroflores03jr@gmail.com",
         "company": "",
         "email": "pedroflores03jr@gmail.com",
         "name": "Pedro Flores",
@@ -62594,7 +62869,6 @@
         "source": "outlook"
       },
       {
-        "id": "pgcooper24@aol.com",
         "company": "",
         "email": "pgcooper24@aol.com",
         "name": "PetaGaye Cooper",
@@ -62602,7 +62876,6 @@
         "source": "outlook"
       },
       {
-        "id": "princemarcelowhonda@gmail.com",
         "company": "",
         "email": "princemarcelowhonda@gmail.com",
         "name": "Prince Marcel Owhonda",
@@ -62610,7 +62883,6 @@
         "source": "outlook"
       },
       {
-        "id": "ravi.ranjan1103@gmail.com",
         "company": "",
         "email": "ravi.ranjan1103@gmail.com",
         "name": "Ravi Ranjan",
@@ -62618,7 +62890,6 @@
         "source": "granola"
       },
       {
-        "id": "reiley.schraeger@yahoo.com",
         "company": "",
         "email": "reiley.schraeger@yahoo.com",
         "name": "Reiley Schraeger",
@@ -62626,7 +62897,6 @@
         "source": "outlook"
       },
       {
-        "id": "rgnall@zenopower.com",
         "company": "Zeno Power",
         "email": "rgnall@zenopower.com",
         "name": "Rachel Gnall",
@@ -62634,7 +62904,6 @@
         "source": "outlook"
       },
       {
-        "id": "ricardodcmartins@gmail.com",
         "company": "",
         "email": "ricardodcmartins@gmail.com",
         "name": "Ricardo Martins",
@@ -62642,7 +62911,6 @@
         "source": "outlook"
       },
       {
-        "id": "rijal.basanta1992@gmail.com",
         "company": "",
         "email": "rijal.basanta1992@gmail.com",
         "name": "Basanta Rijal",
@@ -62650,7 +62918,6 @@
         "source": "outlook"
       },
       {
-        "id": "rita.macmartin@trueanomaly.space",
         "company": "True Anomaly",
         "email": "rita.macmartin@trueanomaly.space",
         "name": "Rita MacMartin",
@@ -62658,7 +62925,6 @@
         "source": "outlook"
       },
       {
-        "id": "robert.c.young93@gmail.com",
         "company": "",
         "email": "robert.c.young93@gmail.com",
         "name": "Robert Young",
@@ -62666,7 +62932,6 @@
         "source": "outlook"
       },
       {
-        "id": "roberthon@wecoso.com",
         "company": "West Coast Solutions",
         "email": "roberthon@wecoso.com",
         "name": "Robert Hon",
@@ -62674,7 +62939,6 @@
         "source": "outlook"
       },
       {
-        "id": "rohankachru@gmail.com",
         "company": "",
         "email": "rohankachru@gmail.com",
         "name": "Rohan Kachru",
@@ -62682,7 +62946,6 @@
         "source": "outlook"
       },
       {
-        "id": "ronfiorello@comcast.net",
         "company": "",
         "email": "ronfiorello@comcast.net",
         "name": "Ron Fiorello",
@@ -62690,7 +62953,6 @@
         "source": "calendar"
       },
       {
-        "id": "rowan@rogconsulting.ca",
         "company": "ROG Consulting",
         "email": "rowan@rogconsulting.ca",
         "name": "Rowan O'Grady",
@@ -62698,7 +62960,6 @@
         "source": "granola"
       },
       {
-        "id": "rpinney@astronetx.com",
         "company": "AstronetX",
         "email": "rpinney@astronetx.com",
         "name": "Robert Pinney",
@@ -62706,7 +62967,6 @@
         "source": "outlook"
       },
       {
-        "id": "ryan.riopelle@gmail.com",
         "company": "",
         "email": "ryan.riopelle@gmail.com",
         "name": "Ryan Riopelle",
@@ -62714,7 +62974,6 @@
         "source": "outlook"
       },
       {
-        "id": "ryder.soucy@valt-ent.com",
         "company": "VALT",
         "email": "ryder.soucy@valt-ent.com",
         "name": "Ryder Soucy",
@@ -62722,7 +62981,6 @@
         "source": "outlook"
       },
       {
-        "id": "safiar97@gmail.com",
         "company": "",
         "email": "safiar97@gmail.com",
         "name": "Safia Reazi",
@@ -62730,7 +62988,6 @@
         "source": "calendar"
       },
       {
-        "id": "sam.baboldashtian@yahoo.com",
         "company": "",
         "email": "sam.baboldashtian@yahoo.com",
         "name": "Sam Baboldashtian",
@@ -62738,7 +62995,6 @@
         "source": "granola"
       },
       {
-        "id": "satyam@castelion.com",
         "company": "Castelion",
         "email": "satyam@castelion.com",
         "name": "Satyam",
@@ -62746,7 +63002,6 @@
         "source": "outlook"
       },
       {
-        "id": "scosco@curtisswright.com",
         "company": "Curtiss-Wright",
         "email": "scosco@curtisswright.com",
         "name": "",
@@ -62754,7 +63009,6 @@
         "source": "outlook"
       },
       {
-        "id": "scott.a.schelp@gmail.com",
         "company": "",
         "email": "scott.a.schelp@gmail.com",
         "name": "Scott Schelp",
@@ -62762,7 +63016,6 @@
         "source": "outlook"
       },
       {
-        "id": "scott.feyka@gmail.com",
         "company": "",
         "email": "scott.feyka@gmail.com",
         "name": "Scott Feyka",
@@ -62770,7 +63023,6 @@
         "source": "outlook"
       },
       {
-        "id": "scottjlee333@gmail.com",
         "company": "",
         "email": "scottjlee333@gmail.com",
         "name": "Scott Lee",
@@ -62778,7 +63030,6 @@
         "source": "granola"
       },
       {
-        "id": "sean.bise1@gmail.com",
         "company": "",
         "email": "sean.bise1@gmail.com",
         "name": "Sean Bise",
@@ -62786,7 +63037,6 @@
         "source": "granola"
       },
       {
-        "id": "seansms@protonmail.com",
         "company": "",
         "email": "seansms@protonmail.com",
         "name": "Sean Michel",
@@ -62794,7 +63044,13 @@
         "source": "granola"
       },
       {
-        "id": "seth@grampartners.com",
+        "company": "Muon Space",
+        "email": "sebastian@muonspace.com",
+        "name": "Sebastian",
+        "seenAt": "2026-12-01T07:42:00Z",
+        "source": "outlook"
+      },
+      {
         "company": "Gram Partners",
         "email": "seth@grampartners.com",
         "name": "Seth Blumenthal",
@@ -62802,7 +63058,6 @@
         "source": "granola"
       },
       {
-        "id": "sgvertefeuille@ebad.com",
         "company": "EBAD",
         "email": "sgvertefeuille@ebad.com",
         "name": "S Vertefeuille",
@@ -62810,7 +63065,6 @@
         "source": "outlook"
       },
       {
-        "id": "shaebh@hotmail.com",
         "company": "",
         "email": "shaebh@hotmail.com",
         "name": "Shae Johnson",
@@ -62818,7 +63072,6 @@
         "source": "outlook"
       },
       {
-        "id": "shanese.sanders@gmail.com",
         "company": "",
         "email": "shanese.sanders@gmail.com",
         "name": "Shanese Sanders",
@@ -62826,7 +63079,13 @@
         "source": "outlook"
       },
       {
-        "id": "shireenshurafa@hotmail.com",
+        "company": "",
+        "email": "sharmika2004@gmail.com",
+        "name": "Sharmika Allen",
+        "seenAt": "2026-12-01T07:42:00Z",
+        "source": "outlook"
+      },
+      {
         "company": "",
         "email": "shireenshurafa@hotmail.com",
         "name": "Hasan Abu-khajeel",
@@ -62834,7 +63093,6 @@
         "source": "granola"
       },
       {
-        "id": "shishir@helogen.com",
         "company": "Helogen",
         "email": "shishir@helogen.com",
         "name": "Shishir Bankapur",
@@ -62842,7 +63100,6 @@
         "source": "calendar"
       },
       {
-        "id": "shize2001@yahoo.com",
         "company": "",
         "email": "shize2001@yahoo.com",
         "name": "Daniel Qi",
@@ -62850,7 +63107,6 @@
         "source": "granola"
       },
       {
-        "id": "shres048.nasa@gmail.com",
         "company": "",
         "email": "shres048.nasa@gmail.com",
         "name": "Prakash Shrestha",
@@ -62858,7 +63114,6 @@
         "source": "granola"
       },
       {
-        "id": "si.fang@tifomy.com",
         "company": "",
         "email": "si.fang@tifomy.com",
         "name": "Si Fang",
@@ -62866,7 +63121,6 @@
         "source": "outlook"
       },
       {
-        "id": "si39@yahoo.com",
         "company": "",
         "email": "si39@yahoo.com",
         "name": "Todd Schuman",
@@ -62874,7 +63128,6 @@
         "source": "granola"
       },
       {
-        "id": "si@embedded-ops.com",
         "company": "EmbeddedOps",
         "email": "si@embedded-ops.com",
         "name": "Si",
@@ -62882,7 +63135,6 @@
         "source": "calendar"
       },
       {
-        "id": "skia2009@yahoo.com",
         "company": "",
         "email": "skia2009@yahoo.com",
         "name": "Mostafa Kia",
@@ -62890,7 +63142,6 @@
         "source": "granola"
       },
       {
-        "id": "spicynoodleboy@gmail.com",
         "company": "",
         "email": "spicynoodleboy@gmail.com",
         "name": "Bert Leon",
@@ -62898,7 +63149,6 @@
         "source": "granola"
       },
       {
-        "id": "spkeon@ebad.com",
         "company": "EBAD",
         "email": "spkeon@ebad.com",
         "name": "Sean Keon",
@@ -62906,7 +63156,6 @@
         "source": "outlook"
       },
       {
-        "id": "star@varda.com",
         "company": "Varda Space",
         "email": "star@varda.com",
         "name": "Star Kimm",
@@ -62914,7 +63163,6 @@
         "source": "outlook"
       },
       {
-        "id": "stephanie@muonspace.com",
         "company": "Muon Space",
         "email": "stephanie@muonspace.com",
         "name": "Stephanie",
@@ -62922,7 +63170,6 @@
         "source": "outlook"
       },
       {
-        "id": "steve.ellsworth@outlook.com",
         "company": "",
         "email": "steve.ellsworth@outlook.com",
         "name": "Stephen Ellsworth",
@@ -62930,7 +63177,13 @@
         "source": "outlook"
       },
       {
-        "id": "steve@grampartners.com",
+        "company": "Red Canyon Software",
+        "email": "steve.midzor@redcanyonsoftware.com",
+        "name": "Steve Midzor",
+        "seenAt": "2026-12-01T07:42:00Z",
+        "source": "outlook"
+      },
+      {
         "company": "Gram Partners",
         "email": "steve@grampartners.com",
         "name": "Steve Finder",
@@ -62938,7 +63191,6 @@
         "source": "calendar"
       },
       {
-        "id": "thomas@allinfinance.co",
         "company": "All In Finance",
         "email": "thomas@allinfinance.co",
         "name": "Thomas DeVito",
@@ -62946,7 +63198,6 @@
         "source": "calendar"
       },
       {
-        "id": "tony.e.christensen@gmail.com",
         "company": "",
         "email": "tony.e.christensen@gmail.com",
         "name": "Tony Christensen",
@@ -62954,7 +63205,6 @@
         "source": "granola"
       },
       {
-        "id": "tony.gilbert@viasat.com",
         "company": "Viasat",
         "email": "tony.gilbert@viasat.com",
         "name": "Tony Gilbert",
@@ -62962,7 +63212,6 @@
         "source": "outlook"
       },
       {
-        "id": "tstaub999@gmail.com",
         "company": "",
         "email": "tstaub999@gmail.com",
         "name": "Theodore Staub",
@@ -62970,7 +63219,6 @@
         "source": "granola"
       },
       {
-        "id": "vaskomitanov@machindustries.com",
         "company": "Mach Industries",
         "email": "vaskomitanov@machindustries.com",
         "name": "Vasko Mitanov",
@@ -62978,7 +63226,6 @@
         "source": "outlook"
       },
       {
-        "id": "vgrunwald@ara-inc.com",
         "company": "Antenna Research Associates",
         "email": "vgrunwald@ara-inc.com",
         "name": "Victoria Grunwald",
@@ -62986,7 +63233,6 @@
         "source": "outlook"
       },
       {
-        "id": "villagran@comcast.net",
         "company": "",
         "email": "villagran@comcast.net",
         "name": "Virgilio Antonio (Tony) Villagran",
@@ -62994,7 +63240,6 @@
         "source": "granola"
       },
       {
-        "id": "vjoshi9@gmail.com",
         "company": "",
         "email": "vjoshi9@gmail.com",
         "name": "Vivek Joshi",
@@ -63002,7 +63247,6 @@
         "source": "granola"
       },
       {
-        "id": "vrkottamasu@gmail.com",
         "company": "",
         "email": "vrkottamasu@gmail.com",
         "name": "Vishnu Kottamasu",
@@ -63010,7 +63254,6 @@
         "source": "outlook"
       },
       {
-        "id": "walter.chiu@varda.com",
         "company": "Varda Space",
         "email": "walter.chiu@varda.com",
         "name": "Walter Chiu",
@@ -63018,7 +63261,6 @@
         "source": "outlook"
       },
       {
-        "id": "warega@gmail.com",
         "company": "",
         "email": "warega@gmail.com",
         "name": "Garry Ware",
@@ -63026,7 +63268,6 @@
         "source": "outlook"
       },
       {
-        "id": "wes@samara.space",
         "company": "Samara",
         "email": "wes@samara.space",
         "name": "Wes Auten",
@@ -63034,7 +63275,6 @@
         "source": "granola"
       },
       {
-        "id": "wshelmet@ara-inc.com",
         "company": "Antenna Research Associates",
         "email": "wshelmet@ara-inc.com",
         "name": "Walt Shelmet",
@@ -63042,7 +63282,6 @@
         "source": "outlook"
       },
       {
-        "id": "yasstaraz@gmail.com",
         "company": "",
         "email": "yasstaraz@gmail.com",
         "name": "Yassaman Tarazkar",
@@ -63050,7 +63289,6 @@
         "source": "granola"
       },
       {
-        "id": "zeckblad2@gmail.com",
         "company": "",
         "email": "zeckblad2@gmail.com",
         "name": "",
@@ -63058,7 +63296,6 @@
         "source": "outlook"
       },
       {
-        "id": "zeckblad@zoho.com",
         "company": "",
         "email": "zeckblad@zoho.com",
         "name": "Michael Zack Eckblad",
@@ -65082,6 +65319,185 @@
         "kind": "bd",
         "step": "fu1",
         "type": "touch"
+      },
+      {
+        "campaignId": "mpc1795459898080777",
+        "channel": "email-followup",
+        "company": "Firehawk Aerospace",
+        "contactId": "g1795461313507523",
+        "createdAt": "2026-12-01T14:05:00.000Z",
+        "date": "2026-12-01",
+        "id": "ix1796133900000",
+        "kind": "mpc",
+        "step": "fu2",
+        "type": "touch"
+      },
+      {
+        "campaignId": "mpc1795459898080777",
+        "channel": "email-followup",
+        "company": "iRocket",
+        "contactId": "nw234",
+        "createdAt": "2026-12-01T14:05:00.000Z",
+        "date": "2026-12-01",
+        "id": "ix1796133900001",
+        "kind": "mpc",
+        "step": "fu2",
+        "type": "touch"
+      },
+      {
+        "campaignId": "mpc1795459898080777",
+        "channel": "email-followup",
+        "company": "L3Harris Technologies",
+        "contactId": "g1795461321759651",
+        "createdAt": "2026-12-01T14:05:00.000Z",
+        "date": "2026-12-01",
+        "id": "ix1796133900002",
+        "kind": "mpc",
+        "step": "fu2",
+        "type": "touch"
+      },
+      {
+        "campaignId": "mpc1795459898080777",
+        "channel": "email-followup",
+        "company": "American Pacific Corporation",
+        "contactId": "g1795461326711547",
+        "createdAt": "2026-12-01T14:05:00.000Z",
+        "date": "2026-12-01",
+        "id": "ix1796133900003",
+        "kind": "mpc",
+        "step": "fu2",
+        "type": "touch"
+      },
+      {
+        "campaignId": "mpc1795459898080777",
+        "channel": "email-followup",
+        "company": "Northrop Grumman",
+        "contactId": "g1795461330906821",
+        "createdAt": "2026-12-01T14:05:00.000Z",
+        "date": "2026-12-01",
+        "id": "ix1796133900004",
+        "kind": "mpc",
+        "step": "fu2",
+        "type": "touch"
+      },
+      {
+        "campaignId": "mpc1795459898080777",
+        "channel": "email-followup",
+        "company": "Nammo Defense Systems",
+        "contactId": "g1795461335517656",
+        "createdAt": "2026-12-01T14:05:00.000Z",
+        "date": "2026-12-01",
+        "id": "ix1796133900005",
+        "kind": "mpc",
+        "step": "fu2",
+        "type": "touch"
+      },
+      {
+        "campaignId": "mpc1795459898080777",
+        "channel": "email-followup",
+        "company": "Aerojet Rocketdyne",
+        "contactId": "g1795461339773293",
+        "createdAt": "2026-12-01T14:05:00.000Z",
+        "date": "2026-12-01",
+        "id": "ix1796133900006",
+        "kind": "mpc",
+        "step": "fu2",
+        "type": "touch"
+      },
+      {
+        "campaignId": "mpc1795459898080777",
+        "channel": "email-followup",
+        "company": "Ensign Bickford Aerospace & Defense (EBAD)",
+        "contactId": "g1795461344846825",
+        "createdAt": "2026-12-01T14:05:00.000Z",
+        "date": "2026-12-01",
+        "id": "ix1796133900007",
+        "kind": "mpc",
+        "step": "fu2",
+        "type": "touch"
+      },
+      {
+        "campaignId": "mpc1795459898080777",
+        "channel": "email-followup",
+        "company": "Anduril",
+        "contactId": "nw240",
+        "createdAt": "2026-12-01T14:05:00.000Z",
+        "date": "2026-12-01",
+        "id": "ix1796133900008",
+        "kind": "mpc",
+        "step": "fu2",
+        "type": "touch"
+      },
+      {
+        "campaignId": "mpc1795459898080777",
+        "channel": "email-followup",
+        "company": "Castelion",
+        "contactId": "nw290",
+        "createdAt": "2026-12-01T14:05:00.000Z",
+        "date": "2026-12-01",
+        "id": "ix1796133900009",
+        "kind": "mpc",
+        "step": "fu2",
+        "type": "touch"
+      },
+      {
+        "campaignId": "mpc1795459898080777",
+        "channel": "email-followup",
+        "company": "Vaya Space",
+        "contactId": "g1795461358646962",
+        "createdAt": "2026-12-01T14:05:00.000Z",
+        "date": "2026-12-01",
+        "id": "ix1796133900010",
+        "kind": "mpc",
+        "step": "fu2",
+        "type": "touch"
+      },
+      {
+        "campaignId": "mpc1795459898080777",
+        "channel": "email-followup",
+        "company": "Valt Enterprizes",
+        "contactId": "nw236",
+        "createdAt": "2026-12-01T14:05:00.000Z",
+        "date": "2026-12-01",
+        "id": "ix1796133900011",
+        "kind": "mpc",
+        "step": "fu2",
+        "type": "touch"
+      },
+      {
+        "campaignId": "mpc1795459898080777",
+        "channel": "email-followup",
+        "company": "Prometheus Energetics",
+        "contactId": "nw212",
+        "createdAt": "2026-12-01T14:05:00.000Z",
+        "date": "2026-12-01",
+        "id": "ix1796133900012",
+        "kind": "mpc",
+        "step": "fu2",
+        "type": "touch"
+      },
+      {
+        "campaignId": "bd-bd-20261124-zeno-power",
+        "channel": "email-followup",
+        "company": "Zeno Power",
+        "contactId": "nwtc045",
+        "createdAt": "2026-12-01T17:51:07.000Z",
+        "date": "2026-12-01",
+        "id": "ix1796147467276",
+        "kind": "bd",
+        "step": "fu2",
+        "type": "touch"
+      },
+      {
+        "campaignId": "mpc1795459898080777",
+        "channel": "email",
+        "company": "Valt Enterprizes",
+        "contactId": "nw235",
+        "createdAt": "2026-12-01T17:55:00.000Z",
+        "date": "2026-12-01",
+        "id": "ix1796147700000",
+        "kind": "mpc",
+        "type": "reply"
       }
     ],
     "mpc_campaigns": [
@@ -68298,6 +68714,25 @@
         "why": "Exited stealth Sep 2026 with $250M (a16z, Thiel) and a Grand Prairie, TX missile factory; builds Anthem, a low-cost long-range deep-strike cruise missile the US Army is flight-testing; ~$150M order book"
       },
       {
+        "company": "Eclipse Space",
+        "createdAt": "2026-12-01T07:51:00.000Z",
+        "dismissed": false,
+        "foundISO": "2026-06-27",
+        "id": "ne-eclipse-space",
+        "location": "US",
+        "sector": "Satellites",
+        "skills": [
+          "RF",
+          "Satellites",
+          "GNC",
+          "Software"
+        ],
+        "source": "Via Satellite",
+        "stage": "Seed",
+        "url": "https://www.satellitetoday.com/connectivity/2026/06/29/new-megaconstellation-startup-eclipse-space-targets-sovereign-market/",
+        "why": "Launched 2026 by ex-SpaceX/Starlink architects; fabless model letting nations own sovereign LEO megaconstellations (D2D, broadband, orbital data centres); backed by Space Capital"
+      },
+      {
         "company": "Ethos Space Resources",
         "createdAt": "2026-11-27T07:51:00.000Z",
         "dismissed": false,
@@ -68374,6 +68809,25 @@
         "why": "YC startup (founded 2024) building low-cost lunar landers as a service; seed round 2025"
       },
       {
+        "company": "Isengard Industries",
+        "createdAt": "2026-12-01T07:51:00.000Z",
+        "dismissed": false,
+        "foundISO": "2026-08-04",
+        "id": "ne-isengard-industries",
+        "location": "US",
+        "sector": "Counter-UAS / munitions",
+        "skills": [
+          "Manufacturing",
+          "Avionics",
+          "GNC",
+          "Systems"
+        ],
+        "source": "YC / Backswing",
+        "stage": "Seed",
+        "url": "https://pulse2.com/backswing-ventures-invests-in-isengard-industries-to-scale-precision-strike-and-counter-uas-manufacturing/",
+        "why": "YC (S26) founded by Francisco Serra-Martins (ex-Terminal Autonomy) for sovereign mass-production of precision-strike and counter-UAS munitions; backed by Backswing Ventures"
+      },
+      {
         "company": "Lux Aeterna",
         "createdAt": "2026-11-28T07:51:00.000Z",
         "dismissed": false,
@@ -68429,6 +68883,25 @@
         "stage": "Seed",
         "url": "https://payloadspace.com/orbital-operations-raises-8-8m-for-high-thrust-orbital-vehicle/",
         "why": "Founded 2024 (YC); $8.8M seed led by Initialized for high-thrust, reusable liquid-hydrogen orbital vehicles for satellite defense"
+      },
+      {
+        "company": "Orbital",
+        "createdAt": "2026-12-01T07:51:00.000Z",
+        "dismissed": false,
+        "foundISO": "2026-06-09",
+        "id": "ne-orbital",
+        "location": "San Francisco, CA",
+        "sector": "Orbital data centres",
+        "skills": [
+          "Avionics",
+          "Software",
+          "Power Electronics",
+          "Systems"
+        ],
+        "source": "TechCrunch",
+        "stage": "Pre-seed",
+        "url": "https://techcrunch.com/2026/06/09/how-an-e-scooter-founder-raised-5-million-to-build-space-data-centers/",
+        "why": "orbital.inc; $5M pre-seed (2026) led by ex-Spin founder Euwyn Poon to build an AI-compute satellite constellation (FCC filing for up to 100,000 sats), first launch targeted 2028"
       },
       {
         "company": "PangeAI",
@@ -68562,12 +69035,30 @@
         "stage": "Seed",
         "url": "https://www.axios.com/2026/11/17/valkryn-seed-a16z-autonomy-testing-drones",
         "why": "Out of stealth Nov 2026 with a $17M seed (a16z) to build an independent 'battle lab' testing robotic & autonomous military systems before combat"
+      },
+      {
+        "company": "Vernius Systems",
+        "createdAt": "2026-12-01T07:51:00.000Z",
+        "dismissed": false,
+        "foundISO": "2026-10-12",
+        "id": "ne-vernius-systems",
+        "location": "US",
+        "sector": "Missile defense",
+        "skills": [
+          "RF",
+          "Radar",
+          "GNC",
+          "Avionics"
+        ],
+        "source": "Defense News",
+        "stage": "Seed",
+        "url": "https://www.defensenews.com/industry/techwatch/2026/10/12/newly-public-company-unveils-fully-autonomous-drone-interceptors/",
+        "why": "YC (2026) building the Archimedes-1A radar seeker for low-cost air-defence interceptors; combat-validated in Ukraine (45-unit sale, ~$500M LOIs)"
       }
     ],
     "lessons": [],
     "skill_runs": [
       {
-        "id": "ghostwriter-20261129-1745",
         "at": "2026-11-29T17:45:00Z",
         "hook": "The longest contract I read about last week runs until April 2042.",
         "lessonsApplied": [],
@@ -68577,7 +69068,6 @@
         "why": "Sunday ghostwriter run: Thanksgiving-week roundup; Granola themes = contractor hours/budget not set aside (case study), declining an out-of-scope machinist brief, contract-first speed vs permanent bar"
       },
       {
-        "id": "pitch-20261130-1445",
         "abstained": 1,
         "at": "2026-11-30T14:45:00.000Z",
         "bullseye": "Systems Engineering",
@@ -68595,33 +69085,71 @@
         "signal": "Hiring: Contract - Space Systems Engineer, Denver CO (duration of program hardware build and integration), posted 28 Nov 2026; KSAT Denver also advertising ground systems, antenna and lunar network roles",
         "skill": "pitch",
         "summary": "Signal-led BD credentials deck for KSAT Inc. on the contract Space Systems Engineer (Denver) signal. Bullseye Systems Engineering (84). No 10/10 bench match so no shortlist slide; 'qualification to offer inside a week' line left out as unverified."
+      },
+      {
+        "abstained": 1,
+        "at": "2026-12-01T09:40:00.000Z",
+        "bullseye": "Software Engineering (ex-Huboo, 207)",
+        "company": "EchoStar",
+        "comparables": [
+          "True Anomaly",
+          "AST SpaceMobile",
+          "Quindar",
+          "York Space Systems"
+        ],
+        "enrichCredits": 1,
+        "lessonsApplied": [],
+        "shortlistCandidateIds": [],
+        "shortlistCount": 0,
+        "signal": "Hughes Germantown TS-cleared Software Engineer and Systems Administrator contract roles",
+        "skill": "pitch",
+        "summary": "Signal-led credentials deck. Only 1 cleared placement in database, so no cleared-depth claim. Contact Rachael Ostertag at dish.com group domain."
+      },
+      {
+        "abstained": 1,
+        "at": "2026-12-01T09:40:00.000Z",
+        "bullseye": "Electrical / Avionics / Power",
+        "company": "ORBCOMM",
+        "comparables": [
+          "Voyager Technologies",
+          "AST SpaceMobile",
+          "York Space Systems",
+          "CesiumAstro"
+        ],
+        "enrichCredits": 0,
+        "lessonsApplied": [],
+        "shortlistCandidateIds": [],
+        "shortlistCount": 0,
+        "signal": "Component Engineer (Contract) posted 28 Nov",
+        "skill": "pitch",
+        "summary": "Signal-led credentials deck. 341 across six disciplines; Component Engineers x3 all at Voyager. No ORBCOMM news found, opened on hiring; no bench fit."
       }
     ],
     "health": [
       {
         "id": "aftercare",
-        "lastRun": "2026-11-30T07:47:30.000Z",
+        "lastRun": "2026-12-01T07:46:30.000Z",
         "name": "Aftercare drafts",
-        "note": "3 drafted, 0 held",
+        "note": "1 drafted, 0 held",
         "ok": true
       },
       {
         "id": "backup",
-        "lastRun": "2026-11-30T02:40:00Z",
+        "lastRun": "2026-12-01T02:40:00Z",
         "name": "Nightly backup",
-        "note": "3,380 records; GitHub push OK",
+        "note": "3,428 records; GitHub push OK",
         "ok": true
       },
       {
         "id": "candidateSync",
-        "lastRun": "2026-11-30T22:30:00Z",
+        "lastRun": "2026-12-01T22:29:00Z",
         "name": "Candidate call sync",
         "note": "0 synced from digest; no new candidate calls in the last 2 days",
         "ok": true
       },
       {
         "id": "contactFinder",
-        "lastRun": "2026-11-30T06:48:00Z",
+        "lastRun": "2026-12-01T06:46:00Z",
         "name": "New-client contact finder",
         "note": "0 clients due, 0 contacts added; 14 uncovered clients all tried in last 30 days with no FullEnrich matches",
         "ok": true
@@ -68629,36 +69157,36 @@
       {
         "fired": [],
         "id": "dispatcher",
-        "lastRun": "2026-11-30T21:12:00Z",
+        "lastRun": "2026-12-01T21:12:00Z",
         "name": "Hourly dispatcher",
-        "note": "nothing waiting (bench pool skipped: after 20:00)",
+        "note": "nothing waiting",
         "ok": true
       },
       {
-        "credits": null,
+        "credits": 1828.75,
         "id": "emailBackfill",
-        "lastRun": "2026-11-29T09:20:00Z",
+        "lastRun": "2026-12-01T09:12:18Z",
         "name": "Email backfill",
-        "note": "FullEnrich outage mid-run (Bad Gateway on all endpoints ~09:05-09:20). 5 found of 6 tried before outage, all from signalled accounts (E-Space 2, SAIC 3); 10 of 16 targets not attempted. Will resume next run.",
-        "ok": false
+        "note": "2 found of 11 tried (both SAIC, signalled); 9 not found. 11 of 11 eligible targets attempted.",
+        "ok": true
       },
       {
         "id": "emailHarvest",
-        "lastRun": "2026-11-30T07:40:00Z",
+        "lastRun": "2026-12-01T07:42:00Z",
         "name": "Email harvest",
-        "note": "6 new candidate emails staged, 0 network fills. All 3 sources OK (Granola, Outlook, calendar).",
+        "note": "18 new candidate emails staged, 0 network fills. All 3 sources OK (Granola, Outlook, calendar).",
         "ok": true
       },
       {
         "id": "fundingRefresh",
-        "lastRun": "2026-11-30T06:25:00Z",
+        "lastRun": "2026-12-01T06:12:00Z",
         "name": "Funding + profile refresh",
-        "note": "0 profiles due; 0 funding updated; 26 B/C-tier stages still unsourceable (re-checked 14, nothing new)",
+        "note": "0 profiles due; 1 funding updated (Skyloom → Series A), Mach re-checked; 26 B/C stages still unsourceable",
         "ok": true
       },
       {
         "id": "granolaDigest",
-        "lastRun": "2026-11-30T22:03:00Z",
+        "lastRun": "2026-12-01T22:03:00Z",
         "name": "Granola digest",
         "note": "0 meetings digested (no new or changed notes Matt attended since last run)",
         "ok": true
@@ -68679,21 +69207,21 @@
       },
       {
         "id": "morningBrief",
-        "lastRun": "2026-11-27T08:59:01Z",
+        "lastRun": "2026-12-01T08:52:00Z",
         "name": "Morning brief",
-        "note": "brief written; 1870 FullEnrich credits",
+        "note": "brief written; 1830 FullEnrich credits",
         "ok": true
       },
       {
         "id": "newEntrants",
-        "lastRun": "2026-11-30T07:51:00.000Z",
+        "lastRun": "2026-12-01T07:51:00.000Z",
         "name": "New-entrants scout",
-        "note": "4 new entrants added (Singularity, Covenant, Mara, Surtr)",
+        "note": "4 new entrants added (Eclipse Space, Orbital, Vernius Systems, Isengard Industries)",
         "ok": true
       },
       {
         "id": "pitchWriter",
-        "lastRun": "2026-11-30T19:48:19Z",
+        "lastRun": "2026-12-01T19:48:11Z",
         "name": "Pitch writer",
         "note": "nothing queued",
         "ok": true
@@ -68707,23 +69235,23 @@
       },
       {
         "id": "recommender",
-        "lastRun": "2026-11-30T12:32:00.000Z",
+        "lastRun": "2026-12-01T07:24:00.000Z",
         "name": "Call list",
-        "note": "Midday: 0 new cards. Priority all covered: 5 pending (Viasat, Airbus x2 hot; Textron, Velo3D, Iridium); Northwood, SpaceX, Amazon Leo, Blue Origin, Boeing BDS, Shield AI declined 26 Nov with no new signal; Quantum Space touched 23 Nov. Cadence cap full (30 cadence cards still pending from 27 Nov). 0 reach-backs (Voyager 8 Dec, Lyntris 7 Dec already set).",
+        "note": "Morning: 0 new cards. Priority all covered: 6 pending (Airbus x2, Viasat hot; Textron, Velo3D, Iridium); Northwood, SpaceX, Amazon Leo, Blue Origin, Boeing BDS, Shield AI declined 26 Nov with no new signal. Cadence cap full (30 cadence cards still pending from 27 Nov; 335 due waiting). 0 reach-backs (no new client calls since 24 Nov; Voyager 8 Dec, Lyntris 7 Dec already set).",
         "ok": true
       },
       {
         "id": "sendWorker",
-        "lastRun": "2026-12-01T02:00:00Z",
+        "lastRun": "2026-12-02T02:23:16Z",
         "name": "Outlook send worker",
         "note": "queue empty",
         "ok": true
       },
       {
         "id": "signalBd",
-        "lastRun": "2026-11-30T14:45:00.000Z",
+        "lastRun": "2026-12-01T14:30:00.000Z",
         "name": "Signal-led BD",
-        "note": "1 spec-in (Slingshot), 1 credentials (KSAT)",
+        "note": "1 expansion (Satellogic); other signals deduped, live threads or recruiter roles",
         "ok": true
       },
       {
@@ -68735,9 +69263,9 @@
       },
       {
         "id": "touchlog",
-        "lastRun": "2026-11-30T17:22:00Z",
+        "lastRun": "2026-12-01T17:24:00Z",
         "name": "Touch log",
-        "note": "1 touch (email: Amy Zhou, Varda), 0 new roles; digest stale (last 29 Nov), no Granola calls since 27 Nov",
+        "note": "3 touches (emails: Dylan Perry, Justin Carpenter, David Breen); no Matt client calls (digest stale/empty, Granola fallback used); Amy Zhou/Doug Howe already pending, Jesse Goodale in MPC sequence",
         "ok": true
       }
     ]
@@ -68747,28 +69275,28 @@
     "livepositions": 32,
     "contacts_index": 1838,
     "candidates": 62,
-    "signals": 394,
+    "signals": 395,
     "book": 10,
-    "approvals": 478,
-    "calendar": 57,
+    "approvals": 489,
+    "calendar": 56,
     "feeds": 2,
     "outbox": 0,
     "aftercare": 0,
-    "aftercare_log": 13,
-    "outreach_log": 37,
+    "aftercare_log": 14,
+    "outreach_log": 41,
     "bd_queue": 0,
-    "candidate_emails": 226,
+    "candidate_emails": 244,
     "weekblocks": 0,
     "weekplan": 0,
-    "interactions": 175,
+    "interactions": 190,
     "mpc_campaigns": 3,
     "mpc_owned": 3,
     "timesheets": 1,
     "lgws_timesheets": 2,
     "granola_digest": 21,
-    "newentrants": 18,
+    "newentrants": 22,
     "lessons": 0,
-    "skill_runs": 2,
+    "skill_runs": 4,
     "health": 20
   }
 }
