@@ -1,34 +1,34 @@
 # evona-dashboard-backups
 
-Backup date: 2026-12-16 — 5,908 records across 27 collections
+Backup date: 2026-12-18
 
 | Collection | Records |
 |---|---:|
 | register | 36 |
-| livepositions | 43 |
-| contacts_index | 2039 |
+| livepositions | 38 |
+| contacts_index | 2,266 |
 | candidates | 511 |
-| signals | 840 |
-| book | 13 |
-| approvals | 1110 |
-| calendar | 50 |
+| signals | 956 |
+| book | 14 |
+| approvals | 1,405 |
+| calendar | 39 |
 | feeds | 2 |
 | outbox | 0 |
 | aftercare | 0 |
-| aftercare_log | 19 |
-| outreach_log | 60 |
+| aftercare_log | 20 |
+| outreach_log | 63 |
 | bd_queue | 2 |
-| candidate_emails | 386 |
+| candidate_emails | 411 |
 | weekblocks | 0 |
 | weekplan | 0 |
-| interactions | 368 |
+| interactions | 435 |
 | mpc_campaigns | 5 |
 | mpc_owned | 4 |
 | timesheets | 1 |
 | lgws_timesheets | 3 |
-| granola_digest | 60 |
-| newentrants | 84 |
+| granola_digest | 69 |
+| newentrants | 95 |
 | lessons | 8 |
-| skill_runs | 231 |
-| health | 33 |
-| **Total** | **5908** |
+| skill_runs | 249 |
+| health | 36 |
+| **Total** | **6,668** |
